@@ -6,6 +6,13 @@ Topography |
 
 Region Corners (Lat/Lon): [[9.5 0.0] [9.5 2.0] [6.0 2.0] [6.0 0.0]]
 
+Annual Cycle (First Year Shown) |
+:-------------------------:|
+![](togo/year0.svg) |
+
+## EOF Analysis
+
+
 EOF1 | EOF2 | EOF3 | EOF4 |
 :---:|:----:|:----:|:----:|
 ![](./togo/sv-0.svg) |![](./togo/sv-1.svg) |![](./togo/sv-2.svg) |![](./togo/sv-3.svg) |
@@ -25,6 +32,8 @@ First Pattern | Second Pattern |
 Climate Indices |
 :-------------------------:|
 ![](togo/indeces.svg) |
+
+## Single Pattern Analysis
 
 EOF1 vs Var |
 :-------------------------:|
