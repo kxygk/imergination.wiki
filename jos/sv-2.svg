@@ -1,0 +1,125 @@
+<?xml version="1.0"?>
+<svg height="360.0" version="1.1" viewBox="0 0 1.0 1.0" width="360" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g>
+<g>
+<polygon fill="#8786e4" points="0.00,0.00 0.10,0.00 0.10,0.10 0.00,0.10" />
+<polygon fill="#8e8ce5" points="0.10,0.00 0.20,0.00 0.20,0.10 0.10,0.10" />
+<polygon fill="#777ae2" points="0.20,0.00 0.30,0.00 0.30,0.10 0.20,0.10" />
+<polygon fill="#a8a4e9" points="0.30,0.00 0.40,0.00 0.40,0.10 0.30,0.10" />
+<polygon fill="#b3aeea" points="0.40,0.00 0.50,0.00 0.50,0.10 0.40,0.10" />
+<polygon fill="#a8a4e9" points="0.50,0.00 0.60,0.00 0.60,0.10 0.50,0.10" />
+<polygon fill="#9895e7" points="0.60,0.00 0.70,0.00 0.70,0.10 0.60,0.10" />
+<polygon fill="#bbb6eb" points="0.70,0.00 0.80,0.00 0.80,0.10 0.70,0.10" />
+<polygon fill="#c8c4ec" points="0.80,0.00 0.90,0.00 0.90,0.10 0.80,0.10" />
+<polygon fill="#d2cfee" points="0.90,0.00 1.00,0.00 1.00,0.10 0.90,0.10" />
+<polygon fill="#606be0" points="0.00,0.10 0.10,0.10 0.10,0.20 0.00,0.20" />
+<polygon fill="#6970e1" points="0.10,0.10 0.20,0.10 0.20,0.20 0.10,0.20" />
+<polygon fill="#777ae2" points="0.20,0.10 0.30,0.10 0.30,0.20 0.20,0.20" />
+<polygon fill="#a29ee8" points="0.30,0.10 0.40,0.10 0.40,0.20 0.30,0.20" />
+<polygon fill="#b3aeea" points="0.40,0.10 0.50,0.10 0.50,0.20 0.40,0.20" />
+<polygon fill="#afaae9" points="0.50,0.10 0.60,0.10 0.60,0.20 0.50,0.20" />
+<polygon fill="#cbc7ed" points="0.60,0.10 0.70,0.10 0.70,0.20 0.60,0.20" />
+<polygon fill="#e8e5ee" points="0.70,0.10 0.80,0.10 0.80,0.20 0.70,0.20" />
+<polygon fill="#e5e3ef" points="0.80,0.10 0.90,0.10 0.90,0.20 0.80,0.20" />
+<polygon fill="#e8e5ee" points="0.90,0.10 1.00,0.10 1.00,0.20 0.90,0.20" />
+<polygon fill="#2151db" points="0.00,0.20 0.10,0.20 0.10,0.30 0.00,0.30" />
+<polygon fill="#3e5add" points="0.10,0.20 0.20,0.20 0.20,0.30 0.10,0.30" />
+<polygon fill="#7a7ce3" points="0.20,0.20 0.30,0.20 0.30,0.30 0.20,0.30" />
+<polygon fill="#9491e6" points="0.30,0.20 0.40,0.20 0.40,0.30 0.30,0.30" />
+<polygon fill="#aea9e9" points="0.40,0.20 0.50,0.20 0.50,0.30 0.40,0.30" />
+<polygon fill="#bbb6eb" points="0.50,0.20 0.60,0.20 0.60,0.30 0.50,0.30" />
+<polygon fill="#efe7e7" points="0.60,0.20 0.70,0.20 0.70,0.30 0.60,0.30" />
+<polygon fill="#f1e2df" points="0.70,0.20 0.80,0.20 0.80,0.30 0.70,0.30" />
+<polygon fill="#f1cec5" points="0.80,0.20 0.90,0.20 0.90,0.30 0.80,0.30" />
+<polygon fill="#f1c6bb" points="0.90,0.20 1.00,0.20 1.00,0.30 0.90,0.30" />
+<polygon fill="#3e5add" points="0.00,0.30 0.10,0.30 0.10,0.40 0.00,0.40" />
+<polygon fill="#5262de" points="0.10,0.30 0.20,0.30 0.20,0.40 0.10,0.40" />
+<polygon fill="#5464df" points="0.20,0.30 0.30,0.30 0.30,0.40 0.20,0.40" />
+<polygon fill="#8282e4" points="0.30,0.30 0.40,0.30 0.40,0.40 0.30,0.40" />
+<polygon fill="#d0cced" points="0.40,0.30 0.50,0.30 0.50,0.40 0.40,0.40" />
+<polygon fill="#dedcef" points="0.50,0.30 0.60,0.30 0.60,0.40 0.50,0.40" />
+<polygon fill="#f0b8aa" points="0.60,0.30 0.70,0.30 0.70,0.40 0.60,0.40" />
+<polygon fill="#f1c0b4" points="0.70,0.30 0.80,0.30 0.80,0.40 0.70,0.40" />
+<polygon fill="#f0b8aa" points="0.80,0.30 0.90,0.30 0.90,0.40 0.80,0.40" />
+<polygon fill="#ea9783" points="0.90,0.30 1.00,0.30 1.00,0.40 0.90,0.40" />
+<polygon fill="#3e5add" points="0.00,0.40 0.10,0.40 0.10,0.50 0.00,0.50" />
+<polygon fill="#777ae2" points="0.10,0.40 0.20,0.40 0.20,0.50 0.10,0.50" />
+<polygon fill="#8d8be5" points="0.20,0.40 0.30,0.40 0.30,0.50 0.20,0.50" />
+<polygon fill="#9b97e7" points="0.30,0.40 0.40,0.40 0.40,0.50 0.30,0.50" />
+<polygon fill="#d2cfee" points="0.40,0.40 0.50,0.40 0.50,0.50 0.40,0.50" />
+<polygon fill="#f2cfc7" points="0.50,0.40 0.60,0.40 0.60,0.50 0.50,0.50" />
+<polygon fill="#ea9682" points="0.60,0.40 0.70,0.40 0.70,0.50 0.60,0.50" />
+<polygon fill="#eda594" points="0.70,0.40 0.80,0.40 0.80,0.50 0.70,0.50" />
+<polygon fill="#e78c77" points="0.80,0.40 0.90,0.40 0.90,0.50 0.80,0.50" />
+<polygon fill="#eda897" points="0.90,0.40 1.00,0.40 1.00,0.50 0.90,0.50" />
+<polygon fill="#9895e7" points="0.00,0.50 0.10,0.50 0.10,0.60 0.00,0.60" />
+<polygon fill="#b2adea" points="0.10,0.50 0.20,0.50 0.20,0.60 0.10,0.60" />
+<polygon fill="#c0bbeb" points="0.20,0.50 0.30,0.50 0.30,0.60 0.20,0.60" />
+<polygon fill="#c7c3ec" points="0.30,0.50 0.40,0.50 0.40,0.60 0.30,0.60" />
+<polygon fill="#f0b9ac" points="0.40,0.50 0.50,0.50 0.50,0.60 0.40,0.60" />
+<polygon fill="#f0b9ac" points="0.50,0.50 0.60,0.50 0.60,0.60 0.50,0.60" />
+<polygon fill="#eb9a87" points="0.60,0.50 0.70,0.50 0.70,0.60 0.60,0.60" />
+<polygon fill="#e27962" points="0.70,0.50 0.80,0.50 0.80,0.60 0.70,0.60" />
+<polygon fill="#e78973" points="0.80,0.50 0.90,0.50 0.90,0.60 0.80,0.60" />
+<polygon fill="#e37e67" points="0.90,0.50 1.00,0.50 1.00,0.60 0.90,0.60" />
+<polygon fill="#afaae9" points="0.00,0.60 0.10,0.60 0.10,0.70 0.00,0.70" />
+<polygon fill="#ccc8ed" points="0.10,0.60 0.20,0.60 0.20,0.70 0.10,0.70" />
+<polygon fill="#cac5ed" points="0.20,0.60 0.30,0.60 0.30,0.70 0.20,0.70" />
+<polygon fill="#e3e1ef" points="0.30,0.60 0.40,0.60 0.40,0.70 0.30,0.70" />
+<polygon fill="#db654d" points="0.40,0.60 0.50,0.60 0.50,0.70 0.40,0.70" />
+<polygon fill="#df6f57" points="0.50,0.60 0.60,0.60 0.60,0.70 0.50,0.70" />
+<polygon fill="#e27962" points="0.60,0.60 0.70,0.60 0.70,0.70 0.60,0.70" />
+<polygon fill="#dc674f" points="0.70,0.60 0.80,0.60 0.80,0.70 0.70,0.70" />
+<polygon fill="#e37c65" points="0.80,0.60 0.90,0.60 0.90,0.70 0.80,0.70" />
+<polygon fill="#d85d44" points="0.90,0.60 1.00,0.60 1.00,0.70 0.90,0.70" />
+<polygon fill="#e5e3ef" points="0.00,0.70 0.10,0.70 0.10,0.80 0.00,0.80" />
+<polygon fill="#ede7ea" points="0.10,0.70 0.20,0.70 0.20,0.80 0.10,0.80" />
+<polygon fill="#ede7ea" points="0.20,0.70 0.30,0.70 0.30,0.80 0.20,0.80" />
+<polygon fill="#f1c3b7" points="0.30,0.70 0.40,0.70 0.40,0.80 0.30,0.80" />
+<polygon fill="#dd6950" points="0.40,0.70 0.50,0.70 0.50,0.80 0.40,0.80" />
+<polygon fill="#d85b43" points="0.50,0.70 0.60,0.70 0.60,0.80 0.50,0.80" />
+<polygon fill="#dd6b52" points="0.60,0.70 0.70,0.70 0.70,0.80 0.60,0.80" />
+<polygon fill="#db654d" points="0.70,0.70 0.80,0.70 0.80,0.80 0.70,0.80" />
+<polygon fill="#e37c65" points="0.80,0.70 0.90,0.70 0.90,0.80 0.80,0.80" />
+<polygon fill="#d85d44" points="0.90,0.70 1.00,0.70 1.00,0.80 0.90,0.80" />
+<polygon fill="#f1e2df" points="0.00,0.80 0.10,0.80 0.10,0.90 0.00,0.90" />
+<polygon fill="#f1ddd8" points="0.10,0.80 0.20,0.80 0.20,0.90 0.10,0.90" />
+<polygon fill="#f0beb2" points="0.20,0.80 0.30,0.80 0.30,0.90 0.20,0.90" />
+<polygon fill="#eda897" points="0.30,0.80 0.40,0.80 0.40,0.90 0.30,0.90" />
+<polygon fill="#e1765e" points="0.40,0.80 0.50,0.80 0.50,0.90 0.40,0.90" />
+<polygon fill="#de6c54" points="0.50,0.80 0.60,0.80 0.60,0.90 0.50,0.90" />
+<polygon fill="#db644b" points="0.60,0.80 0.70,0.80 0.70,0.90 0.60,0.90" />
+<polygon fill="#de6c54" points="0.70,0.80 0.80,0.80 0.80,0.90 0.70,0.90" />
+<polygon fill="#d85d44" points="0.80,0.80 0.90,0.80 0.90,0.90 0.80,0.90" />
+<polygon fill="#e4816a" points="0.90,0.80 1.00,0.80 1.00,0.90 0.90,0.90" />
+<polygon fill="#eeaf9f" points="0.00,0.90 0.10,0.90 0.10,1.00 0.00,1.00" />
+<polygon fill="#e88e79" points="0.10,0.90 0.20,0.90 0.20,1.00 0.10,1.00" />
+<polygon fill="#eca18e" points="0.20,0.90 0.30,0.90 0.30,1.00 0.20,1.00" />
+<polygon fill="#eda492" points="0.30,0.90 0.40,0.90 0.40,1.00 0.30,1.00" />
+<polygon fill="#e99480" points="0.40,0.90 0.50,0.90 0.50,1.00 0.40,1.00" />
+<polygon fill="#e1765e" points="0.50,0.90 0.60,0.90 0.60,1.00 0.50,1.00" />
+<polygon fill="#dd6950" points="0.60,0.90 0.70,0.90 0.70,1.00 0.60,1.00" />
+<polygon fill="#d0452e" points="0.70,0.90 0.80,0.90 0.80,1.00 0.70,1.00" />
+<polygon fill="#cb3722" points="0.80,0.90 0.90,0.90 0.90,1.00 0.80,1.00" />
+<polygon fill="#df7159" points="0.90,0.90 1.00,0.90 1.00,1.00 0.90,1.00" />
+</g>
+</g>
+<g>
+</g>
+<svg version="1.1" viewBox="0 0 1.0 1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g>
+</g>
+<g>
+<polyline fill="none" points="0.00,0.00 1.00,0.00 1.00,1.00 0.00,1.00 0.00,0.00" stroke-width="0.05px" stroke="black" />
+</g>
+<g>
+</g>
+</g>
+</svg>
+<g fill="red" />
+<text dominant-baseline="hanging" fill="#ffffff" font-size="0.1" stroke-width="0.002" stroke="black" text-anchor="end" x="0.95" y="0.03">
+</text>
+</g>
+</svg>
