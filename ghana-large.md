@@ -5,8 +5,12 @@ Topography |
 ![](ghana-large/etopo2022.jpg) |
 
 EOF1 | EOF2 | EOF3 | EOF4 |
-:---:|:----:|:----:|:-----|
+:---:|:----:|:----:|:----:|
 ![](./ghana-large/sv-0.svg) |![](./ghana-large/sv-1.svg) |![](./ghana-large/sv-2.svg) |![](./ghana-large/sv-3.svg) |
+
+EOF Weights|
+:-------------------------:|
+![](ghana-large/sv-weights.svg) |
 
 EOF1 component vs EOF2 component of each data point |
 :-------------------------:|
@@ -15,3 +19,7 @@ EOF1 component vs EOF2 component of each data point |
 First Pattern | Second Pattern |
 :---:|:----:|
 ![](./ghana-large/first-pattern.svg) |![](./ghana-large/second-pattern.svg) |
+
+Climate Indices |
+:-------------------------:|
+![](ghana-large/indeces.svg) |
