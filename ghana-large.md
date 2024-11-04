@@ -1,8 +1,8 @@
 # ghana-large
 
-## Topography
-
-![](ghana-large/etopo2022.jpg)
+Topography |
+:-------------------------:|
+![](ghana-large/etopo2022.jpg) |
 
 ## EOF
 EOF1                       | EOF2                      
