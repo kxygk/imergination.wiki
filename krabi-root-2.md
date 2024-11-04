@@ -6,6 +6,13 @@ Topography |
 
 Region Corners (Lat/Lon): [[13.071067811865476 97.0] [13.071067811865476 101.0] [6.0 101.0] [6.0 97.0]]
 
+Annual Cycle (First Year Shown) |
+:-------------------------:|
+![](krabi-root-2/year0.svg) |
+
+## EOF Analysis
+
+
 EOF1 | EOF2 | EOF3 | EOF4 |
 :---:|:----:|:----:|:----:|
 ![](./krabi-root-2/sv-0.svg) |![](./krabi-root-2/sv-1.svg) |![](./krabi-root-2/sv-2.svg) |![](./krabi-root-2/sv-3.svg) |
@@ -25,6 +32,8 @@ First Pattern | Second Pattern |
 Climate Indices |
 :-------------------------:|
 ![](krabi-root-2/indeces.svg) |
+
+## Single Pattern Analysis
 
 EOF1 vs Var |
 :-------------------------:|
