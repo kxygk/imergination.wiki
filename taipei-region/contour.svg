@@ -1,0 +1,68 @@
+<?xml version="1.0"?>
+<svg version="1.1" viewBox="0 0 1.5 0.7249999999999943" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g>
+<g fill="none" stroke="none" />
+<g stroke-width="0.0015" stroke="black">
+<line x1="0.05" x2="0.05" y1="0.73" y2="0.69" />
+<line x1="0.15" x2="0.15" y1="0.73" y2="0.69" />
+<line x1="0.25" x2="0.25" y1="0.73" y2="0.69" />
+<line x1="0.35" x2="0.35" y1="0.73" y2="0.69" />
+<line x1="0.45" x2="0.45" y1="0.73" y2="0.69" />
+<line x1="0.55" x2="0.55" y1="0.73" y2="0.69" />
+<line x1="0.65" x2="0.65" y1="0.73" y2="0.69" />
+<line x1="0.75" x2="0.75" y1="0.73" y2="0.69" />
+<line x1="0.85" x2="0.85" y1="0.73" y2="0.69" />
+<line x1="0.95" x2="0.95" y1="0.73" y2="0.69" />
+<line x1="1.05" x2="1.05" y1="0.73" y2="0.69" />
+<line x1="1.15" x2="1.15" y1="0.73" y2="0.69" />
+<line x1="1.25" x2="1.25" y1="0.73" y2="0.69" />
+<line x1="1.35" x2="1.35" y1="0.73" y2="0.69" />
+<line x1="1.45" x2="1.45" y1="0.73" y2="0.69" />
+<g fill="black" font-family="Arial, sans-serif" font-size="3pt" stroke="none" text-anchor="start" transform="translate(0.00375 -0.0075)">
+<text transform="scale(0.015)" x="3.33" y="48.33">120.8°</text>
+<text transform="scale(0.015)" x="10.00" y="48.33">120.9°</text>
+<text transform="scale(0.015)" x="16.67" y="48.33">121.0°</text>
+<text transform="scale(0.015)" x="23.33" y="48.33">121.1°</text>
+<text transform="scale(0.015)" x="30.00" y="48.33">121.2°</text>
+<text transform="scale(0.015)" x="36.67" y="48.33">121.3°</text>
+<text transform="scale(0.015)" x="43.33" y="48.33">121.4°</text>
+<text transform="scale(0.015)" x="50.00" y="48.33">121.5°</text>
+<text transform="scale(0.015)" x="56.67" y="48.33">121.6°</text>
+<text transform="scale(0.015)" x="63.33" y="48.33">121.7°</text>
+<text transform="scale(0.015)" x="70.00" y="48.33">121.8°</text>
+<text transform="scale(0.015)" x="76.67" y="48.33">121.9°</text>
+<text transform="scale(0.015)" x="83.33" y="48.33">122.0°</text>
+<text transform="scale(0.015)" x="90.00" y="48.33">122.1°</text>
+<text transform="scale(0.015)" x="96.67" y="48.33">122.2°</text>
+</g>
+<line x1="0.00" x2="1.50" y1="0.73" y2="0.73" />
+</g>
+<g stroke-width="0.0015" stroke="black">
+<line x1="0.00" x2="0.03" y1="0.68" y2="0.68" />
+<line x1="0.00" x2="0.03" y1="0.57" y2="0.57" />
+<line x1="0.00" x2="0.03" y1="0.47" y2="0.47" />
+<line x1="0.00" x2="0.03" y1="0.38" y2="0.38" />
+<line x1="0.00" x2="0.03" y1="0.28" y2="0.28" />
+<line x1="0.00" x2="0.03" y1="0.17" y2="0.17" />
+<line x1="0.00" x2="0.03" y1="0.08" y2="0.08" />
+<g fill="black" font-family="Arial, sans-serif" font-size="3pt" stroke="none" text-anchor="start" transform="translate(0.025 0.125)">
+<g>
+</g>
+<text transform="scale(0.015)" x="-0.10" y="39.33">24.9°</text>
+<text transform="scale(0.015)" x="-0.10" y="32.67">25.0°</text>
+<text transform="scale(0.015)" x="-0.10" y="26.00">25.1°</text>
+<text transform="scale(0.015)" x="-0.10" y="19.33">25.2°</text>
+<text transform="scale(0.015)" x="-0.10" y="12.67">25.3°</text>
+<text transform="scale(0.015)" x="-0.10" y="6.00">25.4°</text>
+</g>
+<line x1="0.00" x2="0.00" y1="0.73" y2="0.00" />
+</g>
+</g>
+<g>
+<polyline fill="none" points="0.14,0.73 0.28,0.45 0.69,0.32 0.69,0.22 0.82,0.17 0.99,0.34 1.17,0.34 1.25,0.47 1.07,0.62 1.08,0.73 0.14,0.73" stroke-width="0.05px" stroke="black" />
+</g>
+<g>
+</g>
+</g>
+</svg>
