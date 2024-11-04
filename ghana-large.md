@@ -1,3 +1,5 @@
 #Region: ghana-large
+
 Topography:
-![](./ghana-largeetopo2022.tff)
+
+![](./ghana-large/etopo2022.jpg)
