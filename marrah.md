@@ -6,6 +6,13 @@ Topography |
 
 Region Corners (Lat/Lon): [[14.5 23.400000000000006] [14.5 25.400000000000006] [12.0 25.400000000000006] [12.0 23.400000000000006]]
 
+Annual Cycle (First Year Shown) |
+:-------------------------:|
+![](marrah/year0.svg) |
+
+## EOF Analysis
+
+
 EOF1 | EOF2 | EOF3 | EOF4 |
 :---:|:----:|:----:|:----:|
 ![](./marrah/sv-0.svg) |![](./marrah/sv-1.svg) |![](./marrah/sv-2.svg) |![](./marrah/sv-3.svg) |
@@ -25,6 +32,8 @@ First Pattern | Second Pattern |
 Climate Indices |
 :-------------------------:|
 ![](marrah/indeces.svg) |
+
+## Single Pattern Analysis
 
 EOF1 vs Var |
 :-------------------------:|
