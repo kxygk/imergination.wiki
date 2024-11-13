@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<svg height="400" version="1.1" viewBox="0 0 1000 400" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="50.00" x2="50.00" y1="380.00" y2="20.00" />
+<line x1="950.00" x2="950.00" y1="380.00" y2="20.00" />
+<line x1="50.00" x2="950.00" y1="380.00" y2="380.00" />
+<line x1="50.00" x2="950.00" y1="289.09" y2="289.09" />
+<line x1="50.00" x2="950.00" y1="198.18" y2="198.18" />
+<line x1="50.00" x2="950.00" y1="107.27" y2="107.27" />
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="20.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="50.00" y="20.00">Counts</text>
+</g>
+<g fill="none" stroke-width="20" stroke="black">
+<line x1="500.00" x2="500.00" y1="280.00" y2="380.00" />
+<line x1="590.00" x2="590.00" y1="98.18" y2="380.00" />
+<line x1="680.00" x2="680.00" y1="134.55" y2="380.00" />
+<line x1="770.00" x2="770.00" y1="52.73" y2="380.00" />
+<line x1="860.00" x2="860.00" y1="89.09" y2="380.00" />
+<line x1="950.00" x2="950.00" y1="261.82" y2="380.00" />
+</g>
+<g stroke="black">
+<line x1="50.00" x2="50.00" y1="380.00" y2="390.00" />
+<line x1="950.00" x2="950.00" y1="380.00" y2="390.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="50.00" y="400.57">0</text>
+<text x="950.00" y="400.57">10</text>
+</g>
+<line x1="50.00" x2="950.00" y1="380.00" y2="380.00" />
+</g>
+<g stroke="black">
+<line x1="50.00" x2="38.00" y1="380.00" y2="380.00" />
+<line x1="50.00" x2="38.00" y1="289.09" y2="289.09" />
+<line x1="50.00" x2="38.00" y1="198.18" y2="198.18" />
+<line x1="50.00" x2="38.00" y1="107.27" y2="107.27" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="41.00" y="371.00">0</text>
+<text x="41.00" y="280.09">10</text>
+<text x="41.00" y="189.18">20</text>
+<text x="41.00" y="98.27">30</text>
+</g>
+<line x1="50.00" x2="50.00" y1="380.00" y2="20.00" />
+</g>
+</g>
+</svg>
