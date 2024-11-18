@@ -35,6 +35,9 @@ Climate Indices |
 
 ## Single Pattern Analysis
 
+EOF1 Index |
+:-------------------------:|
+![](marrah/eof1/index.svg) |
 EOF1 vs Var |
 :-------------------------:|
 ![](marrah/eof1/noise-1d-var-stats.svg) |

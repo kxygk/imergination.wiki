@@ -68,10 +68,10 @@
 <g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
 <text x="-9.00" y="711.00">0</text>
 <text x="-9.00" y="590.99">10000</text>
-<text x="-9.00" y="470.98">20000</text>
-<text x="-9.00" y="350.97">30000</text>
-<text x="-9.00" y="230.96">40000</text>
-<text x="-9.00" y="110.95">50000</text>
+<text x="-9.00" y="470.98">2.0E+04</text>
+<text x="-9.00" y="350.97">3.0E+04</text>
+<text x="-9.00" y="230.96">4.0E+04</text>
+<text x="-9.00" y="110.95">5.0E+04</text>
 </g>
 <line x1="0.00" x2="0.00" y1="720.00" y2="0.00" />
 </g>
