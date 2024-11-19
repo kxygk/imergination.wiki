@@ -41,7 +41,3 @@ EOF1 Index |
 EOF1 vs Var |
 :-------------------------:|
 ![](ghana-large/eof1/noise-1d-var-stats.svg) |
-
-EOF1 vs Standard Deviation |
-:-------------------------:|
-![](ghana-large/eof1/noise-1d-std-stats.svg) |

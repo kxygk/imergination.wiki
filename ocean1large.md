@@ -41,7 +41,3 @@ EOF1 Index |
 EOF1 vs Var |
 :-------------------------:|
 ![](ocean1large/eof1/noise-1d-var-stats.svg) |
-
-EOF1 vs Standard Deviation |
-:-------------------------:|
-![](ocean1large/eof1/noise-1d-std-stats.svg) |

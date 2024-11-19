@@ -41,7 +41,3 @@ EOF1 Index |
 EOF1 vs Var |
 :-------------------------:|
 ![](marrah/eof1/noise-1d-var-stats.svg) |
-
-EOF1 vs Standard Deviation |
-:-------------------------:|
-![](marrah/eof1/noise-1d-std-stats.svg) |
