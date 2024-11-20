@@ -17,8 +17,7 @@
 <line x1="90.00" x2="910.00" y1="278.26" y2="278.26" />
 </g>
 <g>
-<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">
-</text>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">#49</text>
 </g>
 <g>
 <text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="90.00">deviation from mean</text>
@@ -98,8 +97,7 @@
 <line x1="90.00" x2="910.00" y1="278.26" y2="278.26" />
 </g>
 <g>
-<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">
-</text>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">#52</text>
 </g>
 <g>
 <text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="90.00">deviation from mean</text>
@@ -179,8 +177,7 @@
 <line x1="90.00" x2="910.00" y1="278.26" y2="278.26" />
 </g>
 <g>
-<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">
-</text>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">#7</text>
 </g>
 <g>
 <text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="90.00">deviation from mean</text>
@@ -265,8 +262,7 @@
 <line x1="90.00" x2="910.00" y1="278.26" y2="278.26" />
 </g>
 <g>
-<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">
-</text>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">#93</text>
 </g>
 <g>
 <text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="90.00">deviation from mean</text>
@@ -339,129 +335,9 @@
 <text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="90.00">EOF1 strength</text>
 </g>
 <g>
-<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="90.00">standard deviation</text>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="90.00">variance</text>
 </g>
-<g>
-<circle cx="94.26" cy="907.65" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="100.86" cy="894.86" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="102.08" cy="906.17" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="102.54" cy="904.42" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="106.37" cy="904.52" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="110.12" cy="904.57" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="111.65" cy="894.69" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="112.56" cy="901.22" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="122.31" cy="872.03" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="128.50" cy="895.07" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="128.86" cy="893.64" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="134.23" cy="873.64" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="138.74" cy="893.15" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="140.89" cy="888.61" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="141.05" cy="892.97" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="141.88" cy="886.16" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="141.94" cy="892.07" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="142.88" cy="882.02" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="147.03" cy="887.21" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="148.43" cy="887.31" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="150.35" cy="893.21" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="167.07" cy="877.15" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="177.59" cy="885.62" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="184.54" cy="877.55" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="199.58" cy="883.21" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="207.08" cy="865.47" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="211.99" cy="876.29" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="213.99" cy="840.46" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="233.64" cy="847.19" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="242.62" cy="851.93" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="243.10" cy="877.13" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="247.48" cy="857.27" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="248.95" cy="862.41" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="250.20" cy="839.44" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="252.05" cy="864.28" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="263.46" cy="861.27" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="263.54" cy="861.28" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="268.07" cy="852.31" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="270.45" cy="844.43" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="274.86" cy="853.21" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="280.49" cy="879.38" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="288.78" cy="779.36" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="299.25" cy="771.23" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="306.54" cy="773.02" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="315.50" cy="831.16" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="321.28" cy="777.51" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="322.10" cy="733.35" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="335.97" cy="767.23" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="339.84" cy="840.60" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="343.60" cy="800.45" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="353.87" cy="829.78" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="360.74" cy="788.56" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="367.18" cy="764.87" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="377.78" cy="827.58" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="378.24" cy="773.80" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="382.60" cy="814.05" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="387.48" cy="779.44" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="388.28" cy="767.48" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="389.46" cy="823.10" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="391.50" cy="745.24" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="406.31" cy="820.32" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="406.33" cy="761.71" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="411.87" cy="814.36" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="413.90" cy="770.68" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="416.60" cy="784.67" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="417.92" cy="781.90" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="420.13" cy="776.49" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="431.28" cy="710.63" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="431.29" cy="818.79" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="431.53" cy="797.09" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="442.89" cy="859.65" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="447.44" cy="761.57" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="457.98" cy="804.15" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="459.23" cy="793.19" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="461.48" cy="779.66" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="464.33" cy="774.48" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="464.47" cy="783.84" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="466.06" cy="773.15" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="469.87" cy="751.67" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="479.57" cy="775.95" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="484.82" cy="773.41" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="491.76" cy="790.89" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="492.36" cy="617.70" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="497.45" cy="691.30" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="517.12" cy="780.86" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="521.88" cy="714.14" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="524.70" cy="759.16" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="527.59" cy="773.67" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="545.63" cy="811.19" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="545.68" cy="700.36" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="549.59" cy="670.70" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="550.20" cy="764.97" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="552.46" cy="731.76" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="555.53" cy="800.52" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="558.82" cy="590.94" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="561.52" cy="757.24" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="561.55" cy="646.52" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="566.12" cy="759.47" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="576.88" cy="761.26" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="583.43" cy="754.77" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="587.75" cy="691.15" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="599.61" cy="755.73" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="600.20" cy="578.26" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="601.91" cy="671.35" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="611.15" cy="723.22" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="644.29" cy="763.37" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="651.14" cy="605.53" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="667.76" cy="730.81" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="682.89" cy="603.56" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="699.41" cy="637.18" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="699.44" cy="164.55" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="718.32" cy="765.24" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="719.67" cy="761.31" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="745.29" cy="600.37" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="769.38" cy="730.53" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="777.97" cy="583.68" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="822.85" cy="675.07" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="906.91" cy="560.57" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-<circle cx="910.00" cy="770.70" fill="none" r="6.666666666666667" stroke-width="3" stroke="#0004" />
-</g>
+<polyline dy="-10.0" fill="none" points="94.26,906.33 910.00,583.88" stroke-width="5.0" stroke="#aaa" />
 <g>
 <text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="94.26" y="907.65">83</text>
 <text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="100.86" y="894.86">58</text>
@@ -749,8 +625,7 @@
 <line x1="90.00" x2="910.00" y1="278.26" y2="278.26" />
 </g>
 <g>
-<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">
-</text>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">#30</text>
 </g>
 <g>
 <text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="90.00">deviation from mean</text>
@@ -830,8 +705,7 @@
 <line x1="90.00" x2="910.00" y1="278.26" y2="278.26" />
 </g>
 <g>
-<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">
-</text>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">#62</text>
 </g>
 <g>
 <text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="90.00">deviation from mean</text>
@@ -912,8 +786,7 @@
 <line x1="90.00" x2="910.00" y1="278.26" y2="278.26" />
 </g>
 <g>
-<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">
-</text>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">#39</text>
 </g>
 <g>
 <text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="90.00">deviation from mean</text>
@@ -993,8 +866,7 @@
 <line x1="90.00" x2="910.00" y1="278.26" y2="278.26" />
 </g>
 <g>
-<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">
-</text>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">#29</text>
 </g>
 <g>
 <text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="90.00">deviation from mean</text>
