@@ -4,7 +4,7 @@ Topography |
 :-------------------------:|
 ![](ocean1/etopo2022.jpg) |
 
-Region Corners (Lat/Lon): [[1.0 -2.0] [1.0 2.0] [-1.0 2.0] [-1.0 -2.0]]
+Region Corners (Lat/Lon): [[1.0 -1.0] [1.0 1.0] [-1.5 1.0] [-1.5 -1.0]]
 
 Annual Cycle (First Year Shown) |
 :-------------------------:|
@@ -41,7 +41,3 @@ EOF1 Index |
 EOF1 vs Var |
 :-------------------------:|
 ![](ocean1/eof1/noise-1d-var-stats.svg) |
-
-EOF1 vs Standard Deviation |
-:-------------------------:|
-![](ocean1/eof1/noise-1d-std-stats.svg) |

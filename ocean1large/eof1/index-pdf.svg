@@ -5,8 +5,7 @@
 <line x1="90.00" x2="90.00" y1="364.00" y2="36.00" />
 <line x1="910.00" x2="910.00" y1="364.00" y2="36.00" />
 <line x1="90.00" x2="910.00" y1="364.00" y2="364.00" />
-<line x1="90.00" x2="910.00" y1="244.73" y2="244.73" />
-<line x1="90.00" x2="910.00" y1="125.45" y2="125.45" />
+<line x1="90.00" x2="910.00" y1="177.64" y2="177.64" />
 </g>
 <g>
 <text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="36.00">deviation from mean</text>
@@ -15,13 +14,16 @@
 <text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="36.00">Counts</text>
 </g>
 <g fill="none" stroke-width="20" stroke="black">
-<line x1="418.00" x2="418.00" y1="352.07" y2="364.00" />
-<line x1="500.00" x2="500.00" y1="161.24" y2="364.00" />
-<line x1="582.00" x2="582.00" y1="65.82" y2="364.00" />
-<line x1="664.00" x2="664.00" y1="149.31" y2="364.00" />
-<line x1="746.00" x2="746.00" y1="65.82" y2="364.00" />
-<line x1="828.00" x2="828.00" y1="113.53" y2="364.00" />
-<line x1="910.00" x2="910.00" y1="208.95" y2="364.00" />
+<line x1="172.00" x2="172.00" y1="326.73" y2="364.00" />
+<line x1="254.00" x2="254.00" y1="121.73" y2="364.00" />
+<line x1="336.00" x2="336.00" y1="121.73" y2="364.00" />
+<line x1="418.00" x2="418.00" y1="103.09" y2="364.00" />
+<line x1="500.00" x2="500.00" y1="103.09" y2="364.00" />
+<line x1="582.00" x2="582.00" y1="103.09" y2="364.00" />
+<line x1="664.00" x2="664.00" y1="65.82" y2="364.00" />
+<line x1="746.00" x2="746.00" y1="140.36" y2="364.00" />
+<line x1="828.00" x2="828.00" y1="121.73" y2="364.00" />
+<line x1="910.00" x2="910.00" y1="196.27" y2="364.00" />
 </g>
 <g stroke="black">
 <line x1="90.00" x2="90.00" y1="364.00" y2="374.00" />
@@ -34,12 +36,10 @@
 </g>
 <g stroke="black">
 <line x1="90.00" x2="78.00" y1="364.00" y2="364.00" />
-<line x1="90.00" x2="78.00" y1="244.73" y2="244.73" />
-<line x1="90.00" x2="78.00" y1="125.45" y2="125.45" />
+<line x1="90.00" x2="78.00" y1="177.64" y2="177.64" />
 <g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
 <text x="81.00" y="355.00">0</text>
-<text x="81.00" y="235.73">10</text>
-<text x="81.00" y="116.45">20</text>
+<text x="81.00" y="168.64">10</text>
 </g>
 <line x1="90.00" x2="90.00" y1="364.00" y2="36.00" />
 </g>
