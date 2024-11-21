@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+<svg height="400" version="1.1" viewBox="0 0 1000 400" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="90.00" x2="90.00" y1="364.00" y2="36.00" />
+<line x1="910.00" x2="910.00" y1="364.00" y2="36.00" />
+<line x1="90.00" x2="910.00" y1="364.00" y2="364.00" />
+<line x1="90.00" x2="910.00" y1="317.41" y2="317.41" />
+<line x1="90.00" x2="910.00" y1="270.82" y2="270.82" />
+<line x1="90.00" x2="910.00" y1="224.23" y2="224.23" />
+<line x1="90.00" x2="910.00" y1="177.64" y2="177.64" />
+<line x1="90.00" x2="910.00" y1="131.05" y2="131.05" />
+<line x1="90.00" x2="910.00" y1="84.45" y2="84.45" />
+<line x1="90.00" x2="910.00" y1="37.86" y2="37.86" />
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="36.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="36.00">Counts</text>
+</g>
+<g fill="none" stroke-width="20" stroke="black">
+<line x1="90.00" x2="90.00" y1="65.82" y2="364.00" />
+<line x1="172.00" x2="172.00" y1="298.77" y2="364.00" />
+<line x1="254.00" x2="254.00" y1="326.73" y2="364.00" />
+<line x1="336.00" x2="336.00" y1="340.70" y2="364.00" />
+<line x1="418.00" x2="418.00" y1="331.39" y2="364.00" />
+<line x1="500.00" x2="500.00" y1="350.02" y2="364.00" />
+<line x1="582.00" x2="582.00" y1="336.05" y2="364.00" />
+<line x1="664.00" x2="664.00" y1="350.02" y2="364.00" />
+<line x1="746.00" x2="746.00" y1="340.70" y2="364.00" />
+<line x1="828.00" x2="828.00" y1="350.02" y2="364.00" />
+<line x1="910.00" x2="910.00" y1="359.34" y2="364.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="90.00" y1="364.00" y2="374.00" />
+<line x1="910.00" x2="910.00" y1="364.00" y2="374.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="90.00" y="384.57">0</text>
+<text x="910.00" y="384.57">10</text>
+</g>
+<line x1="90.00" x2="910.00" y1="364.00" y2="364.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="364.00" y2="364.00" />
+<line x1="90.00" x2="78.00" y1="317.41" y2="317.41" />
+<line x1="90.00" x2="78.00" y1="270.82" y2="270.82" />
+<line x1="90.00" x2="78.00" y1="224.23" y2="224.23" />
+<line x1="90.00" x2="78.00" y1="177.64" y2="177.64" />
+<line x1="90.00" x2="78.00" y1="131.05" y2="131.05" />
+<line x1="90.00" x2="78.00" y1="84.45" y2="84.45" />
+<line x1="90.00" x2="78.00" y1="37.86" y2="37.86" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="355.00">0</text>
+<text x="81.00" y="308.41">10</text>
+<text x="81.00" y="261.82">20</text>
+<text x="81.00" y="215.23">30</text>
+<text x="81.00" y="168.64">40</text>
+<text x="81.00" y="122.05">50</text>
+<text x="81.00" y="75.45">60</text>
+<text x="81.00" y="28.86">70</text>
+</g>
+<line x1="90.00" x2="90.00" y1="364.00" y2="36.00" />
+</g>
+</g>
+</svg>
