@@ -35,10 +35,9 @@ Climate Indices |
 
 ## Single Pattern Analysis
 
+EOF1 Index |
+:-------------------------:|
+![](togo/eof1/index.svg) |
 EOF1 vs Var |
 :-------------------------:|
 ![](togo/eof1/noise-1d-var-stats.svg) |
-
-EOF1 vs Standard Deviation |
-:-------------------------:|
-![](togo/eof1/noise-1d-std-stats.svg) |
