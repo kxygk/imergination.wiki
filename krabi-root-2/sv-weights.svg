@@ -59,7 +59,7 @@
 <line x1="0.00" x2="-12.00" y1="232.46" y2="232.46" />
 <g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
 <text x="-9.00" y="711.00">0</text>
-<text x="-9.00" y="223.46">100000</text>
+<text x="-9.00" y="223.46">1.0E+05</text>
 </g>
 <line x1="0.00" x2="0.00" y1="720.00" y2="0.00" />
 </g>
