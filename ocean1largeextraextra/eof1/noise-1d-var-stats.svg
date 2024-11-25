@@ -1,0 +1,2031 @@
+<?xml version="1.0"?>
+<svg height="3000" version="1.1" viewBox="0 0 3000 3000" width="3000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="1000" version="1.1" viewBox="0 0 1000 1000" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="500" version="1.1" viewBox="0 0 1000 500" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+<line x1="269.82" x2="269.82" y1="455.00" y2="45.00" />
+<line x1="449.65" x2="449.65" y1="455.00" y2="45.00" />
+<line x1="629.47" x2="629.47" y1="455.00" y2="45.00" />
+<line x1="809.30" x2="809.30" y1="455.00" y2="45.00" />
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="910.00" y1="363.65" y2="363.65" />
+<line x1="90.00" x2="910.00" y1="272.29" y2="272.29" />
+<line x1="90.00" x2="910.00" y1="180.94" y2="180.94" />
+<line x1="90.00" x2="910.00" y1="89.58" y2="89.58" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="82.27">Original #21</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="45.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="45.00">Counts</text>
+</g>
+<g fill="none" stroke-width="10" stroke="#ffb2b0">
+<line x1="90.00" x2="90.00" y1="96.89" y2="455.00" />
+<line x1="111.58" x2="111.58" y1="272.29" y2="455.00" />
+<line x1="133.16" x2="133.16" y1="285.99" y2="455.00" />
+<line x1="154.74" x2="154.74" y1="276.86" y2="455.00" />
+<line x1="176.32" x2="176.32" y1="265.90" y2="455.00" />
+<line x1="197.89" x2="197.89" y1="329.84" y2="455.00" />
+<line x1="219.47" x2="219.47" y1="385.57" y2="455.00" />
+<line x1="241.05" x2="241.05" y1="404.75" y2="455.00" />
+<line x1="262.63" x2="262.63" y1="432.16" y2="455.00" />
+<line x1="284.21" x2="284.21" y1="442.21" y2="455.00" />
+<line x1="305.79" x2="305.79" y1="448.61" y2="455.00" />
+<line x1="327.37" x2="327.37" y1="454.09" y2="455.00" />
+<line x1="348.95" x2="348.95" y1="454.09" y2="455.00" />
+<line x1="370.53" x2="370.53" y1="452.26" y2="455.00" />
+<line x1="456.84" x2="456.84" y1="454.09" y2="455.00" />
+<line x1="478.42" x2="478.42" y1="454.09" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="90.00" y1="455.00" y2="465.00" />
+<line x1="269.82" x2="269.82" y1="455.00" y2="465.00" />
+<line x1="449.65" x2="449.65" y1="455.00" y2="465.00" />
+<line x1="629.47" x2="629.47" y1="455.00" y2="465.00" />
+<line x1="809.30" x2="809.30" y1="455.00" y2="465.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="90.00" y="475.57">0</text>
+<text x="269.82" y="475.57">100</text>
+<text x="449.65" y="475.57">200</text>
+<text x="629.47" y="475.57">300</text>
+<text x="809.30" y="475.57">400</text>
+</g>
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="78.00" y1="363.65" y2="363.65" />
+<line x1="90.00" x2="78.00" y1="272.29" y2="272.29" />
+<line x1="90.00" x2="78.00" y1="180.94" y2="180.94" />
+<line x1="90.00" x2="78.00" y1="89.58" y2="89.58" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="446.00">0</text>
+<text x="81.00" y="354.65">100</text>
+<text x="81.00" y="263.29">200</text>
+<text x="81.00" y="171.94">300</text>
+<text x="81.00" y="80.58">400</text>
+</g>
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,500.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="500" version="1.1" viewBox="0 0 1000 500" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="97.81" x2="97.81" y1="455.00" y2="45.00" />
+<line x1="293.05" x2="293.05" y1="455.00" y2="45.00" />
+<line x1="488.29" x2="488.29" y1="455.00" y2="45.00" />
+<line x1="683.52" x2="683.52" y1="455.00" y2="45.00" />
+<line x1="878.76" x2="878.76" y1="455.00" y2="45.00" />
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="910.00" y1="407.09" y2="407.09" />
+<line x1="90.00" x2="910.00" y1="359.18" y2="359.18" />
+<line x1="90.00" x2="910.00" y1="311.27" y2="311.27" />
+<line x1="90.00" x2="910.00" y1="263.37" y2="263.37" />
+<line x1="90.00" x2="910.00" y1="215.46" y2="215.46" />
+<line x1="90.00" x2="910.00" y1="167.55" y2="167.55" />
+<line x1="90.00" x2="910.00" y1="119.64" y2="119.64" />
+<line x1="90.00" x2="910.00" y1="71.73" y2="71.73" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="82.27">No-EOF1 #21</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="45.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="45.00">Counts</text>
+</g>
+<g fill="none" stroke-width="10" stroke="#ffb2b0">
+<line x1="394.57" x2="394.57" y1="454.04" y2="455.00" />
+<line x1="418.00" x2="418.00" y1="445.42" y2="455.00" />
+<line x1="441.43" x2="441.43" y1="423.38" y2="455.00" />
+<line x1="464.86" x2="464.86" y1="338.10" y2="455.00" />
+<line x1="488.29" x2="488.29" y1="84.19" y2="455.00" />
+<line x1="511.71" x2="511.71" y1="361.58" y2="455.00" />
+<line x1="535.14" x2="535.14" y1="412.36" y2="455.00" />
+<line x1="558.57" x2="558.57" y1="425.78" y2="455.00" />
+<line x1="582.00" x2="582.00" y1="443.50" y2="455.00" />
+<line x1="605.43" x2="605.43" y1="451.17" y2="455.00" />
+<line x1="628.86" x2="628.86" y1="452.13" y2="455.00" />
+<line x1="652.29" x2="652.29" y1="454.04" y2="455.00" />
+<line x1="675.71" x2="675.71" y1="453.08" y2="455.00" />
+<line x1="699.14" x2="699.14" y1="454.04" y2="455.00" />
+<line x1="769.43" x2="769.43" y1="454.52" y2="455.00" />
+<line x1="792.86" x2="792.86" y1="454.04" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="97.81" x2="97.81" y1="455.00" y2="465.00" />
+<line x1="293.05" x2="293.05" y1="455.00" y2="465.00" />
+<line x1="488.29" x2="488.29" y1="455.00" y2="465.00" />
+<line x1="683.52" x2="683.52" y1="455.00" y2="465.00" />
+<line x1="878.76" x2="878.76" y1="455.00" y2="465.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="97.81" y="475.57">-200</text>
+<text x="293.05" y="475.57">-100</text>
+<text x="488.29" y="475.57">0</text>
+<text x="683.52" y="475.57">100</text>
+<text x="878.76" y="475.57">200</text>
+</g>
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="78.00" y1="407.09" y2="407.09" />
+<line x1="90.00" x2="78.00" y1="359.18" y2="359.18" />
+<line x1="90.00" x2="78.00" y1="311.27" y2="311.27" />
+<line x1="90.00" x2="78.00" y1="263.37" y2="263.37" />
+<line x1="90.00" x2="78.00" y1="215.46" y2="215.46" />
+<line x1="90.00" x2="78.00" y1="167.55" y2="167.55" />
+<line x1="90.00" x2="78.00" y1="119.64" y2="119.64" />
+<line x1="90.00" x2="78.00" y1="71.73" y2="71.73" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="446.00">0</text>
+<text x="81.00" y="398.09">100</text>
+<text x="81.00" y="350.18">200</text>
+<text x="81.00" y="302.27">300</text>
+<text x="81.00" y="254.37">400</text>
+<text x="81.00" y="206.46">500</text>
+<text x="81.00" y="158.55">600</text>
+<text x="81.00" y="110.64">700</text>
+<text x="81.00" y="62.73">800</text>
+</g>
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+</g>
+</svg>
+</g>
+<g transform="matrix(1.00,0.00,0.00,1.00,1000.00,0.00)">
+<svg height="1000" version="1.1" viewBox="0 0 1000 1000" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="500" version="1.1" viewBox="0 0 1000 500" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+<line x1="269.82" x2="269.82" y1="455.00" y2="45.00" />
+<line x1="449.65" x2="449.65" y1="455.00" y2="45.00" />
+<line x1="629.47" x2="629.47" y1="455.00" y2="45.00" />
+<line x1="809.30" x2="809.30" y1="455.00" y2="45.00" />
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="910.00" y1="363.65" y2="363.65" />
+<line x1="90.00" x2="910.00" y1="272.29" y2="272.29" />
+<line x1="90.00" x2="910.00" y1="180.94" y2="180.94" />
+<line x1="90.00" x2="910.00" y1="89.58" y2="89.58" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="82.27">Original #41</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="45.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="45.00">Counts</text>
+</g>
+<g fill="none" stroke-width="10" stroke="#ffb2b0">
+<line x1="90.00" x2="90.00" y1="107.85" y2="455.00" />
+<line x1="111.58" x2="111.58" y1="261.33" y2="455.00" />
+<line x1="133.16" x2="133.16" y1="353.60" y2="455.00" />
+<line x1="154.74" x2="154.74" y1="401.10" y2="455.00" />
+<line x1="176.32" x2="176.32" y1="398.36" y2="455.00" />
+<line x1="197.89" x2="197.89" y1="377.35" y2="455.00" />
+<line x1="219.47" x2="219.47" y1="370.04" y2="455.00" />
+<line x1="241.05" x2="241.05" y1="339.89" y2="455.00" />
+<line x1="262.63" x2="262.63" y1="355.42" y2="455.00" />
+<line x1="284.21" x2="284.21" y1="360.90" y2="455.00" />
+<line x1="305.79" x2="305.79" y1="394.71" y2="455.00" />
+<line x1="327.37" x2="327.37" y1="414.80" y2="455.00" />
+<line x1="348.95" x2="348.95" y1="439.47" y2="455.00" />
+<line x1="370.53" x2="370.53" y1="438.56" y2="455.00" />
+<line x1="392.11" x2="392.11" y1="449.52" y2="455.00" />
+<line x1="413.68" x2="413.68" y1="452.26" y2="455.00" />
+<line x1="435.26" x2="435.26" y1="453.17" y2="455.00" />
+<line x1="456.84" x2="456.84" y1="452.26" y2="455.00" />
+<line x1="478.42" x2="478.42" y1="454.09" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="90.00" y1="455.00" y2="465.00" />
+<line x1="269.82" x2="269.82" y1="455.00" y2="465.00" />
+<line x1="449.65" x2="449.65" y1="455.00" y2="465.00" />
+<line x1="629.47" x2="629.47" y1="455.00" y2="465.00" />
+<line x1="809.30" x2="809.30" y1="455.00" y2="465.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="90.00" y="475.57">0</text>
+<text x="269.82" y="475.57">100</text>
+<text x="449.65" y="475.57">200</text>
+<text x="629.47" y="475.57">300</text>
+<text x="809.30" y="475.57">400</text>
+</g>
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="78.00" y1="363.65" y2="363.65" />
+<line x1="90.00" x2="78.00" y1="272.29" y2="272.29" />
+<line x1="90.00" x2="78.00" y1="180.94" y2="180.94" />
+<line x1="90.00" x2="78.00" y1="89.58" y2="89.58" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="446.00">0</text>
+<text x="81.00" y="354.65">100</text>
+<text x="81.00" y="263.29">200</text>
+<text x="81.00" y="171.94">300</text>
+<text x="81.00" y="80.58">400</text>
+</g>
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,500.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="500" version="1.1" viewBox="0 0 1000 500" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="97.81" x2="97.81" y1="455.00" y2="45.00" />
+<line x1="293.05" x2="293.05" y1="455.00" y2="45.00" />
+<line x1="488.29" x2="488.29" y1="455.00" y2="45.00" />
+<line x1="683.52" x2="683.52" y1="455.00" y2="45.00" />
+<line x1="878.76" x2="878.76" y1="455.00" y2="45.00" />
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="910.00" y1="407.09" y2="407.09" />
+<line x1="90.00" x2="910.00" y1="359.18" y2="359.18" />
+<line x1="90.00" x2="910.00" y1="311.27" y2="311.27" />
+<line x1="90.00" x2="910.00" y1="263.37" y2="263.37" />
+<line x1="90.00" x2="910.00" y1="215.46" y2="215.46" />
+<line x1="90.00" x2="910.00" y1="167.55" y2="167.55" />
+<line x1="90.00" x2="910.00" y1="119.64" y2="119.64" />
+<line x1="90.00" x2="910.00" y1="71.73" y2="71.73" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="82.27">No-EOF1 #41</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="45.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="45.00">Counts</text>
+</g>
+<g fill="none" stroke-width="10" stroke="#ffb2b0">
+<line x1="347.71" x2="347.71" y1="453.56" y2="455.00" />
+<line x1="371.14" x2="371.14" y1="452.13" y2="455.00" />
+<line x1="394.57" x2="394.57" y1="443.98" y2="455.00" />
+<line x1="418.00" x2="418.00" y1="433.92" y2="455.00" />
+<line x1="441.43" x2="441.43" y1="416.19" y2="455.00" />
+<line x1="464.86" x2="464.86" y1="374.99" y2="455.00" />
+<line x1="488.29" x2="488.29" y1="82.27" y2="455.00" />
+<line x1="511.71" x2="511.71" y1="372.60" y2="455.00" />
+<line x1="535.14" x2="535.14" y1="399.91" y2="455.00" />
+<line x1="558.57" x2="558.57" y1="433.92" y2="455.00" />
+<line x1="582.00" x2="582.00" y1="441.59" y2="455.00" />
+<line x1="605.43" x2="605.43" y1="444.94" y2="455.00" />
+<line x1="628.86" x2="628.86" y1="451.17" y2="455.00" />
+<line x1="652.29" x2="652.29" y1="453.56" y2="455.00" />
+<line x1="675.71" x2="675.71" y1="453.08" y2="455.00" />
+<line x1="699.14" x2="699.14" y1="454.04" y2="455.00" />
+<line x1="722.57" x2="722.57" y1="454.52" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="97.81" x2="97.81" y1="455.00" y2="465.00" />
+<line x1="293.05" x2="293.05" y1="455.00" y2="465.00" />
+<line x1="488.29" x2="488.29" y1="455.00" y2="465.00" />
+<line x1="683.52" x2="683.52" y1="455.00" y2="465.00" />
+<line x1="878.76" x2="878.76" y1="455.00" y2="465.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="97.81" y="475.57">-200</text>
+<text x="293.05" y="475.57">-100</text>
+<text x="488.29" y="475.57">0</text>
+<text x="683.52" y="475.57">100</text>
+<text x="878.76" y="475.57">200</text>
+</g>
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="78.00" y1="407.09" y2="407.09" />
+<line x1="90.00" x2="78.00" y1="359.18" y2="359.18" />
+<line x1="90.00" x2="78.00" y1="311.27" y2="311.27" />
+<line x1="90.00" x2="78.00" y1="263.37" y2="263.37" />
+<line x1="90.00" x2="78.00" y1="215.46" y2="215.46" />
+<line x1="90.00" x2="78.00" y1="167.55" y2="167.55" />
+<line x1="90.00" x2="78.00" y1="119.64" y2="119.64" />
+<line x1="90.00" x2="78.00" y1="71.73" y2="71.73" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="446.00">0</text>
+<text x="81.00" y="398.09">100</text>
+<text x="81.00" y="350.18">200</text>
+<text x="81.00" y="302.27">300</text>
+<text x="81.00" y="254.37">400</text>
+<text x="81.00" y="206.46">500</text>
+<text x="81.00" y="158.55">600</text>
+<text x="81.00" y="110.64">700</text>
+<text x="81.00" y="62.73">800</text>
+</g>
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+</g>
+</svg>
+</g>
+<g transform="matrix(1.00,0.00,0.00,1.00,2000.00,0.00)">
+<svg height="1000" version="1.1" viewBox="0 0 1000 1000" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="500" version="1.1" viewBox="0 0 1000 500" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+<line x1="269.82" x2="269.82" y1="455.00" y2="45.00" />
+<line x1="449.65" x2="449.65" y1="455.00" y2="45.00" />
+<line x1="629.47" x2="629.47" y1="455.00" y2="45.00" />
+<line x1="809.30" x2="809.30" y1="455.00" y2="45.00" />
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="910.00" y1="363.65" y2="363.65" />
+<line x1="90.00" x2="910.00" y1="272.29" y2="272.29" />
+<line x1="90.00" x2="910.00" y1="180.94" y2="180.94" />
+<line x1="90.00" x2="910.00" y1="89.58" y2="89.58" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="82.27">Original #63</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="45.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="45.00">Counts</text>
+</g>
+<g fill="none" stroke-width="10" stroke="#ffb2b0">
+<line x1="90.00" x2="90.00" y1="88.67" y2="455.00" />
+<line x1="111.58" x2="111.58" y1="280.51" y2="455.00" />
+<line x1="133.16" x2="133.16" y1="373.69" y2="455.00" />
+<line x1="154.74" x2="154.74" y1="405.67" y2="455.00" />
+<line x1="176.32" x2="176.32" y1="426.68" y2="455.00" />
+<line x1="197.89" x2="197.89" y1="422.11" y2="455.00" />
+<line x1="219.47" x2="219.47" y1="424.85" y2="455.00" />
+<line x1="241.05" x2="241.05" y1="407.50" y2="455.00" />
+<line x1="262.63" x2="262.63" y1="409.32" y2="455.00" />
+<line x1="284.21" x2="284.21" y1="391.05" y2="455.00" />
+<line x1="305.79" x2="305.79" y1="388.31" y2="455.00" />
+<line x1="327.37" x2="327.37" y1="378.26" y2="455.00" />
+<line x1="348.95" x2="348.95" y1="378.26" y2="455.00" />
+<line x1="370.53" x2="370.53" y1="395.62" y2="455.00" />
+<line x1="392.11" x2="392.11" y1="402.01" y2="455.00" />
+<line x1="413.68" x2="413.68" y1="412.06" y2="455.00" />
+<line x1="435.26" x2="435.26" y1="427.59" y2="455.00" />
+<line x1="456.84" x2="456.84" y1="440.38" y2="455.00" />
+<line x1="478.42" x2="478.42" y1="440.38" y2="455.00" />
+<line x1="500.00" x2="500.00" y1="446.78" y2="455.00" />
+<line x1="521.58" x2="521.58" y1="450.43" y2="455.00" />
+<line x1="543.16" x2="543.16" y1="450.43" y2="455.00" />
+<line x1="586.32" x2="586.32" y1="454.09" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="90.00" y1="455.00" y2="465.00" />
+<line x1="269.82" x2="269.82" y1="455.00" y2="465.00" />
+<line x1="449.65" x2="449.65" y1="455.00" y2="465.00" />
+<line x1="629.47" x2="629.47" y1="455.00" y2="465.00" />
+<line x1="809.30" x2="809.30" y1="455.00" y2="465.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="90.00" y="475.57">0</text>
+<text x="269.82" y="475.57">100</text>
+<text x="449.65" y="475.57">200</text>
+<text x="629.47" y="475.57">300</text>
+<text x="809.30" y="475.57">400</text>
+</g>
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="78.00" y1="363.65" y2="363.65" />
+<line x1="90.00" x2="78.00" y1="272.29" y2="272.29" />
+<line x1="90.00" x2="78.00" y1="180.94" y2="180.94" />
+<line x1="90.00" x2="78.00" y1="89.58" y2="89.58" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="446.00">0</text>
+<text x="81.00" y="354.65">100</text>
+<text x="81.00" y="263.29">200</text>
+<text x="81.00" y="171.94">300</text>
+<text x="81.00" y="80.58">400</text>
+</g>
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,500.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="500" version="1.1" viewBox="0 0 1000 500" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="97.81" x2="97.81" y1="455.00" y2="45.00" />
+<line x1="293.05" x2="293.05" y1="455.00" y2="45.00" />
+<line x1="488.29" x2="488.29" y1="455.00" y2="45.00" />
+<line x1="683.52" x2="683.52" y1="455.00" y2="45.00" />
+<line x1="878.76" x2="878.76" y1="455.00" y2="45.00" />
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="910.00" y1="407.09" y2="407.09" />
+<line x1="90.00" x2="910.00" y1="359.18" y2="359.18" />
+<line x1="90.00" x2="910.00" y1="311.27" y2="311.27" />
+<line x1="90.00" x2="910.00" y1="263.37" y2="263.37" />
+<line x1="90.00" x2="910.00" y1="215.46" y2="215.46" />
+<line x1="90.00" x2="910.00" y1="167.55" y2="167.55" />
+<line x1="90.00" x2="910.00" y1="119.64" y2="119.64" />
+<line x1="90.00" x2="910.00" y1="71.73" y2="71.73" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="82.27">No-EOF1 #63</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="45.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="45.00">Counts</text>
+</g>
+<g fill="none" stroke-width="10" stroke="#ffb2b0">
+<line x1="254.00" x2="254.00" y1="454.52" y2="455.00" />
+<line x1="277.43" x2="277.43" y1="454.04" y2="455.00" />
+<line x1="300.86" x2="300.86" y1="454.52" y2="455.00" />
+<line x1="324.29" x2="324.29" y1="451.17" y2="455.00" />
+<line x1="347.71" x2="347.71" y1="449.25" y2="455.00" />
+<line x1="371.14" x2="371.14" y1="442.06" y2="455.00" />
+<line x1="394.57" x2="394.57" y1="437.75" y2="455.00" />
+<line x1="418.00" x2="418.00" y1="431.52" y2="455.00" />
+<line x1="441.43" x2="441.43" y1="422.42" y2="455.00" />
+<line x1="464.86" x2="464.86" y1="338.10" y2="455.00" />
+<line x1="488.29" x2="488.29" y1="155.09" y2="455.00" />
+<line x1="511.71" x2="511.71" y1="386.97" y2="455.00" />
+<line x1="535.14" x2="535.14" y1="408.53" y2="455.00" />
+<line x1="558.57" x2="558.57" y1="419.55" y2="455.00" />
+<line x1="582.00" x2="582.00" y1="434.88" y2="455.00" />
+<line x1="605.43" x2="605.43" y1="443.50" y2="455.00" />
+<line x1="628.86" x2="628.86" y1="443.98" y2="455.00" />
+<line x1="652.29" x2="652.29" y1="449.25" y2="455.00" />
+<line x1="675.71" x2="675.71" y1="452.60" y2="455.00" />
+<line x1="699.14" x2="699.14" y1="452.13" y2="455.00" />
+<line x1="722.57" x2="722.57" y1="454.52" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="97.81" x2="97.81" y1="455.00" y2="465.00" />
+<line x1="293.05" x2="293.05" y1="455.00" y2="465.00" />
+<line x1="488.29" x2="488.29" y1="455.00" y2="465.00" />
+<line x1="683.52" x2="683.52" y1="455.00" y2="465.00" />
+<line x1="878.76" x2="878.76" y1="455.00" y2="465.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="97.81" y="475.57">-200</text>
+<text x="293.05" y="475.57">-100</text>
+<text x="488.29" y="475.57">0</text>
+<text x="683.52" y="475.57">100</text>
+<text x="878.76" y="475.57">200</text>
+</g>
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="78.00" y1="407.09" y2="407.09" />
+<line x1="90.00" x2="78.00" y1="359.18" y2="359.18" />
+<line x1="90.00" x2="78.00" y1="311.27" y2="311.27" />
+<line x1="90.00" x2="78.00" y1="263.37" y2="263.37" />
+<line x1="90.00" x2="78.00" y1="215.46" y2="215.46" />
+<line x1="90.00" x2="78.00" y1="167.55" y2="167.55" />
+<line x1="90.00" x2="78.00" y1="119.64" y2="119.64" />
+<line x1="90.00" x2="78.00" y1="71.73" y2="71.73" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="446.00">0</text>
+<text x="81.00" y="398.09">100</text>
+<text x="81.00" y="350.18">200</text>
+<text x="81.00" y="302.27">300</text>
+<text x="81.00" y="254.37">400</text>
+<text x="81.00" y="206.46">500</text>
+<text x="81.00" y="158.55">600</text>
+<text x="81.00" y="110.64">700</text>
+<text x="81.00" y="62.73">800</text>
+</g>
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,1000.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="1000" version="1.1" viewBox="0 0 1000 1000" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="500" version="1.1" viewBox="0 0 1000 500" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+<line x1="269.82" x2="269.82" y1="455.00" y2="45.00" />
+<line x1="449.65" x2="449.65" y1="455.00" y2="45.00" />
+<line x1="629.47" x2="629.47" y1="455.00" y2="45.00" />
+<line x1="809.30" x2="809.30" y1="455.00" y2="45.00" />
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="910.00" y1="363.65" y2="363.65" />
+<line x1="90.00" x2="910.00" y1="272.29" y2="272.29" />
+<line x1="90.00" x2="910.00" y1="180.94" y2="180.94" />
+<line x1="90.00" x2="910.00" y1="89.58" y2="89.58" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="82.27">Original #112</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="45.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="45.00">Counts</text>
+</g>
+<g fill="none" stroke-width="10" stroke="#ffb2b0">
+<line x1="90.00" x2="90.00" y1="82.27" y2="455.00" />
+<line x1="111.58" x2="111.58" y1="280.51" y2="455.00" />
+<line x1="133.16" x2="133.16" y1="374.61" y2="455.00" />
+<line x1="154.74" x2="154.74" y1="408.41" y2="455.00" />
+<line x1="176.32" x2="176.32" y1="432.16" y2="455.00" />
+<line x1="197.89" x2="197.89" y1="437.64" y2="455.00" />
+<line x1="219.47" x2="219.47" y1="442.21" y2="455.00" />
+<line x1="241.05" x2="241.05" y1="448.61" y2="455.00" />
+<line x1="262.63" x2="262.63" y1="449.52" y2="455.00" />
+<line x1="284.21" x2="284.21" y1="445.86" y2="455.00" />
+<line x1="305.79" x2="305.79" y1="447.69" y2="455.00" />
+<line x1="327.37" x2="327.37" y1="437.64" y2="455.00" />
+<line x1="348.95" x2="348.95" y1="434.90" y2="455.00" />
+<line x1="370.53" x2="370.53" y1="432.16" y2="455.00" />
+<line x1="392.11" x2="392.11" y1="429.42" y2="455.00" />
+<line x1="413.68" x2="413.68" y1="418.46" y2="455.00" />
+<line x1="435.26" x2="435.26" y1="426.68" y2="455.00" />
+<line x1="456.84" x2="456.84" y1="416.63" y2="455.00" />
+<line x1="478.42" x2="478.42" y1="411.15" y2="455.00" />
+<line x1="500.00" x2="500.00" y1="405.67" y2="455.00" />
+<line x1="521.58" x2="521.58" y1="407.50" y2="455.00" />
+<line x1="543.16" x2="543.16" y1="406.58" y2="455.00" />
+<line x1="564.74" x2="564.74" y1="414.80" y2="455.00" />
+<line x1="586.32" x2="586.32" y1="419.37" y2="455.00" />
+<line x1="607.89" x2="607.89" y1="423.03" y2="455.00" />
+<line x1="629.47" x2="629.47" y1="423.03" y2="455.00" />
+<line x1="651.05" x2="651.05" y1="430.33" y2="455.00" />
+<line x1="672.63" x2="672.63" y1="436.73" y2="455.00" />
+<line x1="694.21" x2="694.21" y1="439.47" y2="455.00" />
+<line x1="715.79" x2="715.79" y1="441.30" y2="455.00" />
+<line x1="737.37" x2="737.37" y1="445.86" y2="455.00" />
+<line x1="758.95" x2="758.95" y1="450.43" y2="455.00" />
+<line x1="780.53" x2="780.53" y1="452.26" y2="455.00" />
+<line x1="802.11" x2="802.11" y1="453.17" y2="455.00" />
+<line x1="823.68" x2="823.68" y1="452.26" y2="455.00" />
+<line x1="845.26" x2="845.26" y1="453.17" y2="455.00" />
+<line x1="866.84" x2="866.84" y1="454.09" y2="455.00" />
+<line x1="910.00" x2="910.00" y1="454.09" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="90.00" y1="455.00" y2="465.00" />
+<line x1="269.82" x2="269.82" y1="455.00" y2="465.00" />
+<line x1="449.65" x2="449.65" y1="455.00" y2="465.00" />
+<line x1="629.47" x2="629.47" y1="455.00" y2="465.00" />
+<line x1="809.30" x2="809.30" y1="455.00" y2="465.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="90.00" y="475.57">0</text>
+<text x="269.82" y="475.57">100</text>
+<text x="449.65" y="475.57">200</text>
+<text x="629.47" y="475.57">300</text>
+<text x="809.30" y="475.57">400</text>
+</g>
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="78.00" y1="363.65" y2="363.65" />
+<line x1="90.00" x2="78.00" y1="272.29" y2="272.29" />
+<line x1="90.00" x2="78.00" y1="180.94" y2="180.94" />
+<line x1="90.00" x2="78.00" y1="89.58" y2="89.58" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="446.00">0</text>
+<text x="81.00" y="354.65">100</text>
+<text x="81.00" y="263.29">200</text>
+<text x="81.00" y="171.94">300</text>
+<text x="81.00" y="80.58">400</text>
+</g>
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,500.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="500" version="1.1" viewBox="0 0 1000 500" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="97.81" x2="97.81" y1="455.00" y2="45.00" />
+<line x1="293.05" x2="293.05" y1="455.00" y2="45.00" />
+<line x1="488.29" x2="488.29" y1="455.00" y2="45.00" />
+<line x1="683.52" x2="683.52" y1="455.00" y2="45.00" />
+<line x1="878.76" x2="878.76" y1="455.00" y2="45.00" />
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="910.00" y1="407.09" y2="407.09" />
+<line x1="90.00" x2="910.00" y1="359.18" y2="359.18" />
+<line x1="90.00" x2="910.00" y1="311.27" y2="311.27" />
+<line x1="90.00" x2="910.00" y1="263.37" y2="263.37" />
+<line x1="90.00" x2="910.00" y1="215.46" y2="215.46" />
+<line x1="90.00" x2="910.00" y1="167.55" y2="167.55" />
+<line x1="90.00" x2="910.00" y1="119.64" y2="119.64" />
+<line x1="90.00" x2="910.00" y1="71.73" y2="71.73" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="82.27">No-EOF1 #112</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="45.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="45.00">Counts</text>
+</g>
+<g fill="none" stroke-width="10" stroke="#ffb2b0">
+<line x1="90.00" x2="90.00" y1="454.52" y2="455.00" />
+<line x1="113.43" x2="113.43" y1="454.52" y2="455.00" />
+<line x1="136.86" x2="136.86" y1="454.52" y2="455.00" />
+<line x1="160.29" x2="160.29" y1="454.52" y2="455.00" />
+<line x1="183.71" x2="183.71" y1="453.08" y2="455.00" />
+<line x1="207.14" x2="207.14" y1="452.60" y2="455.00" />
+<line x1="230.57" x2="230.57" y1="449.73" y2="455.00" />
+<line x1="254.00" x2="254.00" y1="451.65" y2="455.00" />
+<line x1="277.43" x2="277.43" y1="450.69" y2="455.00" />
+<line x1="300.86" x2="300.86" y1="448.29" y2="455.00" />
+<line x1="324.29" x2="324.29" y1="445.90" y2="455.00" />
+<line x1="347.71" x2="347.71" y1="441.59" y2="455.00" />
+<line x1="371.14" x2="371.14" y1="439.19" y2="455.00" />
+<line x1="394.57" x2="394.57" y1="437.75" y2="455.00" />
+<line x1="418.00" x2="418.00" y1="437.27" y2="455.00" />
+<line x1="441.43" x2="441.43" y1="427.69" y2="455.00" />
+<line x1="464.86" x2="464.86" y1="283.01" y2="455.00" />
+<line x1="488.29" x2="488.29" y1="236.06" y2="455.00" />
+<line x1="511.71" x2="511.71" y1="406.61" y2="455.00" />
+<line x1="535.14" x2="535.14" y1="419.07" y2="455.00" />
+<line x1="558.57" x2="558.57" y1="429.61" y2="455.00" />
+<line x1="582.00" x2="582.00" y1="433.92" y2="455.00" />
+<line x1="605.43" x2="605.43" y1="438.71" y2="455.00" />
+<line x1="628.86" x2="628.86" y1="440.15" y2="455.00" />
+<line x1="652.29" x2="652.29" y1="440.15" y2="455.00" />
+<line x1="675.71" x2="675.71" y1="447.81" y2="455.00" />
+<line x1="699.14" x2="699.14" y1="449.73" y2="455.00" />
+<line x1="722.57" x2="722.57" y1="450.69" y2="455.00" />
+<line x1="746.00" x2="746.00" y1="452.13" y2="455.00" />
+<line x1="769.43" x2="769.43" y1="454.04" y2="455.00" />
+<line x1="792.86" x2="792.86" y1="453.56" y2="455.00" />
+<line x1="816.29" x2="816.29" y1="454.04" y2="455.00" />
+<line x1="863.14" x2="863.14" y1="454.52" y2="455.00" />
+<line x1="886.57" x2="886.57" y1="454.52" y2="455.00" />
+<line x1="910.00" x2="910.00" y1="454.52" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="97.81" x2="97.81" y1="455.00" y2="465.00" />
+<line x1="293.05" x2="293.05" y1="455.00" y2="465.00" />
+<line x1="488.29" x2="488.29" y1="455.00" y2="465.00" />
+<line x1="683.52" x2="683.52" y1="455.00" y2="465.00" />
+<line x1="878.76" x2="878.76" y1="455.00" y2="465.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="97.81" y="475.57">-200</text>
+<text x="293.05" y="475.57">-100</text>
+<text x="488.29" y="475.57">0</text>
+<text x="683.52" y="475.57">100</text>
+<text x="878.76" y="475.57">200</text>
+</g>
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="78.00" y1="407.09" y2="407.09" />
+<line x1="90.00" x2="78.00" y1="359.18" y2="359.18" />
+<line x1="90.00" x2="78.00" y1="311.27" y2="311.27" />
+<line x1="90.00" x2="78.00" y1="263.37" y2="263.37" />
+<line x1="90.00" x2="78.00" y1="215.46" y2="215.46" />
+<line x1="90.00" x2="78.00" y1="167.55" y2="167.55" />
+<line x1="90.00" x2="78.00" y1="119.64" y2="119.64" />
+<line x1="90.00" x2="78.00" y1="71.73" y2="71.73" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="446.00">0</text>
+<text x="81.00" y="398.09">100</text>
+<text x="81.00" y="350.18">200</text>
+<text x="81.00" y="302.27">300</text>
+<text x="81.00" y="254.37">400</text>
+<text x="81.00" y="206.46">500</text>
+<text x="81.00" y="158.55">600</text>
+<text x="81.00" y="110.64">700</text>
+<text x="81.00" y="62.73">800</text>
+</g>
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+</g>
+</svg>
+</g>
+<g transform="matrix(1.00,0.00,0.00,1.00,1000.00,0.00)">
+<svg height="1000" version="1.1" viewBox="0 0 1000 1000" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="90.00" x2="90.00" y1="910.00" y2="90.00" />
+<line x1="212.05" x2="212.05" y1="910.00" y2="90.00" />
+<line x1="334.11" x2="334.11" y1="910.00" y2="90.00" />
+<line x1="456.16" x2="456.16" y1="910.00" y2="90.00" />
+<line x1="578.21" x2="578.21" y1="910.00" y2="90.00" />
+<line x1="700.27" x2="700.27" y1="910.00" y2="90.00" />
+<line x1="822.32" x2="822.32" y1="910.00" y2="90.00" />
+<line x1="90.00" x2="910.00" y1="910.00" y2="910.00" />
+<line x1="90.00" x2="910.00" y1="623.96" y2="623.96" />
+<line x1="90.00" x2="910.00" y1="337.92" y2="337.92" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="164.55">OCEAN1LARGEEXTRAEXTRA: 0.335x + -48.6</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="90.00">EOF1 strength</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="90.00">variance</text>
+</g>
+<polyline dy="-10.0" fill="none" points="222.77,819.51 910.00,279.19" stroke-width="5.0" stroke="#aaa" />
+<g>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="157.97" y="796.24">121</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="159.91" y="795.39">1</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="161.90" y="798.38">122</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="162.04" y="795.77">2</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="162.80" y="814.71">123</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="169.58" y="805.66">3</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="173.11" y="799.01">124</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="174.16" y="809.15">125</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="177.80" y="807.29">126</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="181.57" y="789.68">4</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="184.24" y="790.78">127</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="185.18" y="802.15">5</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="189.34" y="798.59">128</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="191.11" y="810.99">129</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="191.76" y="802.48">6</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="193.10" y="812.31">7</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="196.00" y="796.33">130</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="200.60" y="796.47">131</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="202.89" y="819.51">133</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="204.57" y="788.56">132</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="207.91" y="791.42">8</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="214.40" y="797.66">134</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="215.53" y="802.06">9</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="216.71" y="776.40">135</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="218.77" y="796.87">10</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="219.92" y="792.65">136</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="222.72" y="803.50">11</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="229.57" y="784.77">137</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="231.12" y="787.96">138</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="233.22" y="790.07">12</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="234.43" y="805.87">13</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="237.95" y="779.67">139</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="239.32" y="798.63">14</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="240.33" y="791.37">140</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="242.07" y="784.55">141</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="246.13" y="789.58">142</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="247.91" y="797.52">143</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="250.32" y="791.22">15</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="252.66" y="782.40">144</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="256.02" y="783.39">16</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="256.92" y="780.34">145</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="259.19" y="771.65">146</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="260.64" y="790.63">17</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="265.57" y="795.28">18</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="269.67" y="788.36">147</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="270.86" y="794.81">19</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="272.25" y="778.72">148</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="272.91" y="767.12">149</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="276.47" y="776.08">150</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="280.75" y="762.87">151</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="280.88" y="789.29">20</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="284.48" y="752.45">152</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="285.28" y="767.78">153</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="288.98" y="768.83">21</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="290.98" y="801.41">22</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="294.35" y="776.99">154</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="296.69" y="752.77">155</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="298.05" y="782.18">23</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="298.95" y="753.58">156</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="308.38" y="784.86">24</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="309.68" y="753.72">157</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="312.21" y="741.37">158</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="314.76" y="775.50">25</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="320.69" y="752.26">161</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="321.26" y="725.24">160</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="321.47" y="783.37">26</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="322.41" y="743.43">159</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="324.49" y="745.90">162</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="328.08" y="789.50">27</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="332.99" y="774.57">28</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="336.74" y="726.51">163</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="337.96" y="724.08">164</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="339.34" y="777.80">29</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="339.92" y="710.57">166</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="343.40" y="765.93">30</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="345.62" y="703.79">165</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="347.37" y="712.54">167</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="350.52" y="702.72">168</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="352.13" y="764.82">31</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="356.53" y="754.15">32</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="357.44" y="670.57">169</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="362.24" y="703.36">170</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="364.74" y="760.53">33</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="366.64" y="766.81">34</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="371.50" y="692.64">171</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="372.70" y="691.93">173</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="372.74" y="684.50">172</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="375.16" y="686.93">174</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="378.26" y="740.41">35</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="379.83" y="729.35">36</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="387.20" y="678.74">175</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="389.45" y="658.05">176</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="389.95" y="679.22">177</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="390.48" y="741.40">37</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="390.97" y="665.46">178</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="395.00" y="739.21">38</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="400.48" y="654.92">179</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="402.54" y="736.88">39</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="404.14" y="741.66">40</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="405.11" y="648.79">181</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="409.83" y="644.09">180</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="414.21" y="615.71">182</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="414.62" y="642.37">183</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="415.34" y="620.87">184</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="416.05" y="737.97">41</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="417.23" y="747.74">42</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="425.69" y="624.62">186</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="430.69" y="624.81">187</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="433.01" y="712.79">43</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="433.16" y="599.57">185</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="435.21" y="606.45">188</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="437.28" y="736.16">44</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="440.85" y="718.58">45</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="441.73" y="578.56">190</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="444.42" y="583.86">189</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="446.88" y="707.94">46</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="452.39" y="695.71">47</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="456.53" y="692.94">48</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="466.32" y="714.28">50</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="470.45" y="708.08">49</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="473.07" y="681.98">51</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="486.53" y="677.49">52</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="493.50" y="672.38">53</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="496.18" y="695.92">54</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="503.02" y="667.38">55</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="508.14" y="651.25">56</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="520.00" y="653.55">58</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="521.43" y="651.84">57</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="531.16" y="655.36">59</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="534.99" y="658.98">61</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="535.52" y="658.12">60</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="547.80" y="642.33">62</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="552.68" y="620.00">63</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="561.88" y="631.71">64</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="572.89" y="600.97">66</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="573.18" y="589.84">65</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="580.67" y="574.97">67</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="587.39" y="589.06">68</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="591.90" y="577.37">70</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="592.17" y="594.86">69</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="604.18" y="547.98">71</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="612.29" y="549.34">72</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="622.84" y="582.67">73</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="631.13" y="544.39">74</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="633.86" y="541.49">75</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="637.18" y="543.64">76</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="647.22" y="541.97">78</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="650.37" y="545.18">77</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="663.19" y="497.32">79</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="665.30" y="505.54">80</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="673.25" y="540.51">82</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="673.74" y="511.66">81</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="687.08" y="504.06">83</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="687.47" y="455.49">85</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="688.02" y="478.81">84</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="690.41" y="448.35">86</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="703.32" y="455.24">87</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="722.16" y="427.41">89</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="723.25" y="422.30">90</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="725.16" y="476.66">88</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="737.63" y="449.97">91</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="742.83" y="424.28">95</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="750.46" y="408.99">92</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="758.93" y="415.37">94</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="760.44" y="403.24">93</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="769.09" y="401.40">96</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="771.87" y="375.14">97</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="778.07" y="363.65">99</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="781.05" y="396.12">98</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="786.27" y="344.31">100</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="798.70" y="348.87">101</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="802.23" y="318.12">102</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="805.81" y="267.74">103</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="812.11" y="294.26">105</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="815.45" y="307.95">104</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="820.79" y="291.22">106</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="825.45" y="327.25">107</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="841.97" y="264.20">110</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="849.33" y="227.73">108</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="862.27" y="249.76">109</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="863.38" y="206.40">111</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="865.84" y="328.89">0</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="868.60" y="239.81">112</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="875.75" y="164.55">114</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="877.17" y="305.86">113</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="886.43" y="172.56">116</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="886.71" y="220.15">115</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="893.59" y="199.25">117</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="901.47" y="178.46">119</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="908.36" y="186.31">120</text>
+<text dominant-baseline="central" dy="-10.0" fill="#444" font-size="16.666666666666668" stroke="none" text-anchor="middle" x="910.00" y="225.27">118</text>
+</g>
+<g>
+<circle cx="288.98" cy="768.83" fill="none" r="23.333333333333332" stroke-width="8" stroke="#f004" />
+<circle cx="416.05" cy="737.97" fill="none" r="23.333333333333332" stroke-width="8" stroke="#f004" />
+<circle cx="552.68" cy="620.00" fill="none" r="23.333333333333332" stroke-width="8" stroke="#f004" />
+<circle cx="572.89" cy="600.97" fill="none" r="23.333333333333332" stroke-width="8" stroke="#f004" />
+<circle cx="673.25" cy="540.51" fill="none" r="23.333333333333332" stroke-width="8" stroke="#f004" />
+<circle cx="771.87" cy="375.14" fill="none" r="23.333333333333332" stroke-width="8" stroke="#f004" />
+<circle cx="778.07" cy="363.65" fill="none" r="23.333333333333332" stroke-width="8" stroke="#f004" />
+<circle cx="868.60" cy="239.81" fill="none" r="23.333333333333332" stroke-width="8" stroke="#f004" />
+</g>
+<g>
+<circle cx="157.97" cy="796.24" r="3.3333333333333335" />
+<circle cx="159.91" cy="795.39" r="3.3333333333333335" />
+<circle cx="161.90" cy="798.38" r="3.3333333333333335" />
+<circle cx="162.04" cy="795.77" r="3.3333333333333335" />
+<circle cx="162.80" cy="814.71" r="3.3333333333333335" />
+<circle cx="169.58" cy="805.66" r="3.3333333333333335" />
+<circle cx="173.11" cy="799.01" r="3.3333333333333335" />
+<circle cx="174.16" cy="809.15" r="3.3333333333333335" />
+<circle cx="177.80" cy="807.29" r="3.3333333333333335" />
+<circle cx="181.57" cy="789.68" r="3.3333333333333335" />
+<circle cx="184.24" cy="790.78" r="3.3333333333333335" />
+<circle cx="185.18" cy="802.15" r="3.3333333333333335" />
+<circle cx="189.34" cy="798.59" r="3.3333333333333335" />
+<circle cx="191.11" cy="810.99" r="3.3333333333333335" />
+<circle cx="191.76" cy="802.48" r="3.3333333333333335" />
+<circle cx="193.10" cy="812.31" r="3.3333333333333335" />
+<circle cx="196.00" cy="796.33" r="3.3333333333333335" />
+<circle cx="200.60" cy="796.47" r="3.3333333333333335" />
+<circle cx="202.89" cy="819.51" r="3.3333333333333335" />
+<circle cx="204.57" cy="788.56" r="3.3333333333333335" />
+<circle cx="207.91" cy="791.42" r="3.3333333333333335" />
+<circle cx="214.40" cy="797.66" r="3.3333333333333335" />
+<circle cx="215.53" cy="802.06" r="3.3333333333333335" />
+<circle cx="216.71" cy="776.40" r="3.3333333333333335" />
+<circle cx="218.77" cy="796.87" r="3.3333333333333335" />
+<circle cx="219.92" cy="792.65" r="3.3333333333333335" />
+<circle cx="222.72" cy="803.50" r="3.3333333333333335" />
+<circle cx="229.57" cy="784.77" r="3.3333333333333335" />
+<circle cx="231.12" cy="787.96" r="3.3333333333333335" />
+<circle cx="233.22" cy="790.07" r="3.3333333333333335" />
+<circle cx="234.43" cy="805.87" r="3.3333333333333335" />
+<circle cx="237.95" cy="779.67" r="3.3333333333333335" />
+<circle cx="239.32" cy="798.63" r="3.3333333333333335" />
+<circle cx="240.33" cy="791.37" r="3.3333333333333335" />
+<circle cx="242.07" cy="784.55" r="3.3333333333333335" />
+<circle cx="246.13" cy="789.58" r="3.3333333333333335" />
+<circle cx="247.91" cy="797.52" r="3.3333333333333335" />
+<circle cx="250.32" cy="791.22" r="3.3333333333333335" />
+<circle cx="252.66" cy="782.40" r="3.3333333333333335" />
+<circle cx="256.02" cy="783.39" r="3.3333333333333335" />
+<circle cx="256.92" cy="780.34" r="3.3333333333333335" />
+<circle cx="259.19" cy="771.65" r="3.3333333333333335" />
+<circle cx="260.64" cy="790.63" r="3.3333333333333335" />
+<circle cx="265.57" cy="795.28" r="3.3333333333333335" />
+<circle cx="269.67" cy="788.36" r="3.3333333333333335" />
+<circle cx="270.86" cy="794.81" r="3.3333333333333335" />
+<circle cx="272.25" cy="778.72" r="3.3333333333333335" />
+<circle cx="272.91" cy="767.12" r="3.3333333333333335" />
+<circle cx="276.47" cy="776.08" r="3.3333333333333335" />
+<circle cx="280.75" cy="762.87" r="3.3333333333333335" />
+<circle cx="280.88" cy="789.29" r="3.3333333333333335" />
+<circle cx="284.48" cy="752.45" r="3.3333333333333335" />
+<circle cx="285.28" cy="767.78" r="3.3333333333333335" />
+<circle cx="288.98" cy="768.83" r="3.3333333333333335" />
+<circle cx="290.98" cy="801.41" r="3.3333333333333335" />
+<circle cx="294.35" cy="776.99" r="3.3333333333333335" />
+<circle cx="296.69" cy="752.77" r="3.3333333333333335" />
+<circle cx="298.05" cy="782.18" r="3.3333333333333335" />
+<circle cx="298.95" cy="753.58" r="3.3333333333333335" />
+<circle cx="308.38" cy="784.86" r="3.3333333333333335" />
+<circle cx="309.68" cy="753.72" r="3.3333333333333335" />
+<circle cx="312.21" cy="741.37" r="3.3333333333333335" />
+<circle cx="314.76" cy="775.50" r="3.3333333333333335" />
+<circle cx="320.69" cy="752.26" r="3.3333333333333335" />
+<circle cx="321.26" cy="725.24" r="3.3333333333333335" />
+<circle cx="321.47" cy="783.37" r="3.3333333333333335" />
+<circle cx="322.41" cy="743.43" r="3.3333333333333335" />
+<circle cx="324.49" cy="745.90" r="3.3333333333333335" />
+<circle cx="328.08" cy="789.50" r="3.3333333333333335" />
+<circle cx="332.99" cy="774.57" r="3.3333333333333335" />
+<circle cx="336.74" cy="726.51" r="3.3333333333333335" />
+<circle cx="337.96" cy="724.08" r="3.3333333333333335" />
+<circle cx="339.34" cy="777.80" r="3.3333333333333335" />
+<circle cx="339.92" cy="710.57" r="3.3333333333333335" />
+<circle cx="343.40" cy="765.93" r="3.3333333333333335" />
+<circle cx="345.62" cy="703.79" r="3.3333333333333335" />
+<circle cx="347.37" cy="712.54" r="3.3333333333333335" />
+<circle cx="350.52" cy="702.72" r="3.3333333333333335" />
+<circle cx="352.13" cy="764.82" r="3.3333333333333335" />
+<circle cx="356.53" cy="754.15" r="3.3333333333333335" />
+<circle cx="357.44" cy="670.57" r="3.3333333333333335" />
+<circle cx="362.24" cy="703.36" r="3.3333333333333335" />
+<circle cx="364.74" cy="760.53" r="3.3333333333333335" />
+<circle cx="366.64" cy="766.81" r="3.3333333333333335" />
+<circle cx="371.50" cy="692.64" r="3.3333333333333335" />
+<circle cx="372.70" cy="691.93" r="3.3333333333333335" />
+<circle cx="372.74" cy="684.50" r="3.3333333333333335" />
+<circle cx="375.16" cy="686.93" r="3.3333333333333335" />
+<circle cx="378.26" cy="740.41" r="3.3333333333333335" />
+<circle cx="379.83" cy="729.35" r="3.3333333333333335" />
+<circle cx="387.20" cy="678.74" r="3.3333333333333335" />
+<circle cx="389.45" cy="658.05" r="3.3333333333333335" />
+<circle cx="389.95" cy="679.22" r="3.3333333333333335" />
+<circle cx="390.48" cy="741.40" r="3.3333333333333335" />
+<circle cx="390.97" cy="665.46" r="3.3333333333333335" />
+<circle cx="395.00" cy="739.21" r="3.3333333333333335" />
+<circle cx="400.48" cy="654.92" r="3.3333333333333335" />
+<circle cx="402.54" cy="736.88" r="3.3333333333333335" />
+<circle cx="404.14" cy="741.66" r="3.3333333333333335" />
+<circle cx="405.11" cy="648.79" r="3.3333333333333335" />
+<circle cx="409.83" cy="644.09" r="3.3333333333333335" />
+<circle cx="414.21" cy="615.71" r="3.3333333333333335" />
+<circle cx="414.62" cy="642.37" r="3.3333333333333335" />
+<circle cx="415.34" cy="620.87" r="3.3333333333333335" />
+<circle cx="416.05" cy="737.97" r="3.3333333333333335" />
+<circle cx="417.23" cy="747.74" r="3.3333333333333335" />
+<circle cx="425.69" cy="624.62" r="3.3333333333333335" />
+<circle cx="430.69" cy="624.81" r="3.3333333333333335" />
+<circle cx="433.01" cy="712.79" r="3.3333333333333335" />
+<circle cx="433.16" cy="599.57" r="3.3333333333333335" />
+<circle cx="435.21" cy="606.45" r="3.3333333333333335" />
+<circle cx="437.28" cy="736.16" r="3.3333333333333335" />
+<circle cx="440.85" cy="718.58" r="3.3333333333333335" />
+<circle cx="441.73" cy="578.56" r="3.3333333333333335" />
+<circle cx="444.42" cy="583.86" r="3.3333333333333335" />
+<circle cx="446.88" cy="707.94" r="3.3333333333333335" />
+<circle cx="452.39" cy="695.71" r="3.3333333333333335" />
+<circle cx="456.53" cy="692.94" r="3.3333333333333335" />
+<circle cx="466.32" cy="714.28" r="3.3333333333333335" />
+<circle cx="470.45" cy="708.08" r="3.3333333333333335" />
+<circle cx="473.07" cy="681.98" r="3.3333333333333335" />
+<circle cx="486.53" cy="677.49" r="3.3333333333333335" />
+<circle cx="493.50" cy="672.38" r="3.3333333333333335" />
+<circle cx="496.18" cy="695.92" r="3.3333333333333335" />
+<circle cx="503.02" cy="667.38" r="3.3333333333333335" />
+<circle cx="508.14" cy="651.25" r="3.3333333333333335" />
+<circle cx="520.00" cy="653.55" r="3.3333333333333335" />
+<circle cx="521.43" cy="651.84" r="3.3333333333333335" />
+<circle cx="531.16" cy="655.36" r="3.3333333333333335" />
+<circle cx="534.99" cy="658.98" r="3.3333333333333335" />
+<circle cx="535.52" cy="658.12" r="3.3333333333333335" />
+<circle cx="547.80" cy="642.33" r="3.3333333333333335" />
+<circle cx="552.68" cy="620.00" r="3.3333333333333335" />
+<circle cx="561.88" cy="631.71" r="3.3333333333333335" />
+<circle cx="572.89" cy="600.97" r="3.3333333333333335" />
+<circle cx="573.18" cy="589.84" r="3.3333333333333335" />
+<circle cx="580.67" cy="574.97" r="3.3333333333333335" />
+<circle cx="587.39" cy="589.06" r="3.3333333333333335" />
+<circle cx="591.90" cy="577.37" r="3.3333333333333335" />
+<circle cx="592.17" cy="594.86" r="3.3333333333333335" />
+<circle cx="604.18" cy="547.98" r="3.3333333333333335" />
+<circle cx="612.29" cy="549.34" r="3.3333333333333335" />
+<circle cx="622.84" cy="582.67" r="3.3333333333333335" />
+<circle cx="631.13" cy="544.39" r="3.3333333333333335" />
+<circle cx="633.86" cy="541.49" r="3.3333333333333335" />
+<circle cx="637.18" cy="543.64" r="3.3333333333333335" />
+<circle cx="647.22" cy="541.97" r="3.3333333333333335" />
+<circle cx="650.37" cy="545.18" r="3.3333333333333335" />
+<circle cx="663.19" cy="497.32" r="3.3333333333333335" />
+<circle cx="665.30" cy="505.54" r="3.3333333333333335" />
+<circle cx="673.25" cy="540.51" r="3.3333333333333335" />
+<circle cx="673.74" cy="511.66" r="3.3333333333333335" />
+<circle cx="687.08" cy="504.06" r="3.3333333333333335" />
+<circle cx="687.47" cy="455.49" r="3.3333333333333335" />
+<circle cx="688.02" cy="478.81" r="3.3333333333333335" />
+<circle cx="690.41" cy="448.35" r="3.3333333333333335" />
+<circle cx="703.32" cy="455.24" r="3.3333333333333335" />
+<circle cx="722.16" cy="427.41" r="3.3333333333333335" />
+<circle cx="723.25" cy="422.30" r="3.3333333333333335" />
+<circle cx="725.16" cy="476.66" r="3.3333333333333335" />
+<circle cx="737.63" cy="449.97" r="3.3333333333333335" />
+<circle cx="742.83" cy="424.28" r="3.3333333333333335" />
+<circle cx="750.46" cy="408.99" r="3.3333333333333335" />
+<circle cx="758.93" cy="415.37" r="3.3333333333333335" />
+<circle cx="760.44" cy="403.24" r="3.3333333333333335" />
+<circle cx="769.09" cy="401.40" r="3.3333333333333335" />
+<circle cx="771.87" cy="375.14" r="3.3333333333333335" />
+<circle cx="778.07" cy="363.65" r="3.3333333333333335" />
+<circle cx="781.05" cy="396.12" r="3.3333333333333335" />
+<circle cx="786.27" cy="344.31" r="3.3333333333333335" />
+<circle cx="798.70" cy="348.87" r="3.3333333333333335" />
+<circle cx="802.23" cy="318.12" r="3.3333333333333335" />
+<circle cx="805.81" cy="267.74" r="3.3333333333333335" />
+<circle cx="812.11" cy="294.26" r="3.3333333333333335" />
+<circle cx="815.45" cy="307.95" r="3.3333333333333335" />
+<circle cx="820.79" cy="291.22" r="3.3333333333333335" />
+<circle cx="825.45" cy="327.25" r="3.3333333333333335" />
+<circle cx="841.97" cy="264.20" r="3.3333333333333335" />
+<circle cx="849.33" cy="227.73" r="3.3333333333333335" />
+<circle cx="862.27" cy="249.76" r="3.3333333333333335" />
+<circle cx="863.38" cy="206.40" r="3.3333333333333335" />
+<circle cx="865.84" cy="328.89" r="3.3333333333333335" />
+<circle cx="868.60" cy="239.81" r="3.3333333333333335" />
+<circle cx="875.75" cy="164.55" r="3.3333333333333335" />
+<circle cx="877.17" cy="305.86" r="3.3333333333333335" />
+<circle cx="886.43" cy="172.56" r="3.3333333333333335" />
+<circle cx="886.71" cy="220.15" r="3.3333333333333335" />
+<circle cx="893.59" cy="199.25" r="3.3333333333333335" />
+<circle cx="901.47" cy="178.46" r="3.3333333333333335" />
+<circle cx="908.36" cy="186.31" r="3.3333333333333335" />
+<circle cx="910.00" cy="225.27" r="3.3333333333333335" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="90.00" y1="910.00" y2="920.00" />
+<line x1="212.05" x2="212.05" y1="910.00" y2="920.00" />
+<line x1="334.11" x2="334.11" y1="910.00" y2="920.00" />
+<line x1="456.16" x2="456.16" y1="910.00" y2="920.00" />
+<line x1="578.21" x2="578.21" y1="910.00" y2="920.00" />
+<line x1="700.27" x2="700.27" y1="910.00" y2="920.00" />
+<line x1="822.32" x2="822.32" y1="910.00" y2="920.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="90.00" y="930.57">0</text>
+<text x="212.05" y="930.57">1000</text>
+<text x="334.11" y="930.57">2000</text>
+<text x="456.16" y="930.57">3000</text>
+<text x="578.21" y="930.57">4000</text>
+<text x="700.27" y="930.57">5000</text>
+<text x="822.32" y="930.57">6000</text>
+</g>
+<line x1="90.00" x2="910.00" y1="910.00" y2="910.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="910.00" y2="910.00" />
+<line x1="90.00" x2="78.00" y1="623.96" y2="623.96" />
+<line x1="90.00" x2="78.00" y1="337.92" y2="337.92" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="901.00">0</text>
+<text x="81.00" y="614.96">1000</text>
+<text x="81.00" y="328.92">2000</text>
+</g>
+<line x1="90.00" x2="90.00" y1="910.00" y2="90.00" />
+</g>
+</g>
+</svg>
+</g>
+<g transform="matrix(1.00,0.00,0.00,1.00,2000.00,0.00)">
+<svg height="1000" version="1.1" viewBox="0 0 1000 1000" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="500" version="1.1" viewBox="0 0 1000 500" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+<line x1="269.82" x2="269.82" y1="455.00" y2="45.00" />
+<line x1="449.65" x2="449.65" y1="455.00" y2="45.00" />
+<line x1="629.47" x2="629.47" y1="455.00" y2="45.00" />
+<line x1="809.30" x2="809.30" y1="455.00" y2="45.00" />
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="910.00" y1="363.65" y2="363.65" />
+<line x1="90.00" x2="910.00" y1="272.29" y2="272.29" />
+<line x1="90.00" x2="910.00" y1="180.94" y2="180.94" />
+<line x1="90.00" x2="910.00" y1="89.58" y2="89.58" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="82.27">Original #66</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="45.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="45.00">Counts</text>
+</g>
+<g fill="none" stroke-width="10" stroke="#ffb2b0">
+<line x1="90.00" x2="90.00" y1="118.81" y2="455.00" />
+<line x1="111.58" x2="111.58" y1="269.55" y2="455.00" />
+<line x1="133.16" x2="133.16" y1="361.82" y2="455.00" />
+<line x1="154.74" x2="154.74" y1="393.79" y2="455.00" />
+<line x1="176.32" x2="176.32" y1="424.85" y2="455.00" />
+<line x1="197.89" x2="197.89" y1="430.33" y2="455.00" />
+<line x1="219.47" x2="219.47" y1="434.90" y2="455.00" />
+<line x1="241.05" x2="241.05" y1="418.46" y2="455.00" />
+<line x1="262.63" x2="262.63" y1="413.89" y2="455.00" />
+<line x1="284.21" x2="284.21" y1="394.71" y2="455.00" />
+<line x1="305.79" x2="305.79" y1="380.09" y2="455.00" />
+<line x1="327.37" x2="327.37" y1="384.66" y2="455.00" />
+<line x1="348.95" x2="348.95" y1="374.61" y2="455.00" />
+<line x1="370.53" x2="370.53" y1="394.71" y2="455.00" />
+<line x1="392.11" x2="392.11" y1="405.67" y2="455.00" />
+<line x1="413.68" x2="413.68" y1="417.54" y2="455.00" />
+<line x1="435.26" x2="435.26" y1="418.46" y2="455.00" />
+<line x1="456.84" x2="456.84" y1="427.59" y2="455.00" />
+<line x1="478.42" x2="478.42" y1="435.82" y2="455.00" />
+<line x1="500.00" x2="500.00" y1="444.95" y2="455.00" />
+<line x1="521.58" x2="521.58" y1="449.52" y2="455.00" />
+<line x1="543.16" x2="543.16" y1="449.52" y2="455.00" />
+<line x1="564.74" x2="564.74" y1="454.09" y2="455.00" />
+<line x1="586.32" x2="586.32" y1="453.17" y2="455.00" />
+<line x1="607.89" x2="607.89" y1="454.09" y2="455.00" />
+<line x1="651.05" x2="651.05" y1="454.09" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="90.00" y1="455.00" y2="465.00" />
+<line x1="269.82" x2="269.82" y1="455.00" y2="465.00" />
+<line x1="449.65" x2="449.65" y1="455.00" y2="465.00" />
+<line x1="629.47" x2="629.47" y1="455.00" y2="465.00" />
+<line x1="809.30" x2="809.30" y1="455.00" y2="465.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="90.00" y="475.57">0</text>
+<text x="269.82" y="475.57">100</text>
+<text x="449.65" y="475.57">200</text>
+<text x="629.47" y="475.57">300</text>
+<text x="809.30" y="475.57">400</text>
+</g>
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="78.00" y1="363.65" y2="363.65" />
+<line x1="90.00" x2="78.00" y1="272.29" y2="272.29" />
+<line x1="90.00" x2="78.00" y1="180.94" y2="180.94" />
+<line x1="90.00" x2="78.00" y1="89.58" y2="89.58" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="446.00">0</text>
+<text x="81.00" y="354.65">100</text>
+<text x="81.00" y="263.29">200</text>
+<text x="81.00" y="171.94">300</text>
+<text x="81.00" y="80.58">400</text>
+</g>
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,500.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="500" version="1.1" viewBox="0 0 1000 500" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="97.81" x2="97.81" y1="455.00" y2="45.00" />
+<line x1="293.05" x2="293.05" y1="455.00" y2="45.00" />
+<line x1="488.29" x2="488.29" y1="455.00" y2="45.00" />
+<line x1="683.52" x2="683.52" y1="455.00" y2="45.00" />
+<line x1="878.76" x2="878.76" y1="455.00" y2="45.00" />
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="910.00" y1="407.09" y2="407.09" />
+<line x1="90.00" x2="910.00" y1="359.18" y2="359.18" />
+<line x1="90.00" x2="910.00" y1="311.27" y2="311.27" />
+<line x1="90.00" x2="910.00" y1="263.37" y2="263.37" />
+<line x1="90.00" x2="910.00" y1="215.46" y2="215.46" />
+<line x1="90.00" x2="910.00" y1="167.55" y2="167.55" />
+<line x1="90.00" x2="910.00" y1="119.64" y2="119.64" />
+<line x1="90.00" x2="910.00" y1="71.73" y2="71.73" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="82.27">No-EOF1 #66</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="45.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="45.00">Counts</text>
+</g>
+<g fill="none" stroke-width="10" stroke="#ffb2b0">
+<line x1="254.00" x2="254.00" y1="454.52" y2="455.00" />
+<line x1="277.43" x2="277.43" y1="453.08" y2="455.00" />
+<line x1="300.86" x2="300.86" y1="452.13" y2="455.00" />
+<line x1="324.29" x2="324.29" y1="453.08" y2="455.00" />
+<line x1="347.71" x2="347.71" y1="449.25" y2="455.00" />
+<line x1="371.14" x2="371.14" y1="443.98" y2="455.00" />
+<line x1="394.57" x2="394.57" y1="438.71" y2="455.00" />
+<line x1="418.00" x2="418.00" y1="427.69" y2="455.00" />
+<line x1="441.43" x2="441.43" y1="423.38" y2="455.00" />
+<line x1="464.86" x2="464.86" y1="327.08" y2="455.00" />
+<line x1="488.29" x2="488.29" y1="167.07" y2="455.00" />
+<line x1="511.71" x2="511.71" y1="386.01" y2="455.00" />
+<line x1="535.14" x2="535.14" y1="414.76" y2="455.00" />
+<line x1="558.57" x2="558.57" y1="418.11" y2="455.00" />
+<line x1="582.00" x2="582.00" y1="431.52" y2="455.00" />
+<line x1="605.43" x2="605.43" y1="443.98" y2="455.00" />
+<line x1="628.86" x2="628.86" y1="444.94" y2="455.00" />
+<line x1="652.29" x2="652.29" y1="449.25" y2="455.00" />
+<line x1="675.71" x2="675.71" y1="452.60" y2="455.00" />
+<line x1="699.14" x2="699.14" y1="452.13" y2="455.00" />
+<line x1="746.00" x2="746.00" y1="454.52" y2="455.00" />
+<line x1="769.43" x2="769.43" y1="454.04" y2="455.00" />
+<line x1="839.71" x2="839.71" y1="454.52" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="97.81" x2="97.81" y1="455.00" y2="465.00" />
+<line x1="293.05" x2="293.05" y1="455.00" y2="465.00" />
+<line x1="488.29" x2="488.29" y1="455.00" y2="465.00" />
+<line x1="683.52" x2="683.52" y1="455.00" y2="465.00" />
+<line x1="878.76" x2="878.76" y1="455.00" y2="465.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="97.81" y="475.57">-200</text>
+<text x="293.05" y="475.57">-100</text>
+<text x="488.29" y="475.57">0</text>
+<text x="683.52" y="475.57">100</text>
+<text x="878.76" y="475.57">200</text>
+</g>
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="78.00" y1="407.09" y2="407.09" />
+<line x1="90.00" x2="78.00" y1="359.18" y2="359.18" />
+<line x1="90.00" x2="78.00" y1="311.27" y2="311.27" />
+<line x1="90.00" x2="78.00" y1="263.37" y2="263.37" />
+<line x1="90.00" x2="78.00" y1="215.46" y2="215.46" />
+<line x1="90.00" x2="78.00" y1="167.55" y2="167.55" />
+<line x1="90.00" x2="78.00" y1="119.64" y2="119.64" />
+<line x1="90.00" x2="78.00" y1="71.73" y2="71.73" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="446.00">0</text>
+<text x="81.00" y="398.09">100</text>
+<text x="81.00" y="350.18">200</text>
+<text x="81.00" y="302.27">300</text>
+<text x="81.00" y="254.37">400</text>
+<text x="81.00" y="206.46">500</text>
+<text x="81.00" y="158.55">600</text>
+<text x="81.00" y="110.64">700</text>
+<text x="81.00" y="62.73">800</text>
+</g>
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,2000.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="1000" version="1.1" viewBox="0 0 1000 1000" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="500" version="1.1" viewBox="0 0 1000 500" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+<line x1="269.82" x2="269.82" y1="455.00" y2="45.00" />
+<line x1="449.65" x2="449.65" y1="455.00" y2="45.00" />
+<line x1="629.47" x2="629.47" y1="455.00" y2="45.00" />
+<line x1="809.30" x2="809.30" y1="455.00" y2="45.00" />
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="910.00" y1="363.65" y2="363.65" />
+<line x1="90.00" x2="910.00" y1="272.29" y2="272.29" />
+<line x1="90.00" x2="910.00" y1="180.94" y2="180.94" />
+<line x1="90.00" x2="910.00" y1="89.58" y2="89.58" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="82.27">Original #99</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="45.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="45.00">Counts</text>
+</g>
+<g fill="none" stroke-width="10" stroke="#ffb2b0">
+<line x1="90.00" x2="90.00" y1="128.86" y2="455.00" />
+<line x1="111.58" x2="111.58" y1="260.41" y2="455.00" />
+<line x1="133.16" x2="133.16" y1="359.99" y2="455.00" />
+<line x1="154.74" x2="154.74" y1="410.24" y2="455.00" />
+<line x1="176.32" x2="176.32" y1="422.11" y2="455.00" />
+<line x1="197.89" x2="197.89" y1="432.16" y2="455.00" />
+<line x1="219.47" x2="219.47" y1="444.04" y2="455.00" />
+<line x1="241.05" x2="241.05" y1="442.21" y2="455.00" />
+<line x1="262.63" x2="262.63" y1="443.12" y2="455.00" />
+<line x1="284.21" x2="284.21" y1="437.64" y2="455.00" />
+<line x1="305.79" x2="305.79" y1="443.12" y2="455.00" />
+<line x1="327.37" x2="327.37" y1="439.47" y2="455.00" />
+<line x1="348.95" x2="348.95" y1="421.20" y2="455.00" />
+<line x1="370.53" x2="370.53" y1="409.32" y2="455.00" />
+<line x1="392.11" x2="392.11" y1="417.54" y2="455.00" />
+<line x1="413.68" x2="413.68" y1="409.32" y2="455.00" />
+<line x1="435.26" x2="435.26" y1="402.01" y2="455.00" />
+<line x1="456.84" x2="456.84" y1="416.63" y2="455.00" />
+<line x1="478.42" x2="478.42" y1="398.36" y2="455.00" />
+<line x1="500.00" x2="500.00" y1="402.01" y2="455.00" />
+<line x1="521.58" x2="521.58" y1="412.06" y2="455.00" />
+<line x1="543.16" x2="543.16" y1="419.37" y2="455.00" />
+<line x1="564.74" x2="564.74" y1="426.68" y2="455.00" />
+<line x1="586.32" x2="586.32" y1="424.85" y2="455.00" />
+<line x1="607.89" x2="607.89" y1="430.33" y2="455.00" />
+<line x1="629.47" x2="629.47" y1="439.47" y2="455.00" />
+<line x1="651.05" x2="651.05" y1="444.04" y2="455.00" />
+<line x1="672.63" x2="672.63" y1="446.78" y2="455.00" />
+<line x1="694.21" x2="694.21" y1="447.69" y2="455.00" />
+<line x1="715.79" x2="715.79" y1="452.26" y2="455.00" />
+<line x1="737.37" x2="737.37" y1="454.09" y2="455.00" />
+<line x1="758.95" x2="758.95" y1="453.17" y2="455.00" />
+<line x1="866.84" x2="866.84" y1="454.09" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="90.00" y1="455.00" y2="465.00" />
+<line x1="269.82" x2="269.82" y1="455.00" y2="465.00" />
+<line x1="449.65" x2="449.65" y1="455.00" y2="465.00" />
+<line x1="629.47" x2="629.47" y1="455.00" y2="465.00" />
+<line x1="809.30" x2="809.30" y1="455.00" y2="465.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="90.00" y="475.57">0</text>
+<text x="269.82" y="475.57">100</text>
+<text x="449.65" y="475.57">200</text>
+<text x="629.47" y="475.57">300</text>
+<text x="809.30" y="475.57">400</text>
+</g>
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="78.00" y1="363.65" y2="363.65" />
+<line x1="90.00" x2="78.00" y1="272.29" y2="272.29" />
+<line x1="90.00" x2="78.00" y1="180.94" y2="180.94" />
+<line x1="90.00" x2="78.00" y1="89.58" y2="89.58" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="446.00">0</text>
+<text x="81.00" y="354.65">100</text>
+<text x="81.00" y="263.29">200</text>
+<text x="81.00" y="171.94">300</text>
+<text x="81.00" y="80.58">400</text>
+</g>
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,500.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="500" version="1.1" viewBox="0 0 1000 500" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="97.81" x2="97.81" y1="455.00" y2="45.00" />
+<line x1="293.05" x2="293.05" y1="455.00" y2="45.00" />
+<line x1="488.29" x2="488.29" y1="455.00" y2="45.00" />
+<line x1="683.52" x2="683.52" y1="455.00" y2="45.00" />
+<line x1="878.76" x2="878.76" y1="455.00" y2="45.00" />
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="910.00" y1="407.09" y2="407.09" />
+<line x1="90.00" x2="910.00" y1="359.18" y2="359.18" />
+<line x1="90.00" x2="910.00" y1="311.27" y2="311.27" />
+<line x1="90.00" x2="910.00" y1="263.37" y2="263.37" />
+<line x1="90.00" x2="910.00" y1="215.46" y2="215.46" />
+<line x1="90.00" x2="910.00" y1="167.55" y2="167.55" />
+<line x1="90.00" x2="910.00" y1="119.64" y2="119.64" />
+<line x1="90.00" x2="910.00" y1="71.73" y2="71.73" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="82.27">No-EOF1 #99</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="45.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="45.00">Counts</text>
+</g>
+<g fill="none" stroke-width="10" stroke="#ffb2b0">
+<line x1="183.71" x2="183.71" y1="454.04" y2="455.00" />
+<line x1="207.14" x2="207.14" y1="453.08" y2="455.00" />
+<line x1="230.57" x2="230.57" y1="452.13" y2="455.00" />
+<line x1="254.00" x2="254.00" y1="450.21" y2="455.00" />
+<line x1="277.43" x2="277.43" y1="451.65" y2="455.00" />
+<line x1="300.86" x2="300.86" y1="447.33" y2="455.00" />
+<line x1="324.29" x2="324.29" y1="449.25" y2="455.00" />
+<line x1="347.71" x2="347.71" y1="443.02" y2="455.00" />
+<line x1="371.14" x2="371.14" y1="445.42" y2="455.00" />
+<line x1="394.57" x2="394.57" y1="434.40" y2="455.00" />
+<line x1="418.00" x2="418.00" y1="429.13" y2="455.00" />
+<line x1="441.43" x2="441.43" y1="432.00" y2="455.00" />
+<line x1="464.86" x2="464.86" y1="302.17" y2="455.00" />
+<line x1="488.29" x2="488.29" y1="222.64" y2="455.00" />
+<line x1="511.71" x2="511.71" y1="391.76" y2="455.00" />
+<line x1="535.14" x2="535.14" y1="419.55" y2="455.00" />
+<line x1="558.57" x2="558.57" y1="420.99" y2="455.00" />
+<line x1="582.00" x2="582.00" y1="435.84" y2="455.00" />
+<line x1="605.43" x2="605.43" y1="436.32" y2="455.00" />
+<line x1="628.86" x2="628.86" y1="440.15" y2="455.00" />
+<line x1="652.29" x2="652.29" y1="443.50" y2="455.00" />
+<line x1="675.71" x2="675.71" y1="447.33" y2="455.00" />
+<line x1="699.14" x2="699.14" y1="451.65" y2="455.00" />
+<line x1="722.57" x2="722.57" y1="451.65" y2="455.00" />
+<line x1="746.00" x2="746.00" y1="453.08" y2="455.00" />
+<line x1="769.43" x2="769.43" y1="454.04" y2="455.00" />
+<line x1="792.86" x2="792.86" y1="454.52" y2="455.00" />
+<line x1="910.00" x2="910.00" y1="454.52" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="97.81" x2="97.81" y1="455.00" y2="465.00" />
+<line x1="293.05" x2="293.05" y1="455.00" y2="465.00" />
+<line x1="488.29" x2="488.29" y1="455.00" y2="465.00" />
+<line x1="683.52" x2="683.52" y1="455.00" y2="465.00" />
+<line x1="878.76" x2="878.76" y1="455.00" y2="465.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="97.81" y="475.57">-200</text>
+<text x="293.05" y="475.57">-100</text>
+<text x="488.29" y="475.57">0</text>
+<text x="683.52" y="475.57">100</text>
+<text x="878.76" y="475.57">200</text>
+</g>
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="78.00" y1="407.09" y2="407.09" />
+<line x1="90.00" x2="78.00" y1="359.18" y2="359.18" />
+<line x1="90.00" x2="78.00" y1="311.27" y2="311.27" />
+<line x1="90.00" x2="78.00" y1="263.37" y2="263.37" />
+<line x1="90.00" x2="78.00" y1="215.46" y2="215.46" />
+<line x1="90.00" x2="78.00" y1="167.55" y2="167.55" />
+<line x1="90.00" x2="78.00" y1="119.64" y2="119.64" />
+<line x1="90.00" x2="78.00" y1="71.73" y2="71.73" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="446.00">0</text>
+<text x="81.00" y="398.09">100</text>
+<text x="81.00" y="350.18">200</text>
+<text x="81.00" y="302.27">300</text>
+<text x="81.00" y="254.37">400</text>
+<text x="81.00" y="206.46">500</text>
+<text x="81.00" y="158.55">600</text>
+<text x="81.00" y="110.64">700</text>
+<text x="81.00" y="62.73">800</text>
+</g>
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+</g>
+</svg>
+</g>
+<g transform="matrix(1.00,0.00,0.00,1.00,1000.00,0.00)">
+<svg height="1000" version="1.1" viewBox="0 0 1000 1000" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="500" version="1.1" viewBox="0 0 1000 500" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+<line x1="269.82" x2="269.82" y1="455.00" y2="45.00" />
+<line x1="449.65" x2="449.65" y1="455.00" y2="45.00" />
+<line x1="629.47" x2="629.47" y1="455.00" y2="45.00" />
+<line x1="809.30" x2="809.30" y1="455.00" y2="45.00" />
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="910.00" y1="363.65" y2="363.65" />
+<line x1="90.00" x2="910.00" y1="272.29" y2="272.29" />
+<line x1="90.00" x2="910.00" y1="180.94" y2="180.94" />
+<line x1="90.00" x2="910.00" y1="89.58" y2="89.58" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="82.27">Original #97</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="45.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="45.00">Counts</text>
+</g>
+<g fill="none" stroke-width="10" stroke="#ffb2b0">
+<line x1="90.00" x2="90.00" y1="101.46" y2="455.00" />
+<line x1="111.58" x2="111.58" y1="270.46" y2="455.00" />
+<line x1="133.16" x2="133.16" y1="366.39" y2="455.00" />
+<line x1="154.74" x2="154.74" y1="397.45" y2="455.00" />
+<line x1="176.32" x2="176.32" y1="430.33" y2="455.00" />
+<line x1="197.89" x2="197.89" y1="442.21" y2="455.00" />
+<line x1="219.47" x2="219.47" y1="445.86" y2="455.00" />
+<line x1="241.05" x2="241.05" y1="445.86" y2="455.00" />
+<line x1="262.63" x2="262.63" y1="448.61" y2="455.00" />
+<line x1="284.21" x2="284.21" y1="433.07" y2="455.00" />
+<line x1="305.79" x2="305.79" y1="437.64" y2="455.00" />
+<line x1="327.37" x2="327.37" y1="423.94" y2="455.00" />
+<line x1="348.95" x2="348.95" y1="417.54" y2="455.00" />
+<line x1="370.53" x2="370.53" y1="419.37" y2="455.00" />
+<line x1="392.11" x2="392.11" y1="421.20" y2="455.00" />
+<line x1="413.68" x2="413.68" y1="423.03" y2="455.00" />
+<line x1="435.26" x2="435.26" y1="403.84" y2="455.00" />
+<line x1="456.84" x2="456.84" y1="401.10" y2="455.00" />
+<line x1="478.42" x2="478.42" y1="401.10" y2="455.00" />
+<line x1="500.00" x2="500.00" y1="403.84" y2="455.00" />
+<line x1="521.58" x2="521.58" y1="417.54" y2="455.00" />
+<line x1="543.16" x2="543.16" y1="417.54" y2="455.00" />
+<line x1="564.74" x2="564.74" y1="419.37" y2="455.00" />
+<line x1="586.32" x2="586.32" y1="427.59" y2="455.00" />
+<line x1="607.89" x2="607.89" y1="435.82" y2="455.00" />
+<line x1="629.47" x2="629.47" y1="438.56" y2="455.00" />
+<line x1="651.05" x2="651.05" y1="444.95" y2="455.00" />
+<line x1="672.63" x2="672.63" y1="445.86" y2="455.00" />
+<line x1="694.21" x2="694.21" y1="451.35" y2="455.00" />
+<line x1="715.79" x2="715.79" y1="451.35" y2="455.00" />
+<line x1="737.37" x2="737.37" y1="452.26" y2="455.00" />
+<line x1="758.95" x2="758.95" y1="454.09" y2="455.00" />
+<line x1="845.26" x2="845.26" y1="454.09" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="90.00" y1="455.00" y2="465.00" />
+<line x1="269.82" x2="269.82" y1="455.00" y2="465.00" />
+<line x1="449.65" x2="449.65" y1="455.00" y2="465.00" />
+<line x1="629.47" x2="629.47" y1="455.00" y2="465.00" />
+<line x1="809.30" x2="809.30" y1="455.00" y2="465.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="90.00" y="475.57">0</text>
+<text x="269.82" y="475.57">100</text>
+<text x="449.65" y="475.57">200</text>
+<text x="629.47" y="475.57">300</text>
+<text x="809.30" y="475.57">400</text>
+</g>
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="78.00" y1="363.65" y2="363.65" />
+<line x1="90.00" x2="78.00" y1="272.29" y2="272.29" />
+<line x1="90.00" x2="78.00" y1="180.94" y2="180.94" />
+<line x1="90.00" x2="78.00" y1="89.58" y2="89.58" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="446.00">0</text>
+<text x="81.00" y="354.65">100</text>
+<text x="81.00" y="263.29">200</text>
+<text x="81.00" y="171.94">300</text>
+<text x="81.00" y="80.58">400</text>
+</g>
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,500.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="500" version="1.1" viewBox="0 0 1000 500" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="97.81" x2="97.81" y1="455.00" y2="45.00" />
+<line x1="293.05" x2="293.05" y1="455.00" y2="45.00" />
+<line x1="488.29" x2="488.29" y1="455.00" y2="45.00" />
+<line x1="683.52" x2="683.52" y1="455.00" y2="45.00" />
+<line x1="878.76" x2="878.76" y1="455.00" y2="45.00" />
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="910.00" y1="407.09" y2="407.09" />
+<line x1="90.00" x2="910.00" y1="359.18" y2="359.18" />
+<line x1="90.00" x2="910.00" y1="311.27" y2="311.27" />
+<line x1="90.00" x2="910.00" y1="263.37" y2="263.37" />
+<line x1="90.00" x2="910.00" y1="215.46" y2="215.46" />
+<line x1="90.00" x2="910.00" y1="167.55" y2="167.55" />
+<line x1="90.00" x2="910.00" y1="119.64" y2="119.64" />
+<line x1="90.00" x2="910.00" y1="71.73" y2="71.73" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="82.27">No-EOF1 #97</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="45.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="45.00">Counts</text>
+</g>
+<g fill="none" stroke-width="10" stroke="#ffb2b0">
+<line x1="183.71" x2="183.71" y1="454.04" y2="455.00" />
+<line x1="207.14" x2="207.14" y1="453.08" y2="455.00" />
+<line x1="230.57" x2="230.57" y1="454.04" y2="455.00" />
+<line x1="254.00" x2="254.00" y1="450.69" y2="455.00" />
+<line x1="277.43" x2="277.43" y1="452.13" y2="455.00" />
+<line x1="300.86" x2="300.86" y1="446.38" y2="455.00" />
+<line x1="324.29" x2="324.29" y1="445.42" y2="455.00" />
+<line x1="347.71" x2="347.71" y1="443.50" y2="455.00" />
+<line x1="371.14" x2="371.14" y1="441.59" y2="455.00" />
+<line x1="394.57" x2="394.57" y1="433.92" y2="455.00" />
+<line x1="418.00" x2="418.00" y1="433.92" y2="455.00" />
+<line x1="441.43" x2="441.43" y1="432.48" y2="455.00" />
+<line x1="464.86" x2="464.86" y1="292.11" y2="455.00" />
+<line x1="488.29" x2="488.29" y1="223.60" y2="455.00" />
+<line x1="511.71" x2="511.71" y1="393.68" y2="455.00" />
+<line x1="535.14" x2="535.14" y1="418.59" y2="455.00" />
+<line x1="558.57" x2="558.57" y1="427.21" y2="455.00" />
+<line x1="582.00" x2="582.00" y1="429.61" y2="455.00" />
+<line x1="605.43" x2="605.43" y1="439.19" y2="455.00" />
+<line x1="628.86" x2="628.86" y1="445.42" y2="455.00" />
+<line x1="652.29" x2="652.29" y1="447.81" y2="455.00" />
+<line x1="675.71" x2="675.71" y1="445.42" y2="455.00" />
+<line x1="699.14" x2="699.14" y1="450.21" y2="455.00" />
+<line x1="722.57" x2="722.57" y1="452.13" y2="455.00" />
+<line x1="746.00" x2="746.00" y1="453.08" y2="455.00" />
+<line x1="769.43" x2="769.43" y1="454.52" y2="455.00" />
+<line x1="792.86" x2="792.86" y1="453.56" y2="455.00" />
+<line x1="816.29" x2="816.29" y1="454.52" y2="455.00" />
+<line x1="910.00" x2="910.00" y1="454.52" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="97.81" x2="97.81" y1="455.00" y2="465.00" />
+<line x1="293.05" x2="293.05" y1="455.00" y2="465.00" />
+<line x1="488.29" x2="488.29" y1="455.00" y2="465.00" />
+<line x1="683.52" x2="683.52" y1="455.00" y2="465.00" />
+<line x1="878.76" x2="878.76" y1="455.00" y2="465.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="97.81" y="475.57">-200</text>
+<text x="293.05" y="475.57">-100</text>
+<text x="488.29" y="475.57">0</text>
+<text x="683.52" y="475.57">100</text>
+<text x="878.76" y="475.57">200</text>
+</g>
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="78.00" y1="407.09" y2="407.09" />
+<line x1="90.00" x2="78.00" y1="359.18" y2="359.18" />
+<line x1="90.00" x2="78.00" y1="311.27" y2="311.27" />
+<line x1="90.00" x2="78.00" y1="263.37" y2="263.37" />
+<line x1="90.00" x2="78.00" y1="215.46" y2="215.46" />
+<line x1="90.00" x2="78.00" y1="167.55" y2="167.55" />
+<line x1="90.00" x2="78.00" y1="119.64" y2="119.64" />
+<line x1="90.00" x2="78.00" y1="71.73" y2="71.73" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="446.00">0</text>
+<text x="81.00" y="398.09">100</text>
+<text x="81.00" y="350.18">200</text>
+<text x="81.00" y="302.27">300</text>
+<text x="81.00" y="254.37">400</text>
+<text x="81.00" y="206.46">500</text>
+<text x="81.00" y="158.55">600</text>
+<text x="81.00" y="110.64">700</text>
+<text x="81.00" y="62.73">800</text>
+</g>
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+</g>
+</svg>
+</g>
+<g transform="matrix(1.00,0.00,0.00,1.00,2000.00,0.00)">
+<svg height="1000" version="1.1" viewBox="0 0 1000 1000" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="500" version="1.1" viewBox="0 0 1000 500" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+<line x1="269.82" x2="269.82" y1="455.00" y2="45.00" />
+<line x1="449.65" x2="449.65" y1="455.00" y2="45.00" />
+<line x1="629.47" x2="629.47" y1="455.00" y2="45.00" />
+<line x1="809.30" x2="809.30" y1="455.00" y2="45.00" />
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="910.00" y1="363.65" y2="363.65" />
+<line x1="90.00" x2="910.00" y1="272.29" y2="272.29" />
+<line x1="90.00" x2="910.00" y1="180.94" y2="180.94" />
+<line x1="90.00" x2="910.00" y1="89.58" y2="89.58" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="82.27">Original #82</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="45.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="45.00">Counts</text>
+</g>
+<g fill="none" stroke-width="10" stroke="#ffb2b0">
+<line x1="90.00" x2="90.00" y1="109.68" y2="455.00" />
+<line x1="111.58" x2="111.58" y1="258.59" y2="455.00" />
+<line x1="133.16" x2="133.16" y1="360.90" y2="455.00" />
+<line x1="154.74" x2="154.74" y1="416.63" y2="455.00" />
+<line x1="176.32" x2="176.32" y1="427.59" y2="455.00" />
+<line x1="197.89" x2="197.89" y1="438.56" y2="455.00" />
+<line x1="219.47" x2="219.47" y1="442.21" y2="455.00" />
+<line x1="241.05" x2="241.05" y1="434.90" y2="455.00" />
+<line x1="262.63" x2="262.63" y1="432.16" y2="455.00" />
+<line x1="284.21" x2="284.21" y1="436.73" y2="455.00" />
+<line x1="305.79" x2="305.79" y1="427.59" y2="455.00" />
+<line x1="327.37" x2="327.37" y1="408.41" y2="455.00" />
+<line x1="348.95" x2="348.95" y1="403.84" y2="455.00" />
+<line x1="370.53" x2="370.53" y1="387.40" y2="455.00" />
+<line x1="392.11" x2="392.11" y1="385.57" y2="455.00" />
+<line x1="413.68" x2="413.68" y1="401.10" y2="455.00" />
+<line x1="435.26" x2="435.26" y1="389.22" y2="455.00" />
+<line x1="456.84" x2="456.84" y1="405.67" y2="455.00" />
+<line x1="478.42" x2="478.42" y1="413.89" y2="455.00" />
+<line x1="500.00" x2="500.00" y1="425.77" y2="455.00" />
+<line x1="521.58" x2="521.58" y1="423.94" y2="455.00" />
+<line x1="543.16" x2="543.16" y1="439.47" y2="455.00" />
+<line x1="564.74" x2="564.74" y1="444.95" y2="455.00" />
+<line x1="586.32" x2="586.32" y1="449.52" y2="455.00" />
+<line x1="607.89" x2="607.89" y1="444.04" y2="455.00" />
+<line x1="629.47" x2="629.47" y1="454.09" y2="455.00" />
+<line x1="672.63" x2="672.63" y1="453.17" y2="455.00" />
+<line x1="737.37" x2="737.37" y1="454.09" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="90.00" y1="455.00" y2="465.00" />
+<line x1="269.82" x2="269.82" y1="455.00" y2="465.00" />
+<line x1="449.65" x2="449.65" y1="455.00" y2="465.00" />
+<line x1="629.47" x2="629.47" y1="455.00" y2="465.00" />
+<line x1="809.30" x2="809.30" y1="455.00" y2="465.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="90.00" y="475.57">0</text>
+<text x="269.82" y="475.57">100</text>
+<text x="449.65" y="475.57">200</text>
+<text x="629.47" y="475.57">300</text>
+<text x="809.30" y="475.57">400</text>
+</g>
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="78.00" y1="363.65" y2="363.65" />
+<line x1="90.00" x2="78.00" y1="272.29" y2="272.29" />
+<line x1="90.00" x2="78.00" y1="180.94" y2="180.94" />
+<line x1="90.00" x2="78.00" y1="89.58" y2="89.58" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="446.00">0</text>
+<text x="81.00" y="354.65">100</text>
+<text x="81.00" y="263.29">200</text>
+<text x="81.00" y="171.94">300</text>
+<text x="81.00" y="80.58">400</text>
+</g>
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,500.00)">
+<g>
+<g transform="matrix(1.00,0.00,0.00,1.00,0.00,0.00)">
+<svg height="500" version="1.1" viewBox="0 0 1000 500" width="1000" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g stroke-dasharray="3.6 7.2" stroke-width="0.72" stroke="#caa">
+<line x1="97.81" x2="97.81" y1="455.00" y2="45.00" />
+<line x1="293.05" x2="293.05" y1="455.00" y2="45.00" />
+<line x1="488.29" x2="488.29" y1="455.00" y2="45.00" />
+<line x1="683.52" x2="683.52" y1="455.00" y2="45.00" />
+<line x1="878.76" x2="878.76" y1="455.00" y2="45.00" />
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="910.00" y1="407.09" y2="407.09" />
+<line x1="90.00" x2="910.00" y1="359.18" y2="359.18" />
+<line x1="90.00" x2="910.00" y1="311.27" y2="311.27" />
+<line x1="90.00" x2="910.00" y1="263.37" y2="263.37" />
+<line x1="90.00" x2="910.00" y1="215.46" y2="215.46" />
+<line x1="90.00" x2="910.00" y1="167.55" y2="167.55" />
+<line x1="90.00" x2="910.00" y1="119.64" y2="119.64" />
+<line x1="90.00" x2="910.00" y1="71.73" y2="71.73" />
+</g>
+<g>
+<text dominant-baseline="hanging" dx="-36.0" dy="18.0" fill="#0004" font-family="Arial, sans-serif" font-size="36" stroke="none" text-anchor="end" x="910.00" y="82.27">No-EOF1 #82</text>
+</g>
+<g>
+<text dominant-baseline="text-bottom" dy="0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="middle" x="500.00" y="45.00">deviation from mean</text>
+</g>
+<g>
+<text dominant-baseline="hanging" dx="18.0" dy="18.0" fill="black" font-family="Arial, sans-serif" font-size="18.0" font-style="italic" stroke="none" text-anchor="beginning" text-orientation="sideways" x="90.00" y="45.00">Counts</text>
+</g>
+<g fill="none" stroke-width="10" stroke="#ffb2b0">
+<line x1="254.00" x2="254.00" y1="453.56" y2="455.00" />
+<line x1="277.43" x2="277.43" y1="451.65" y2="455.00" />
+<line x1="300.86" x2="300.86" y1="451.17" y2="455.00" />
+<line x1="324.29" x2="324.29" y1="448.77" y2="455.00" />
+<line x1="347.71" x2="347.71" y1="445.42" y2="455.00" />
+<line x1="371.14" x2="371.14" y1="443.02" y2="455.00" />
+<line x1="394.57" x2="394.57" y1="437.27" y2="455.00" />
+<line x1="418.00" x2="418.00" y1="428.65" y2="455.00" />
+<line x1="441.43" x2="441.43" y1="432.48" y2="455.00" />
+<line x1="464.86" x2="464.86" y1="326.61" y2="455.00" />
+<line x1="488.29" x2="488.29" y1="171.38" y2="455.00" />
+<line x1="511.71" x2="511.71" y1="387.45" y2="455.00" />
+<line x1="535.14" x2="535.14" y1="415.24" y2="455.00" />
+<line x1="558.57" x2="558.57" y1="423.38" y2="455.00" />
+<line x1="582.00" x2="582.00" y1="434.40" y2="455.00" />
+<line x1="605.43" x2="605.43" y1="436.79" y2="455.00" />
+<line x1="628.86" x2="628.86" y1="445.90" y2="455.00" />
+<line x1="652.29" x2="652.29" y1="448.77" y2="455.00" />
+<line x1="675.71" x2="675.71" y1="448.77" y2="455.00" />
+<line x1="699.14" x2="699.14" y1="453.56" y2="455.00" />
+<line x1="722.57" x2="722.57" y1="453.56" y2="455.00" />
+<line x1="769.43" x2="769.43" y1="454.04" y2="455.00" />
+<line x1="863.14" x2="863.14" y1="454.52" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="97.81" x2="97.81" y1="455.00" y2="465.00" />
+<line x1="293.05" x2="293.05" y1="455.00" y2="465.00" />
+<line x1="488.29" x2="488.29" y1="455.00" y2="465.00" />
+<line x1="683.52" x2="683.52" y1="455.00" y2="465.00" />
+<line x1="878.76" x2="878.76" y1="455.00" y2="465.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="start" transform="translate(9.0 0.0)">
+<text x="97.81" y="475.57">-200</text>
+<text x="293.05" y="475.57">-100</text>
+<text x="488.29" y="475.57">0</text>
+<text x="683.52" y="475.57">100</text>
+<text x="878.76" y="475.57">200</text>
+</g>
+<line x1="90.00" x2="910.00" y1="455.00" y2="455.00" />
+</g>
+<g stroke="black">
+<line x1="90.00" x2="78.00" y1="455.00" y2="455.00" />
+<line x1="90.00" x2="78.00" y1="407.09" y2="407.09" />
+<line x1="90.00" x2="78.00" y1="359.18" y2="359.18" />
+<line x1="90.00" x2="78.00" y1="311.27" y2="311.27" />
+<line x1="90.00" x2="78.00" y1="263.37" y2="263.37" />
+<line x1="90.00" x2="78.00" y1="215.46" y2="215.46" />
+<line x1="90.00" x2="78.00" y1="167.55" y2="167.55" />
+<line x1="90.00" x2="78.00" y1="119.64" y2="119.64" />
+<line x1="90.00" x2="78.00" y1="71.73" y2="71.73" />
+<g fill="black" font-family="Arial, sans-serif" font-size="18.0" stroke="none" text-anchor="end">
+<text x="81.00" y="446.00">0</text>
+<text x="81.00" y="398.09">100</text>
+<text x="81.00" y="350.18">200</text>
+<text x="81.00" y="302.27">300</text>
+<text x="81.00" y="254.37">400</text>
+<text x="81.00" y="206.46">500</text>
+<text x="81.00" y="158.55">600</text>
+<text x="81.00" y="110.64">700</text>
+<text x="81.00" y="62.73">800</text>
+</g>
+<line x1="90.00" x2="90.00" y1="455.00" y2="45.00" />
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+</g>
+</svg>
+</g>
+</g>
+</g>
+</g>
+</svg>

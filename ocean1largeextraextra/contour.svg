@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<svg version="1.1" viewBox="0 0 3.0 5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g>
+<g fill="none" stroke="none" />
+<g stroke-width="0.005" stroke="black">
+<line x1="0.00" x2="0.00" y1="5.00" y2="4.90" />
+<line x1="1.00" x2="1.00" y1="5.00" y2="4.90" />
+<line x1="2.00" x2="2.00" y1="5.00" y2="4.90" />
+<line x1="3.00" x2="3.00" y1="5.00" y2="4.90" />
+<g fill="black" font-family="Arial, sans-serif" font-size="3pt" stroke="none" text-anchor="start" transform="translate(0.0125 -0.025)">
+<text transform="scale(0.05)" x="0.00" y="100.00">-180.0°</text>
+<text transform="scale(0.05)" x="20.00" y="100.00">-179.0°</text>
+<text transform="scale(0.05)" x="40.00" y="100.00">-178.0°</text>
+<text x="0.00" y="0.00">
+</text>
+</g>
+<line x1="0.00" x2="3.00" y1="5.00" y2="5.00" />
+</g>
+<g stroke-width="0.005" stroke="black">
+<line x1="0.00" x2="0.10" y1="5.00" y2="5.00" />
+<line x1="0.00" x2="0.10" y1="4.00" y2="4.00" />
+<line x1="0.00" x2="0.10" y1="3.00" y2="3.00" />
+<line x1="0.00" x2="0.10" y1="2.00" y2="2.00" />
+<line x1="0.00" x2="0.10" y1="1.00" y2="1.00" />
+<line x1="0.00" x2="0.10" y1="0.00" y2="0.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="3pt" stroke="none" text-anchor="start" transform="translate(0.025 0.125)">
+<g>
+</g>
+<text transform="scale(0.05)" x="-0.10" y="81.00">86.0°</text>
+<text transform="scale(0.05)" x="-0.10" y="61.00">87.0°</text>
+<text transform="scale(0.05)" x="-0.10" y="41.00">88.0°</text>
+<text transform="scale(0.05)" x="-0.10" y="21.00">89.0°</text>
+<text transform="scale(0.05)" x="-0.10" y="1.00">90.0°</text>
+</g>
+<line x1="0.00" x2="0.00" y1="5.00" y2="0.00" />
+</g>
+</g>
+<g>
+</g>
+<g>
+</g>
+</g>
+</svg>
