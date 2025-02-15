@@ -25,19 +25,10 @@ EOF1 component vs EOF2 component of each data point |
 :-------------------------:|
 ![](krabi-root-2/sv-projs.svg) |
 
-First Pattern | Second Pattern |
+Top Pattern | Bottom Pattern |
 :---:|:----:|
-![](./krabi-root-2/first-pattern.svg) |![](./krabi-root-2/second-pattern.svg) |
+![](./krabi-root-2/top-pattern.svg) |![](./krabi-root-2/bottom-pattern.svg) |
 
 Climate Indices |
 :-------------------------:|
 ![](krabi-root-2/indeces.svg) |
-
-## Single Pattern Analysis
-
-EOF1 Index |
-:-------------------------:|
-![](krabi-root-2/eof1/index.svg) |
-EOF1 vs Var |
-:-------------------------:|
-![](krabi-root-2/eof1/noise-1d-var-stats.svg) |

@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<svg height="638.9999999999994" version="1.1" viewBox="0 0 4.0 7.099999999999994" width="360" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<svg height="343.3993372154346" version="1.1" viewBox="0 0 4.0 7.099999999999994" width="193.4644153326394" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
 <g>
 <g>
 <g>
@@ -2927,6 +2927,6 @@
 </g>
 </svg>
 <g fill="red" />
-<text dominant-baseline="hanging" fill="#aa8800" font-size="0.4" stroke-width="0.008" stroke="black" text-anchor="end" x="3.80" y="0.13">Bottom Pattern</text>
+<text dominant-baseline="hanging" fill="#00aa88" font-size="0.4" stroke-width="0.008" stroke="black" text-anchor="end" x="3.80" y="0.13">Top Pattern</text>
 </g>
 </svg>
