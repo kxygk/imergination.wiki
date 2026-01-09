@@ -1,0 +1,21 @@
+{:window-width                   1080.0
+ :row-height                     360
+ :shoreline-filestr              "./data/shoreline-coarse.json"
+ :contour-filestr                nil
+ :non-zero-min?                  false
+ :normalize-data?                true
+ :rain-dirstr                    "/home/kxygk/Data/imerg/monthly/late/"
+ :elevation-filestr              "./data/World_e-Atlas-UCSD_SRTM30-plus_v8.tif"
+ :bin-size                       1
+ :cycle-length                   12
+ :cycle-phase                    0
+ :eas-res                        0.1
+ :sou-res                        0.1
+ :region                         nil
+ :region-key                     :krabi-region
+ :is-in-ram                      false
+ :mouse-click                    nil
+ :datafile-idxs                  [0]
+ :sv-selected-idxs               [0]
+ :noise-selected-idxs            [0]
+ :normalized-noise-selected-idxs [0]}

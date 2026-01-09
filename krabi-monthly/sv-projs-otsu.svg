@@ -1,0 +1,1127 @@
+<?xml version="1.0"?>
+<svg height="1620.0" version="1.1" width="810.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g>
+<g stroke-width="9" stroke="#000f">
+<line x1="0.00" x2="0.00" y1="810.00" y2="820.00" />
+<line x1="-0.29" x2="-0.29" y1="810.00" y2="820.00" />
+<line x1="-0.58" x2="-0.58" y1="810.00" y2="820.00" />
+<line x1="-0.87" x2="-0.87" y1="810.00" y2="820.00" />
+<line x1="-1.16" x2="-1.16" y1="810.00" y2="820.00" />
+<g fill="black" font-family="Arial, sans-serif" font-size="45.0" stroke="none" text-anchor="start" transform="translate(22.5 0.0)">
+<text x="0.00" y="861.43">0</text>
+<text x="-0.29" y="861.43">-0</text>
+<text x="-0.58" y="861.43">-0</text>
+<text x="-0.87" y="861.43">-0</text>
+<text x="-1.16" y="861.43">-0</text>
+</g>
+<line x1="0.00" x2="810.00" y1="810.00" y2="810.00" />
+</g>
+<g stroke-width="9" stroke="#000f">
+<line x1="0.00" x2="-10.00" y1="1390.19" y2="1390.19" />
+<line x1="0.00" x2="-10.00" y1="1100.09" y2="1100.09" />
+<line x1="0.00" x2="-10.00" y1="519.91" y2="519.91" />
+<line x1="0.00" x2="-10.00" y1="229.81" y2="229.81" />
+<g fill="black" font-family="Arial, sans-serif" font-size="45.0" stroke="none" text-anchor="end">
+<text x="-22.50" y="1367.69">-200</text>
+<text x="-22.50" y="1077.59">-100</text>
+<text x="-22.50" y="497.41">100</text>
+<text x="-22.50" y="207.31">200</text>
+</g>
+<line x1="0.00" x2="0.00" y1="1620.00" y2="0.00" />
+</g>
+</g>
+<g>
+<polyline fill="none" points="32.43,937.92 107.77,937.92" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="70.10,1034.21 70.10,841.63" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="7.06,829.62 57.81,829.62" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="32.44,894.84 32.44,764.40" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="277.69,1316.68 580.33,1316.68" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="429.01,1686.34 429.01,947.02" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="146.30,991.64 262.92,991.64" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="204.61,1125.42 204.61,857.87" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="96.15,1099.14 201.20,1099.14" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="148.68,1230.09 148.68,968.18" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="45.37,1018.78 144.17,1018.78" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="94.77,1155.14 94.77,882.42" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="101.95,1048.37 263.10,1048.37" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="182.53,1245.80 182.53,850.95" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="38.61,926.92 198.00,926.92" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="118.30,1115.45 118.30,738.38" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="74.62,944.20 189.75,944.20" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="132.19,1085.93 132.19,802.46" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="117.63,910.22 276.83,910.22" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="197.23,1114.66 197.23,705.77" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="143.42,922.62 272.00,922.62" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="207.71,1074.49 207.71,770.74" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="168.84,1117.68 321.06,1117.68" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="244.95,1312.23 244.95,923.14" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="95.51,1093.26 187.00,1093.26" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="141.25,1207.58 141.25,978.93" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="19.36,877.58 78.87,877.58" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="49.12,941.80 49.12,813.36" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="76.46,960.06 159.23,960.06" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="117.84,1072.14 117.84,847.98" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="4.85,850.60 40.74,850.60" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="22.79,894.96 22.79,806.23" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="149.03,937.97 281.19,937.97" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="215.11,1094.36 215.11,781.57" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="203.37,858.95 352.31,858.95" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="277.84,1048.55 277.84,669.34" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="184.20,1187.12 399.73,1187.12" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="291.96,1460.75 291.96,913.49" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="13.26,935.24 84.92,935.24" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="49.09,1038.64 49.09,831.84" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="1.67,847.60 29.63,847.60" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="15.65,883.92 15.65,811.29" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="-2.20,822.73 19.83,822.73" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="8.82,850.13 8.82,795.33" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="28.88,869.43 123.69,869.43" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="76.29,989.58 76.29,749.28" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="69.40,899.10 227.94,899.10" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="148.67,1117.56 148.67,680.65" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="135.23,882.21 255.86,882.21" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="195.54,1036.40 195.54,728.01" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="243.63,984.21 356.54,984.21" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="300.08,1126.37 300.08,842.06" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="154.23,1045.78 239.08,1045.78" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="196.65,1157.95 196.65,933.61" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="112.62,1115.52 217.85,1115.52" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="165.24,1240.22 165.24,990.83" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="13.53,857.50 47.09,857.50" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="30.31,901.08 30.31,813.92" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="11.35,821.83 45.63,821.83" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="28.49,858.39 28.49,785.28" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="2.51,820.41 45.53,820.41" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="24.02,872.76 24.02,768.07" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="109.84,963.07 217.26,963.07" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="163.55,1100.95 163.55,825.18" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="115.38,946.07 217.12,946.07" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="166.25,1063.51 166.25,828.62" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="195.76,1231.63 314.49,1231.63" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="255.13,1376.52 255.13,1086.73" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="46.21,960.69 123.56,960.69" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="84.88,1055.57 84.88,865.82" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="34.47,888.11 83.02,888.11" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="58.75,949.28 58.75,826.95" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="11.85,858.82 42.30,858.82" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="27.07,893.81 27.07,823.83" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="10.34,851.37 70.51,851.37" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="40.42,922.96 40.42,779.79" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="87.78,960.69 172.20,960.69" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="129.99,1053.81 129.99,867.57" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="137.04,1545.78 516.13,1545.78" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="326.58,2057.15 326.58,1034.42" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="171.74,1286.01 468.84,1286.01" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="320.29,1662.29 320.29,909.74" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="16.00,861.62 50.71,861.62" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="33.35,907.25 33.35,815.99" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="73.03,933.99 138.63,933.99" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="105.83,1018.17 105.83,849.82" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="127.00,1019.44 240.33,1019.44" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="183.67,1150.56 183.67,888.32" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="243.19,1581.43 502.75,1581.43" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="372.97,1935.66 372.97,1227.19" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="68.40,1037.43 182.06,1037.43" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="125.23,1171.79 125.23,903.08" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="74.57,951.58 155.83,951.58" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="115.20,1055.06 115.20,848.11" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="9.89,843.85 62.98,843.85" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="36.44,912.73 36.44,774.97" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="37.96,819.40 89.20,819.40" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="63.58,884.49 63.58,754.30" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="131.67,884.45 252.35,884.45" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="192.01,1041.58 192.01,727.32" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="164.93,858.54 293.16,858.54" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="229.05,1016.76 229.05,700.31" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="218.56,1013.03 358.30,1013.03" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="288.43,1178.57 288.43,847.48" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="143.62,1107.12 253.78,1107.12" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="198.70,1234.03 198.70,980.21" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="104.26,1172.78 263.62,1172.78" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="183.94,1375.95 183.94,969.60" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="43.37,946.74 184.73,946.74" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="114.05,1117.42 114.05,776.07" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="1.22,817.94 31.82,817.94" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="16.52,855.68 16.52,780.20" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="28.31,869.33 82.47,869.33" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="55.39,934.79 55.39,803.87" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="64.41,851.10 183.88,851.10" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="124.14,1014.98 124.14,687.23" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="179.18,1055.78 269.65,1055.78" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="224.41,1168.52 224.41,943.03" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="89.07,936.41 163.02,936.41" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="126.04,1032.03 126.04,840.80" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="16.13,878.21 54.78,878.21" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="35.46,930.07 35.46,826.34" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="13.07,842.17 57.04,842.17" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="35.05,896.53 35.05,787.81" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="6.84,834.22 48.15,834.22" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="27.50,885.48 27.50,782.95" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="161.88,1022.87 292.57,1022.87" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="227.22,1173.54 227.22,872.20" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="109.24,1101.21 221.92,1101.21" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="165.58,1254.57 165.58,947.84" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="109.08,1154.95 241.42,1154.95" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="175.25,1326.85 175.25,983.04" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="44.89,792.14 113.98,792.14" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="79.44,880.09 79.44,704.18" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="121.95,749.70 207.54,749.70" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="164.75,856.91 164.75,642.49" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="151.70,596.56 260.03,596.56" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="205.86,730.09 205.86,463.02" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="231.58,419.63 348.83,419.63" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="290.21,557.08 290.21,282.18" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="236.95,765.18 418.39,765.18" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="327.67,965.68 327.67,564.68" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="191.47,573.81 293.78,573.81" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="242.62,700.57 242.62,447.05" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="176.59,558.00 260.03,558.00" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="218.31,652.88 218.31,463.12" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="121.72,417.37 286.46,417.37" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="204.09,612.11 204.09,222.64" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="228.24,583.85 413.17,583.85" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="320.70,776.37 320.70,391.34" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="193.95,558.89 291.98,558.89" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="242.97,668.85 242.97,448.93" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="224.16,536.43 342.26,536.43" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="283.21,671.81 283.21,401.05" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="135.48,685.49 257.20,685.49" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="196.34,822.51 196.34,548.47" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="216.07,350.30 357.99,350.30" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="287.03,533.83 287.03,166.77" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="251.76,309.60 427.41,309.60" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="339.58,542.39 339.58,76.82" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="151.90,703.38 287.55,703.38" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="219.72,868.90 219.72,537.86" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="227.98,582.80 365.36,582.80" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="296.67,740.80 296.67,424.80" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="103.68,485.84 220.72,485.84" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="162.20,619.81 162.20,351.86" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="183.63,405.53 334.36,405.53" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="259.00,589.09 259.00,221.96" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="216.19,706.75 366.08,706.75" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="291.13,886.94 291.13,526.55" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="201.16,671.67 305.06,671.67" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="253.11,808.08 253.11,535.25" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="142.48,744.72 244.74,744.72" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="193.61,880.65 193.61,608.79" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="203.74,462.14 364.80,462.14" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="284.27,665.43 284.27,258.86" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="169.90,696.91 283.52,696.91" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="226.71,838.90 226.71,554.91" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="242.48,519.77 333.31,519.77" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="287.89,637.30 287.89,402.24" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="249.54,624.33 370.51,624.33" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="310.03,781.52 310.03,467.13" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="-0.09,802.06 32.44,802.06" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="16.18,843.34 16.18,760.77" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="260.94,585.46 470.93,585.46" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="365.93,868.68 365.93,302.25" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="188.92,579.18 278.18,579.18" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="233.55,692.19 233.55,466.17" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="246.79,664.19 354.49,664.19" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="300.64,790.67 300.64,537.71" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="168.08,610.46 261.07,610.46" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="214.58,717.47 214.58,503.45" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="220.69,350.23 361.54,350.23" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="291.11,499.62 291.11,200.85" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="226.61,679.63 384.98,679.63" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="305.79,863.63 305.79,495.63" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="233.62,586.51 358.40,586.51" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="296.01,744.87 296.01,428.15" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="151.47,628.50 223.93,628.50" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="187.70,718.80 187.70,538.20" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="149.13,414.11 352.06,414.11" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="250.59,688.81 250.59,139.41" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="169.69,666.18 287.46,666.18" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="228.58,799.43 228.58,532.92" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="232.25,724.02 369.26,724.02" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="300.76,876.05 300.76,571.98" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="140.92,755.29 214.09,755.29" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="177.50,846.85 177.50,663.73" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="190.27,488.73 301.59,488.73" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="245.93,622.94 245.93,354.52" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="183.55,371.68 339.32,371.68" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="261.43,552.00 261.43,191.35" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="198.65,414.79 369.57,414.79" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="284.11,635.08 284.11,194.49" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="224.75,588.30 355.58,588.30" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="290.16,749.97 290.16,426.64" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="132.53,785.27 221.67,785.27" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="177.10,891.73 177.10,678.81" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="216.63,563.19 301.94,563.19" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="259.28,650.05 259.28,476.34" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="138.61,721.91 202.16,721.91" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="170.39,796.63 170.39,647.19" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="248.57,355.93 376.22,355.93" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="312.40,518.96 312.40,192.90" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="144.46,675.38 255.57,675.38" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="200.02,820.14 200.02,530.62" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="6.46,800.39 39.31,800.39" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="22.88,843.17 22.88,757.61" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="149.68,817.45 328.35,817.45" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="239.02,1026.17 239.02,608.72" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="177.47,698.61 302.22,698.61" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="239.84,855.25 239.84,541.97" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="169.25,827.67 289.81,827.67" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="229.53,948.73 229.53,706.61" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="133.06,688.96 218.77,688.96" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="175.92,785.81 175.92,592.10" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="264.57,757.82 389.16,757.82" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="326.86,912.54 326.86,603.11" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="220.45,743.38 331.97,743.38" stroke-width="0.72" stroke="#222" />
+<polyline fill="none" points="276.21,882.09 276.21,604.67" stroke-width="0.72" stroke="#222" />
+<g>
+<g>
+<circle cx="8.82" cy="822.73" fill-opacity="0.8" fill="#2f5db9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 37
+{:index 37, :cycle-frac 1/12, :err-x 3.7978635448211784, :err-y 9.444302198494244, :err-angle 39.82330191612404, :radius 5.337098992857214, :angle-from-down 34.705238981236946}" />
+<title>Index: 37
+{:index 37, :cycle-frac 1/12, :err-x 3.7978635448211784, :err-y 9.444302198494244, :err-angle 39.82330191612404, :radius 5.337098992857214, :angle-from-down 34.705238981236946}</title>
+</g>
+<g>
+<circle cx="15.65" cy="847.60" fill-opacity="0.8" fill="#2c24e9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 36
+{:index 36, :cycle-frac 0, :err-x 4.818126555444882, :err-y 12.518816416175268, :err-angle 20.154180424474916, :radius 14.04036118085551, :angle-from-down 22.59778209390812}" />
+<title>Index: 36
+{:index 36, :cycle-frac 0, :err-x 4.818126555444882, :err-y 12.518816416175268, :err-angle 20.154180424474916, :radius 14.04036118085551, :angle-from-down 22.59778209390812}</title>
+</g>
+<g>
+<circle cx="16.18" cy="802.06" fill-opacity="0.8" fill="#458776" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 62
+{:index 62, :cycle-frac 1/6, :err-x 5.607437853681876, :err-y 14.23260397051587, :err-angle 57.94821678266353, :radius 6.212361729361601, :angle-from-down 116.15797307280481}" />
+<title>Index: 62
+{:index 62, :cycle-frac 1/6, :err-x 5.607437853681876, :err-y 14.23260397051587, :err-angle 57.94821678266353, :radius 6.212361729361601, :angle-from-down 116.15797307280481}</title>
+</g>
+<g>
+<circle cx="16.52" cy="817.94" fill-opacity="0.8" fill="#2f5db9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 97
+{:index 97, :cycle-frac 1/12, :err-x 5.275759697433957, :err-y 13.008999343574633, :err-angle 55.83688223604264, :radius 6.317882797649385, :angle-from-down 64.33796594272418}" />
+<title>Index: 97
+{:index 97, :cycle-frac 1/12, :err-x 5.275759697433957, :err-y 13.008999343574633, :err-angle 55.83688223604264, :radius 6.317882797649385, :angle-from-down 64.33796594272418}</title>
+</g>
+<g>
+<circle cx="22.79" cy="850.60" fill-opacity="0.8" fill="#458776" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 26
+{:index 26, :cycle-frac 1/6, :err-x 6.186132567098471, :err-y 15.293999390203103, :err-angle 23.320233792965, :radius 16.048673283590656, :angle-from-down 29.31321258687507}" />
+<title>Index: 26
+{:index 26, :cycle-frac 1/6, :err-x 6.186132567098471, :err-y 15.293999390203103, :err-angle 23.320233792965, :radius 16.048673283590656, :angle-from-down 29.31321258687507}</title>
+</g>
+<g>
+<circle cx="22.88" cy="800.39" fill-opacity="0.8" fill="#2c24e9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 108
+{:index 108, :cycle-frac 0, :err-x 5.661415329216891, :err-y 14.746737062683126, :err-angle 51.59019138890824, :radius 8.555803779541208, :angle-from-down 112.78403739779674}" />
+<title>Index: 108
+{:index 108, :cycle-frac 0, :err-x 5.661415329216891, :err-y 14.746737062683126, :err-angle 51.59019138890824, :radius 8.555803779541208, :angle-from-down 112.78403739779674}</title>
+</g>
+<g>
+<circle cx="24.02" cy="820.41" fill-opacity="0.8" fill="#458776" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 50
+{:index 50, :cycle-frac 1/6, :err-x 7.415564995018423, :err-y 18.043740824763336, :err-angle 56.29739687708793, :radius 9.024556885304078, :angle-from-down 66.56331326365074}" />
+<title>Index: 50
+{:index 50, :cycle-frac 1/6, :err-x 7.415564995018423, :err-y 18.043740824763336, :err-angle 56.29739687708793, :radius 9.024556885304078, :angle-from-down 66.56331326365074}</title>
+</g>
+<g>
+<circle cx="27.07" cy="858.82" fill-opacity="0.8" fill="#2f5db9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 61
+{:index 61, :cycle-frac 1/12, :err-x 5.247835566526257, :err-y 12.062791717834013, :err-angle 16.86419059410427, :radius 19.243136071753256, :angle-from-down 29.01032522249559}" />
+<title>Index: 61
+{:index 61, :cycle-frac 1/12, :err-x 5.247835566526257, :err-y 12.062791717834013, :err-angle 16.86419059410427, :radius 19.243136071753256, :angle-from-down 29.01032522249559}</title>
+</g>
+<g>
+<circle cx="27.50" cy="834.22" fill-opacity="0.8" fill="#458776" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 110
+{:index 110, :cycle-frac 1/6, :err-x 7.118588859897217, :err-y 17.672212435477384, :err-angle 37.79196322743896, :radius 12.630467902977534, :angle-from-down 48.626536405793665}" />
+<title>Index: 110
+{:index 110, :cycle-frac 1/6, :err-x 7.118588859897217, :err-y 17.672212435477384, :err-angle 37.79196322743896, :radius 12.630467902977534, :angle-from-down 48.626536405793665}</title>
+</g>
+<g>
+<circle cx="28.49" cy="821.83" fill-opacity="0.8" fill="#2f5db9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 49
+{:index 49, :cycle-frac 1/12, :err-x 5.9089877439520935, :err-y 12.600541756903704, :err-angle 43.84225034076197, :radius 10.63517444313659, :angle-from-down 67.44375808246583}" />
+<title>Index: 49
+{:index 49, :cycle-frac 1/12, :err-x 5.9089877439520935, :err-y 12.600541756903704, :err-angle 43.84225034076197, :radius 10.63517444313659, :angle-from-down 67.44375808246583}</title>
+</g>
+<g>
+<circle cx="30.31" cy="857.50" fill-opacity="0.8" fill="#2c24e9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 48
+{:index 48, :cycle-frac 0, :err-x 5.783826899809841, :err-y 15.022728858570504, :err-angle 18.93334768204436, :radius 19.423855409827357, :angle-from-down 32.5420426562091}" />
+<title>Index: 48
+{:index 48, :cycle-frac 0, :err-x 5.783826899809841, :err-y 15.022728858570504, :err-angle 18.93334768204436, :radius 19.423855409827357, :angle-from-down 32.5420426562091}</title>
+</g>
+<g>
+<circle cx="32.44" cy="829.62" fill-opacity="0.8" fill="#2f5db9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 1
+{:index 1, :cycle-frac 1/12, :err-x 8.746330995593608, :err-y 22.48280837888999, :err-angle 47.406014685969765, :radius 13.067677137741729, :angle-from-down 58.83387113297275}" />
+<title>Index: 1
+{:index 1, :cycle-frac 1/12, :err-x 8.746330995593608, :err-y 22.48280837888999, :err-angle 47.406014685969765, :radius 13.067677137741729, :angle-from-down 58.83387113297275}</title>
+</g>
+<g>
+<circle cx="33.35" cy="861.62" fill-opacity="0.8" fill="#2f5db9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 73
+{:index 73, :cycle-frac 1/12, :err-x 5.981465618667075, :err-y 15.730049914899343, :err-angle 18.078423998193607, :radius 21.185751952648307, :angle-from-down 32.867729031717545}" />
+<title>Index: 73
+{:index 73, :cycle-frac 1/12, :err-x 5.981465618667075, :err-y 15.730049914899343, :err-angle 18.078423998193607, :radius 21.185751952648307, :angle-from-down 32.867729031717545}</title>
+</g>
+<g>
+<circle cx="35.05" cy="842.17" fill-opacity="0.8" fill="#2f5db9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 109
+{:index 109, :cycle-frac 1/12, :err-x 7.578940441526206, :err-y 18.73968706323359, :err-angle 32.02059483737151, :radius 16.401546626320734, :angle-from-down 47.455711923301216}" />
+<title>Index: 109
+{:index 109, :cycle-frac 1/12, :err-x 7.578940441526206, :err-y 18.73968706323359, :err-angle 32.02059483737151, :radius 16.401546626320734, :angle-from-down 47.455711923301216}</title>
+</g>
+<g>
+<circle cx="35.46" cy="878.21" fill-opacity="0.8" fill="#702af7" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 107
+{:index 107, :cycle-frac 11/12, :err-x 6.660992286675177, :err-y 17.878901592942462, :err-angle 15.543175542876657, :radius 26.49880402597408, :angle-from-down 27.466919381670838}" />
+<title>Index: 107
+{:index 107, :cycle-frac 11/12, :err-x 6.660992286675177, :err-y 17.878901592942462, :err-angle 15.543175542876657, :radius 26.49880402597408, :angle-from-down 27.466919381670838}</title>
+</g>
+<g>
+<circle cx="36.44" cy="843.85" fill-opacity="0.8" fill="#2f5db9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 85
+{:index 85, :cycle-frac 1/12, :err-x 9.15049377882244, :err-y 23.743145640292532, :err-angle 35.91834479194109, :radius 17.143875237002604, :angle-from-down 47.109632003303155}" />
+<title>Index: 85
+{:index 85, :cycle-frac 1/12, :err-x 9.15049377882244, :err-y 23.743145640292532, :err-angle 35.91834479194109, :radius 17.143875237002604, :angle-from-down 47.109632003303155}</title>
+</g>
+<g>
+<circle cx="40.42" cy="851.37" fill-opacity="0.8" fill="#32ad28" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 63
+{:index 63, :cycle-frac 1/4, :err-x 10.370609117019555, :err-y 24.67795095090562, :err-angle 33.92625067359581, :radius 19.939641288469872, :angle-from-down 44.33352222262769}" />
+<title>Index: 63
+{:index 63, :cycle-frac 1/4, :err-x 10.370609117019555, :err-y 24.67795095090562, :err-angle 33.92625067359581, :radius 19.939641288469872, :angle-from-down 44.33352222262769}</title>
+</g>
+<g>
+<circle cx="49.09" cy="935.24" fill-opacity="0.8" fill="#702af7" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 35
+{:index 35, :cycle-frac 11/12, :err-x 12.350684276322477, :err-y 35.64313480509249, :err-angle 15.826900587247533, :radius 46.36970675467203, :angle-from-down 21.402808995490425}" />
+<title>Index: 35
+{:index 35, :cycle-frac 11/12, :err-x 12.350684276322477, :err-y 35.64313480509249, :err-angle 15.826900587247533, :radius 46.36970675467203, :angle-from-down 21.402808995490425}</title>
+</g>
+<g>
+<circle cx="49.12" cy="877.58" fill-opacity="0.8" fill="#2c24e9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 24
+{:index 24, :cycle-frac 0, :err-x 10.257104144351835, :err-y 22.137323510340874, :err-angle 22.648693446765872, :radius 28.799856158929057, :angle-from-down 36.00975428956861}" />
+<title>Index: 24
+{:index 24, :cycle-frac 0, :err-x 10.257104144351835, :err-y 22.137323510340874, :err-angle 22.648693446765872, :radius 28.799856158929057, :angle-from-down 36.00975428956861}</title>
+</g>
+<g>
+<circle cx="55.39" cy="869.33" fill-opacity="0.8" fill="#458776" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 98
+{:index 98, :cycle-frac 1/6, :err-x 9.334672552843262, :err-y 22.565659046405813, :err-angle 23.063002239233498, :radius 27.97887726573958, :angle-from-down 43.031329795594644}" />
+<title>Index: 98
+{:index 98, :cycle-frac 1/6, :err-x 9.334672552843262, :err-y 22.565659046405813, :err-angle 23.063002239233498, :radius 27.97887726573958, :angle-from-down 43.031329795594644}</title>
+</g>
+<g>
+<circle cx="58.75" cy="888.11" fill-opacity="0.8" fill="#2c24e9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 60
+{:index 60, :cycle-frac 0, :err-x 8.367515711840214, :err-y 21.085757424042953, :err-angle 16.58172920519269, :radius 33.692297278344455, :angle-from-down 36.94460074381303}" />
+<title>Index: 60
+{:index 60, :cycle-frac 0, :err-x 8.367515711840214, :err-y 21.085757424042953, :err-angle 16.58172920519269, :radius 33.692297278344455, :angle-from-down 36.94460074381303}</title>
+</g>
+<g>
+<circle cx="63.58" cy="819.40" fill-opacity="0.8" fill="#458776" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 86
+{:index 86, :cycle-frac 1/6, :err-x 8.831317296463322, :err-y 22.437834930073244, :err-angle 43.785522576030274, :radius 22.1539620814399, :angle-from-down 81.59379091101027}" />
+<title>Index: 86
+{:index 86, :cycle-frac 1/6, :err-x 8.831317296463322, :err-y 22.437834930073244, :err-angle 43.785522576030274, :radius 22.1539620814399, :angle-from-down 81.59379091101027}</title>
+</g>
+<g>
+<circle cx="70.10" cy="937.92" fill-opacity="0.8" fill="#2c24e9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 0
+{:index 0, :cycle-frac 0, :err-x 12.984442896066495, :err-y 33.19259196387512, :err-angle 16.061981842299023, :radius 50.283039185070635, :angle-from-down 28.722330635155124}" />
+<title>Index: 0
+{:index 0, :cycle-frac 0, :err-x 12.984442896066495, :err-y 33.19259196387512, :err-angle 16.061981842299023, :radius 50.283039185070635, :angle-from-down 28.722330635155124}</title>
+</g>
+<g>
+<circle cx="76.29" cy="869.43" fill-opacity="0.8" fill="#458776" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 38
+{:index 38, :cycle-frac 1/6, :err-x 16.342084714633422, :err-y 41.418470649260215, :err-angle 35.437517868927394, :radius 33.33488540632532, :angle-from-down 52.08082505653706}" />
+<title>Index: 38
+{:index 38, :cycle-frac 1/6, :err-x 16.342084714633422, :err-y 41.418470649260215, :err-angle 35.437517868927394, :radius 33.33488540632532, :angle-from-down 52.08082505653706}</title>
+</g>
+<g>
+<circle cx="79.44" cy="792.14" fill-opacity="0.8" fill="#32ad28" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 3
+{:index 3, :cycle-frac 1/4, :err-x 11.908192284419151, :err-y 30.31987840368216, :err-angle 43.85731704862585, :radius 28.06652315115488, :angle-from-down 102.67464558336715}" />
+<title>Index: 3
+{:index 3, :cycle-frac 1/4, :err-x 11.908192284419151, :err-y 30.31987840368216, :err-angle 43.85731704862585, :radius 28.06652315115488, :angle-from-down 102.67464558336715}</title>
+</g>
+<g>
+<circle cx="84.88" cy="960.69" fill-opacity="0.8" fill="#702af7" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 59
+{:index 59, :cycle-frac 11/12, :err-x 13.331939760941756, :err-y 32.70439994662033, :err-angle 14.04379825477513, :radius 59.62015668604422, :angle-from-down 29.391973046620347}" />
+<title>Index: 59
+{:index 59, :cycle-frac 11/12, :err-x 13.331939760941756, :err-y 32.70439994662033, :err-angle 14.04379825477513, :radius 59.62015668604422, :angle-from-down 29.391973046620347}</title>
+</g>
+<g>
+<circle cx="94.77" cy="1018.78" fill-opacity="0.8" fill="#702af7" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 11
+{:index 11, :cycle-frac 11/12, :err-x 17.030029018396927, :err-y 47.0054332761379, :err-angle 13.142631103924119, :radius 79.03724492676383, :angle-from-down 24.414709265413386}" />
+<title>Index: 11
+{:index 11, :cycle-frac 11/12, :err-x 17.030029018396927, :err-y 47.0054332761379, :err-angle 13.142631103924119, :radius 79.03724492676383, :angle-from-down 24.414709265413386}</title>
+</g>
+<g>
+<circle cx="105.83" cy="933.99" fill-opacity="0.8" fill="#458776" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 74
+{:index 74, :cycle-frac 1/6, :err-x 11.307770495506922, :err-y 29.017174830922585, :err-angle 14.09211442854156, :radius 56.19413034769988, :angle-from-down 40.48160598941519}" />
+<title>Index: 74
+{:index 74, :cycle-frac 1/6, :err-x 11.307770495506922, :err-y 29.017174830922585, :err-angle 14.09211442854156, :radius 56.19413034769988, :angle-from-down 40.48160598941519}</title>
+</g>
+<g>
+<circle cx="114.05" cy="946.74" fill-opacity="0.8" fill="#2c24e9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 96
+{:index 96, :cycle-frac 0, :err-x 24.36576106619673, :err-y 58.83313593529241, :err-angle 26.039059782911444, :radius 61.38121134194362, :angle-from-down 39.82936062752251}" />
+<title>Index: 96
+{:index 96, :cycle-frac 0, :err-x 24.36576106619673, :err-y 58.83313593529241, :err-angle 26.039059782911444, :radius 61.38121134194362, :angle-from-down 39.82936062752251}</title>
+</g>
+<g>
+<circle cx="115.20" cy="951.58" fill-opacity="0.8" fill="#2c24e9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 84
+{:index 84, :cycle-frac 0, :err-x 14.006238440619878, :err-y 35.66974730419728, :err-angle 15.289271412600044, :radius 62.91957080640688, :angle-from-down 39.1331350770553}" />
+<title>Index: 84
+{:index 84, :cycle-frac 0, :err-x 14.006238440619878, :err-y 35.66974730419728, :err-angle 15.289271412600044, :radius 62.91957080640688, :angle-from-down 39.1331350770553}</title>
+</g>
+<g>
+<circle cx="117.84" cy="960.06" fill-opacity="0.8" fill="#2f5db9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 25
+{:index 25, :cycle-frac 1/12, :err-x 14.2671183729946, :err-y 38.63604953897037, :err-angle 14.836833099305132, :radius 65.77180948322703, :angle-from-down 38.1432365243679}" />
+<title>Index: 25
+{:index 25, :cycle-frac 1/12, :err-x 14.2671183729946, :err-y 38.63604953897037, :err-angle 14.836833099305132, :radius 65.77180948322703, :angle-from-down 38.1432365243679}</title>
+</g>
+<g>
+<circle cx="118.30" cy="926.92" fill-opacity="0.8" fill="#2f5db9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 13
+{:index 13, :cycle-frac 1/12, :err-x 27.472266094741073, :err-y 64.99116456549362, :err-angle 32.07592546140518, :radius 57.33651028783934, :angle-from-down 45.33734567539361}" />
+<title>Index: 13
+{:index 13, :cycle-frac 1/12, :err-x 27.472266094741073, :err-y 64.99116456549362, :err-angle 32.07592546140518, :radius 57.33651028783934, :angle-from-down 45.33734567539361}</title>
+</g>
+<g>
+<circle cx="124.14" cy="851.10" fill-opacity="0.8" fill="#32ad28" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 99
+{:index 99, :cycle-frac 1/4, :err-x 20.59223580665897, :err-y 56.49070504597095, :err-angle 44.33861645585997, :radius 45.07822505065541, :angle-from-down 71.68118227114076}" />
+<title>Index: 99
+{:index 99, :cycle-frac 1/4, :err-x 20.59223580665897, :err-y 56.49070504597095, :err-angle 44.33861645585997, :radius 45.07822505065541, :angle-from-down 71.68118227114076}</title>
+</g>
+<g>
+<circle cx="125.23" cy="1037.43" fill-opacity="0.8" fill="#702af7" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 83
+{:index 83, :cycle-frac 11/12, :err-x 19.588940452776946, :err-y 46.313115309455014, :err-angle 13.676889943091515, :radius 89.49926882164424, :angle-from-down 28.838260713274416}" />
+<title>Index: 83
+{:index 83, :cycle-frac 11/12, :err-x 19.588940452776946, :err-y 46.313115309455014, :err-angle 13.676889943091515, :radius 89.49926882164424, :angle-from-down 28.838260713274416}</title>
+</g>
+<g>
+<circle cx="126.04" cy="936.41" fill-opacity="0.8" fill="#b141fb" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 106
+{:index 106, :cycle-frac 5/6, :err-x 12.745566696665175, :err-y 32.95944880117076, :err-angle 15.264632155606392, :radius 61.536511753464346, :angle-from-down 44.91670469217152}" />
+<title>Index: 106
+{:index 106, :cycle-frac 5/6, :err-x 12.745566696665175, :err-y 32.95944880117076, :err-angle 15.264632155606392, :radius 61.536511753464346, :angle-from-down 44.91670469217152}</title>
+</g>
+<g>
+<circle cx="129.99" cy="960.69" fill-opacity="0.8" fill="#b141fb" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 70
+{:index 70, :cycle-frac 5/6, :err-x 14.550608331334024, :err-y 32.100432578141024, :err-angle 14.621706287991243, :radius 68.6009388190486, :angle-from-down 40.78277243848356}" />
+<title>Index: 70
+{:index 70, :cycle-frac 5/6, :err-x 14.550608331334024, :err-y 32.100432578141024, :err-angle 14.621706287991243, :radius 68.6009388190486, :angle-from-down 40.78277243848356}</title>
+</g>
+<g>
+<circle cx="132.19" cy="944.20" fill-opacity="0.8" fill="#458776" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 14
+{:index 14, :cycle-frac 1/6, :err-x 19.843211487309503, :err-y 48.85878221172518, :err-angle 21.71566833803791, :radius 64.93283850454856, :angle-from-down 44.567430701150144}" />
+<title>Index: 14
+{:index 14, :cycle-frac 1/6, :err-x 19.843211487309503, :err-y 48.85878221172518, :err-angle 21.71566833803791, :radius 64.93283850454856, :angle-from-down 44.567430701150144}</title>
+</g>
+<g>
+<circle cx="141.25" cy="1093.26" fill-opacity="0.8" fill="#702af7" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 23
+{:index 23, :cycle-frac 11/12, :err-x 15.768602396651174, :err-y 39.409547469461764, :err-angle 8.999133755317192, :radius 109.11147264633568, :angle-from-down 26.504193718986862}" />
+<title>Index: 23
+{:index 23, :cycle-frac 11/12, :err-x 15.768602396651174, :err-y 39.409547469461764, :err-angle 8.999133755317192, :radius 109.11147264633568, :angle-from-down 26.504193718986862}</title>
+</g>
+<g>
+<circle cx="148.67" cy="899.10" fill-opacity="0.8" fill="#32ad28" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 39
+{:index 39, :cycle-frac 1/4, :err-x 27.324124504196337, :err-y 75.30519014533019, :err-angle 37.27135335173661, :radius 59.7481358040218, :angle-from-down 59.06458250333226}" />
+<title>Index: 39
+{:index 39, :cycle-frac 1/4, :err-x 27.324124504196337, :err-y 75.30519014533019, :err-angle 37.27135335173661, :radius 59.7481358040218, :angle-from-down 59.06458250333226}</title>
+</g>
+<g>
+<circle cx="148.68" cy="1099.14" fill-opacity="0.8" fill="#b141fb" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 10
+{:index 10, :cycle-frac 5/6, :err-x 18.10631223928748, :err-y 45.141684765383815, :err-angle 10.088332594323036, :radius 112.07567599386934, :angle-from-down 27.21291628167289}" />
+<title>Index: 10
+{:index 10, :cycle-frac 5/6, :err-x 18.10631223928748, :err-y 45.141684765383815, :err-angle 10.088332594323036, :radius 112.07567599386934, :angle-from-down 27.21291628167289}</title>
+</g>
+<g>
+<circle cx="162.20" cy="485.84" fill-opacity="0.8" fill="#b8e014" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 41
+{:index 41, :cycle-frac 5/12, :err-x 20.171849816129264, :err-y 46.18220192189145, :err-angle 10.001533231350251, :radius 124.95268210051057, :angle-from-down 153.4181388898141}" />
+<title>Index: 41
+{:index 41, :cycle-frac 5/12, :err-x 20.171849816129264, :err-y 46.18220192189145, :err-angle 10.001533231350251, :radius 124.95268210051057, :angle-from-down 153.4181388898141}</title>
+</g>
+<g>
+<circle cx="163.55" cy="963.07" fill-opacity="0.8" fill="#32ad28" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 51
+{:index 51, :cycle-frac 1/4, :err-x 18.51474369512089, :err-y 47.53022206451371, :err-angle 17.949962334407665, :radius 77.21797016486666, :angle-from-down 46.89657724884246}" />
+<title>Index: 51
+{:index 51, :cycle-frac 1/4, :err-x 18.51474369512089, :err-y 47.53022206451371, :err-angle 17.949962334407665, :radius 77.21797016486666, :angle-from-down 46.89657724884246}</title>
+</g>
+<g>
+<circle cx="164.75" cy="749.70" fill-opacity="0.8" fill="#77c80d" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 4
+{:index 4, :cycle-frac 1/3, :err-x 14.752465642272561, :err-y 36.958307260785006, :err-angle 25.624926973177548, :radius 60.47592134759122, :angle-from-down 110.10309745329009}" />
+<title>Index: 4
+{:index 4, :cycle-frac 1/3, :err-x 14.752465642272561, :err-y 36.958307260785006, :err-angle 25.624926973177548, :radius 60.47592134759122, :angle-from-down 110.10309745329009}</title>
+</g>
+<g>
+<circle cx="165.24" cy="1115.52" fill-opacity="0.8" fill="#702af7" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 47
+{:index 47, :cycle-frac 11/12, :err-x 18.136201063346235, :err-y 42.98441128454994, :err-angle 9.53038008951425, :radius 119.73464598357943, :angle-from-down 28.40589573918338}" />
+<title>Index: 47
+{:index 47, :cycle-frac 11/12, :err-x 18.136201063346235, :err-y 42.98441128454994, :err-angle 9.53038008951425, :radius 119.73464598357943, :angle-from-down 28.40589573918338}</title>
+</g>
+<g>
+<circle cx="165.58" cy="1101.21" fill-opacity="0.8" fill="#b141fb" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 118
+{:index 118, :cycle-frac 5/6, :err-x 19.421337204470852, :err-y 52.86792628604761, :err-angle 10.723850230575918, :radius 115.47651139428132, :angle-from-down 29.62227697187514}" />
+<title>Index: 118
+{:index 118, :cycle-frac 5/6, :err-x 19.421337204470852, :err-y 52.86792628604761, :err-angle 10.723850230575918, :radius 115.47651139428132, :angle-from-down 29.62227697187514}</title>
+</g>
+<g>
+<circle cx="166.25" cy="946.07" fill-opacity="0.8" fill="#ed53f3" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 57
+{:index 57, :cycle-frac 3/4, :err-x 17.53671172447973, :err-y 40.485486619778044, :err-angle 18.28654551561938, :radius 74.05560719053462, :angle-from-down 50.701381675852254}" />
+<title>Index: 57
+{:index 57, :cycle-frac 3/4, :err-x 17.53671172447973, :err-y 40.485486619778044, :err-angle 18.28654551561938, :radius 74.05560719053462, :angle-from-down 50.701381675852254}</title>
+</g>
+<g>
+<circle cx="170.39" cy="721.91" fill-opacity="0.8" fill="#f1ee35" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 102
+{:index 102, :cycle-frac 1/2, :err-x 10.952274460046418, :err-y 25.756148528147246, :err-angle 15.565549751380289, :radius 66.12002851909007, :angle-from-down 117.33940615215784}" />
+<title>Index: 102
+{:index 102, :cycle-frac 1/2, :err-x 10.952274460046418, :err-y 25.756148528147246, :err-angle 15.565549751380289, :radius 66.12002851909007, :angle-from-down 117.33940615215784}</title>
+</g>
+<g>
+<circle cx="175.25" cy="1154.95" fill-opacity="0.8" fill="#702af7" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 119
+{:index 119, :cycle-frac 11/12, :err-x 22.809718810805677, :err-y 59.2597597812126, :err-angle 10.66174527494392, :radius 133.37464177580497, :angle-from-down 26.933370560931692}" />
+<title>Index: 119
+{:index 119, :cycle-frac 11/12, :err-x 22.809718810805677, :err-y 59.2597597812126, :err-angle 10.66174527494392, :radius 133.37464177580497, :angle-from-down 26.933370560931692}</title>
+</g>
+<g>
+<circle cx="175.92" cy="688.96" fill-opacity="0.8" fill="#fcc981" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 115
+{:index 115, :cycle-frac 7/12, :err-x 14.771941424758971, :err-y 33.38724830073559, :err-angle 16.582458873989324, :radius 73.60943211071373, :angle-from-down 124.5305045166513}" />
+<title>Index: 115
+{:index 115, :cycle-frac 7/12, :err-x 14.771941424758971, :err-y 33.38724830073559, :err-angle 16.582458873989324, :radius 73.60943211071373, :angle-from-down 124.5305045166513}</title>
+</g>
+<g>
+<circle cx="177.10" cy="785.27" fill-opacity="0.8" fill="#77c80d" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 100
+{:index 100, :cycle-frac 1/3, :err-x 15.364030844316005, :err-y 36.69941583482377, :err-angle 29.693824625453946, :radius 61.64281804312324, :angle-from-down 97.94933260025249}" />
+<title>Index: 100
+{:index 100, :cycle-frac 1/3, :err-x 15.364030844316005, :err-y 36.69941583482377, :err-angle 29.693824625453946, :radius 61.64281804312324, :angle-from-down 97.94933260025249}</title>
+</g>
+<g>
+<circle cx="177.50" cy="755.29" fill-opacity="0.8" fill="#ed53f3" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 81
+{:index 81, :cycle-frac 3/4, :err-x 12.61180265029314, :err-y 31.562367728989148, :err-angle 22.216692128099513, :radius 64.02911665535534, :angle-from-down 107.13041489603805}" />
+<title>Index: 81
+{:index 81, :cycle-frac 3/4, :err-x 12.61180265029314, :err-y 31.562367728989148, :err-angle 22.216692128099513, :radius 64.02911665535534, :angle-from-down 107.13041489603805}</title>
+</g>
+<g>
+<circle cx="182.53" cy="1048.37" fill-opacity="0.8" fill="#2c24e9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 12
+{:index 12, :cycle-frac 0, :err-x 27.775279688072587, :err-y 68.05625989058136, :err-angle 17.881310001275637, :radius 103.49379505566444, :angle-from-down 37.441933690546556}" />
+<title>Index: 12
+{:index 12, :cycle-frac 0, :err-x 27.775279688072587, :err-y 68.05625989058136, :err-angle 17.881310001275637, :radius 103.49379505566444, :angle-from-down 37.441933690546556}</title>
+</g>
+<g>
+<circle cx="183.67" cy="1019.44" fill-opacity="0.8" fill="#32ad28" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 75
+{:index 75, :cycle-frac 1/4, :err-x 19.532765940338418, :err-y 45.19983282424088, :err-angle 14.197198370337713, :radius 96.02659953186273, :angle-from-down 41.24849950353733}" />
+<title>Index: 75
+{:index 75, :cycle-frac 1/4, :err-x 19.532765940338418, :err-y 45.19983282424088, :err-angle 14.197198370337713, :radius 96.02659953186273, :angle-from-down 41.24849950353733}</title>
+</g>
+<g>
+<circle cx="183.94" cy="1172.78" fill-opacity="0.8" fill="#702af7" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 95
+{:index 95, :cycle-frac 11/12, :err-x 27.46584677456093, :err-y 70.03809253618783, :err-angle 12.156501011183554, :radius 140.21131143865145, :angle-from-down 26.88650709147593}" />
+<title>Index: 95
+{:index 95, :cycle-frac 11/12, :err-x 27.46584677456093, :err-y 70.03809253618783, :err-angle 12.156501011183554, :radius 140.21131143865145, :angle-from-down 26.88650709147593}</title>
+</g>
+<g>
+<circle cx="187.70" cy="628.50" fill-opacity="0.8" fill="#b8e014" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 77
+{:index 77, :cycle-frac 5/12, :err-x 12.489355110007114, :err-y 31.12821130550199, :err-angle 10.446668465780606, :radius 90.00523755728956, :angle-from-down 134.03856073220894}" />
+<title>Index: 77
+{:index 77, :cycle-frac 5/12, :err-x 12.489355110007114, :err-y 31.12821130550199, :err-angle 10.446668465780606, :radius 90.00523755728956, :angle-from-down 134.03856073220894}</title>
+</g>
+<g>
+<circle cx="192.01" cy="884.45" fill-opacity="0.8" fill="#32ad28" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 87
+{:index 87, :cycle-frac 1/4, :err-x 20.80060643870897, :err-y 54.165022835539986, :err-angle 29.936490084046994, :radius 70.9893788012217, :angle-from-down 68.80724992062615}" />
+<title>Index: 87
+{:index 87, :cycle-frac 1/4, :err-x 20.80060643870897, :err-y 54.165022835539986, :err-angle 29.936490084046994, :radius 70.9893788012217, :angle-from-down 68.80724992062615}</title>
+</g>
+<g>
+<circle cx="193.61" cy="744.72" fill-opacity="0.8" fill="#77c80d" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 52
+{:index 52, :cycle-frac 1/3, :err-x 17.625106631381666, :err-y 46.85759476271692, :err-angle 27.60012768003787, :radius 70.43321521696741, :angle-from-down 108.63209722330915}" />
+<title>Index: 52
+{:index 52, :cycle-frac 1/3, :err-x 17.625106631381666, :err-y 46.85759476271692, :err-angle 27.60012768003787, :radius 70.43321521696741, :angle-from-down 108.63209722330915}</title>
+</g>
+<g>
+<circle cx="195.54" cy="882.21" fill-opacity="0.8" fill="#77c80d" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 40
+{:index 40, :cycle-frac 1/3, :err-x 20.792261401656855, :err-y 53.1533699659771, :err-angle 29.830744508879892, :radius 71.85546113225881, :angle-from-down 69.73285281432108}" />
+<title>Index: 40
+{:index 40, :cycle-frac 1/3, :err-x 20.792261401656855, :err-y 53.1533699659771, :err-angle 29.830744508879892, :radius 71.85546113225881, :angle-from-down 69.73285281432108}</title>
+</g>
+<g>
+<circle cx="196.34" cy="685.49" fill-opacity="0.8" fill="#77c80d" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 28
+{:index 28, :cycle-frac 1/3, :err-x 20.978321782298174, :err-y 47.233211017689, :err-angle 21.818750724624998, :radius 80.14312554006051, :angle-from-down 122.38054778697088}" />
+<title>Index: 28
+{:index 28, :cycle-frac 1/3, :err-x 20.978321782298174, :err-y 47.233211017689, :err-angle 21.818750724624998, :radius 80.14312554006051, :angle-from-down 122.38054778697088}</title>
+</g>
+<g>
+<circle cx="196.65" cy="1045.78" fill-opacity="0.8" fill="#b141fb" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 46
+{:index 46, :cycle-frac 5/6, :err-x 14.624403836153773, :err-y 38.666857875145794, :err-angle 9.737017963230215, :radius 105.83604784093242, :angle-from-down 39.82994771644469}" />
+<title>Index: 46
+{:index 46, :cycle-frac 5/6, :err-x 14.624403836153773, :err-y 38.666857875145794, :err-angle 9.737017963230215, :radius 105.83604784093242, :angle-from-down 39.82994771644469}</title>
+</g>
+<g>
+<circle cx="197.23" cy="910.22" fill-opacity="0.8" fill="#32ad28" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 15
+{:index 15, :cycle-frac 1/4, :err-x 27.4393061363768, :err-y 70.47475250209047, :err-angle 32.22980250581041, :radius 76.26290505115213, :angle-from-down 63.064008639969614}" />
+<title>Index: 15
+{:index 15, :cycle-frac 1/4, :err-x 27.4393061363768, :err-y 70.47475250209047, :err-angle 32.22980250581041, :radius 76.26290505115213, :angle-from-down 63.064008639969614}</title>
+</g>
+<g>
+<circle cx="198.70" cy="1107.12" fill-opacity="0.8" fill="#b141fb" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 94
+{:index 94, :cycle-frac 5/6, :err-x 18.987163248704046, :err-y 43.748368901402365, :err-angle 10.094821718686072, :radius 123.21421524218343, :angle-from-down 33.772118318141096}" />
+<title>Index: 94
+{:index 94, :cycle-frac 5/6, :err-x 18.987163248704046, :err-y 43.748368901402365, :err-angle 10.094821718686072, :radius 123.21421524218343, :angle-from-down 33.772118318141096}</title>
+</g>
+<g>
+<circle cx="200.02" cy="675.38" fill-opacity="0.8" fill="#fc93c1" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 104
+{:index 104, :cycle-frac 2/3, :err-x 19.149831891757717, :err-y 49.90066961300923, :err-angle 19.721690951121925, :radius 83.11098212621775, :angle-from-down 123.94290337751075}" />
+<title>Index: 104
+{:index 104, :cycle-frac 2/3, :err-x 19.149831891757717, :err-y 49.90066961300923, :err-angle 19.721690951121925, :radius 83.11098212621775, :angle-from-down 123.94290337751075}</title>
+</g>
+<g>
+<circle cx="204.09" cy="417.37" fill-opacity="0.8" fill="#b8e014" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 17
+{:index 17, :cycle-frac 5/12, :err-x 28.395062636148225, :err-y 67.12767710175285, :err-angle 11.579808688490656, :radius 152.5378162139181, :angle-from-down 152.5342227247371}" />
+<title>Index: 17
+{:index 17, :cycle-frac 5/12, :err-x 28.395062636148225, :err-y 67.12767710175285, :err-angle 11.579808688490656, :radius 152.5378162139181, :angle-from-down 152.5342227247371}</title>
+</g>
+<g>
+<circle cx="204.61" cy="991.64" fill-opacity="0.8" fill="#ed53f3" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 9
+{:index 9, :cycle-frac 3/4, :err-x 20.101171309172475, :err-y 46.1149567542654, :err-angle 16.07499931094751, :radius 94.31594910469137, :angle-from-down 48.40249468891583}" />
+<title>Index: 9
+{:index 9, :cycle-frac 3/4, :err-x 20.101171309172475, :err-y 46.1149567542654, :err-angle 16.07499931094751, :radius 94.31594910469137, :angle-from-down 48.40249468891583}</title>
+</g>
+<g>
+<circle cx="205.86" cy="596.56" fill-opacity="0.8" fill="#b8e014" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 5
+{:index 5, :cycle-frac 5/12, :err-x 18.67167326296898, :err-y 46.03135061707161, :err-angle 13.296607574011306, :radius 102.22298326450029, :angle-from-down 136.03570902426796}" />
+<title>Index: 5
+{:index 5, :cycle-frac 5/12, :err-x 18.67167326296898, :err-y 46.03135061707161, :err-angle 13.296607574011306, :radius 102.22298326450029, :angle-from-down 136.03570902426796}</title>
+</g>
+<g>
+<circle cx="207.71" cy="922.62" fill-opacity="0.8" fill="#ed53f3" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 21
+{:index 21, :cycle-frac 3/4, :err-x 22.161566096267084, :err-y 52.35378734714537, :err-angle 24.22644387536375, :radius 81.44737203147889, :angle-from-down 61.534309815957606}" />
+<title>Index: 21
+{:index 21, :cycle-frac 3/4, :err-x 22.161566096267084, :err-y 52.35378734714537, :err-angle 24.22644387536375, :radius 81.44737203147889, :angle-from-down 61.534309815957606}</title>
+</g>
+<g>
+<circle cx="214.58" cy="610.46" fill-opacity="0.8" fill="#fcc981" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 67
+{:index 67, :cycle-frac 7/12, :err-x 16.027822978356184, :err-y 36.88866193793082, :err-angle 11.920501461784031, :radius 101.00818154189287, :angle-from-down 132.92071331086836}" />
+<title>Index: 67
+{:index 67, :cycle-frac 7/12, :err-x 16.027822978356184, :err-y 36.88866193793082, :err-angle 11.920501461784031, :radius 101.00818154189287, :angle-from-down 132.92071331086836}</title>
+</g>
+<g>
+<circle cx="215.11" cy="937.97" fill-opacity="0.8" fill="#32ad28" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 27
+{:index 27, :cycle-frac 1/4, :err-x 22.77907721690029, :err-y 53.91143391128023, :err-angle 22.83120252850764, :radius 86.28056116233984, :angle-from-down 59.25167100503435}" />
+<title>Index: 27
+{:index 27, :cycle-frac 1/4, :err-x 22.77907721690029, :err-y 53.91143391128023, :err-angle 22.83120252850764, :radius 86.28056116233984, :angle-from-down 59.25167100503435}</title>
+</g>
+<g>
+<circle cx="218.31" cy="558.00" fill-opacity="0.8" fill="#77c80d" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 16
+{:index 16, :cycle-frac 1/3, :err-x 14.38096414172807, :err-y 32.7053496728806, :err-angle 8.79420769064431, :radius 114.93235075649108, :angle-from-down 139.09721853806246}" />
+<title>Index: 16
+{:index 16, :cycle-frac 1/3, :err-x 14.38096414172807, :err-y 32.7053496728806, :err-angle 8.79420769064431, :radius 114.93235075649108, :angle-from-down 139.09721853806246}</title>
+</g>
+<g>
+<circle cx="219.72" cy="703.38" fill-opacity="0.8" fill="#fcc981" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 31
+{:index 31, :cycle-frac 7/12, :err-x 23.380093806727253, :err-y 57.057858462958364, :err-angle 25.920725864923003, :radius 84.18807776795794, :angle-from-down 115.88544621445547}" />
+<title>Index: 31
+{:index 31, :cycle-frac 7/12, :err-x 23.380093806727253, :err-y 57.057858462958364, :err-angle 25.920725864923003, :radius 84.18807776795794, :angle-from-down 115.88544621445547}</title>
+</g>
+<g>
+<circle cx="224.41" cy="1055.78" fill-opacity="0.8" fill="#ed53f3" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 105
+{:index 105, :cycle-frac 3/4, :err-x 15.593808219931466, :err-y 38.86469112776266, :err-angle 9.805239439999426, :radius 114.72677624906056, :angle-from-down 42.39847436400853}" />
+<title>Index: 105
+{:index 105, :cycle-frac 3/4, :err-x 15.593808219931466, :err-y 38.86469112776266, :err-angle 9.805239439999426, :radius 114.72677624906056, :angle-from-down 42.39847436400853}</title>
+</g>
+<g>
+<circle cx="226.71" cy="696.91" fill-opacity="0.8" fill="#f1ee35" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 54
+{:index 54, :cycle-frac 1/2, :err-x 19.5834277470965, :err-y 48.94797114109875, :err-angle 21.398522241291104, :radius 87.33449984599628, :angle-from-down 116.51246886117819}" />
+<title>Index: 54
+{:index 54, :cycle-frac 1/2, :err-x 19.5834277470965, :err-y 48.94797114109875, :err-angle 21.398522241291104, :radius 87.33449984599628, :angle-from-down 116.51246886117819}</title>
+</g>
+<g>
+<circle cx="227.22" cy="1022.87" fill-opacity="0.8" fill="#32ad28" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 111
+{:index 111, :cycle-frac 1/4, :err-x 22.526087541421337, :err-y 51.9384758715132, :err-angle 15.566386028928216, :radius 107.33049995117624, :angle-from-down 46.86744339759245}" />
+<title>Index: 111
+{:index 111, :cycle-frac 1/4, :err-x 22.526087541421337, :err-y 51.9384758715132, :err-angle 15.566386028928216, :radius 107.33049995117624, :angle-from-down 46.86744339759245}</title>
+</g>
+<g>
+<circle cx="228.58" cy="666.18" fill-opacity="0.8" fill="#fcc981" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 79
+{:index 79, :cycle-frac 7/12, :err-x 20.298080259250785, :err-y 45.93548721446687, :err-angle 18.523257370316674, :radius 93.09435266249402, :angle-from-down 122.17847588289364}" />
+<title>Index: 79
+{:index 79, :cycle-frac 7/12, :err-x 20.298080259250785, :err-y 45.93548721446687, :err-angle 18.523257370316674, :radius 93.09435266249402, :angle-from-down 122.17847588289364}</title>
+</g>
+<g>
+<circle cx="229.05" cy="858.54" fill-opacity="0.8" fill="#77c80d" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 88
+{:index 88, :cycle-frac 1/3, :err-x 22.101795072550914, :err-y 54.54373229573203, :err-angle 31.4732742458394, :radius 80.70913582058058, :angle-from-down 78.03562017959503}" />
+<title>Index: 88
+{:index 88, :cycle-frac 1/3, :err-x 22.101795072550914, :err-y 54.54373229573203, :err-angle 31.4732742458394, :radius 80.70913582058058, :angle-from-down 78.03562017959503}</title>
+</g>
+<g>
+<circle cx="229.53" cy="827.67" fill-opacity="0.8" fill="#f1ee35" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 114
+{:index 114, :cycle-frac 1/2, :err-x 20.779630031413113, :err-y 41.730208843084284, :err-angle 27.529218527541925, :radius 79.35755611395734, :angle-from-down 85.59835567458495}" />
+<title>Index: 114
+{:index 114, :cycle-frac 1/2, :err-x 20.779630031413113, :err-y 41.730208843084284, :err-angle 27.529218527541925, :radius 79.35755611395734, :angle-from-down 85.59835567458495}</title>
+</g>
+<g>
+<circle cx="233.55" cy="579.18" fill-opacity="0.8" fill="#b8e014" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 65
+{:index 65, :cycle-frac 5/12, :err-x 15.384343924547002, :err-y 38.9560717743606, :err-angle 10.17865964843323, :radius 113.1935498087877, :angle-from-down 134.6636737432518}" />
+<title>Index: 65
+{:index 65, :cycle-frac 5/12, :err-x 15.384343924547002, :err-y 38.9560717743606, :err-angle 10.17865964843323, :radius 113.1935498087877, :angle-from-down 134.6636737432518}</title>
+</g>
+<g>
+<circle cx="239.02" cy="817.45" fill-opacity="0.8" fill="#77c80d" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 112
+{:index 112, :cycle-frac 1/3, :err-x 30.793669549164008, :err-y 71.9497358747129, :err-angle 41.054326105992885, :radius 82.43233608051467, :angle-from-down 88.21548883970178}" />
+<title>Index: 112
+{:index 112, :cycle-frac 1/3, :err-x 30.793669549164008, :err-y 71.9497358747129, :err-angle 41.054326105992885, :radius 82.43233608051467, :angle-from-down 88.21548883970178}</title>
+</g>
+<g>
+<circle cx="239.84" cy="698.61" fill-opacity="0.8" fill="#b8e014" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 113
+{:index 113, :cycle-frac 5/12, :err-x 21.50265401812466, :err-y 53.9962989739278, :err-angle 23.030948326017956, :radius 91.15944449211551, :angle-from-down 114.91179226915567}" />
+<title>Index: 113
+{:index 113, :cycle-frac 5/12, :err-x 21.50265401812466, :err-y 53.9962989739278, :err-angle 23.030948326017956, :radius 91.15944449211551, :angle-from-down 114.91179226915567}</title>
+</g>
+<g>
+<circle cx="242.62" cy="573.81" fill-opacity="0.8" fill="#fc93c1" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 8
+{:index 8, :cycle-frac 2/3, :err-x 17.634605857784962, :err-y 43.69490173351927, :err-angle 11.314281889495408, :radius 116.7216252858837, :angle-from-down 134.230465423426}" />
+<title>Index: 8
+{:index 8, :cycle-frac 2/3, :err-x 17.634605857784962, :err-y 43.69490173351927, :err-angle 11.314281889495408, :radius 116.7216252858837, :angle-from-down 134.230465423426}</title>
+</g>
+<g>
+<circle cx="242.97" cy="558.89" fill-opacity="0.8" fill="#fcc981" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 19
+{:index 19, :cycle-frac 7/12, :err-x 16.896300182155766, :err-y 37.905432511544376, :err-angle 10.161530497299102, :radius 120.44788549906382, :angle-from-down 135.9439021161897}" />
+<title>Index: 19
+{:index 19, :cycle-frac 7/12, :err-x 16.896300182155766, :err-y 37.905432511544376, :err-angle 10.161530497299102, :radius 120.44788549906382, :angle-from-down 135.9439021161897}</title>
+</g>
+<g>
+<circle cx="244.95" cy="1117.68" fill-opacity="0.8" fill="#b141fb" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 22
+{:index 22, :cycle-frac 5/6, :err-x 26.23629340306383, :err-y 67.06273648068594, :err-angle 13.288348385141456, :radius 135.56920357213536, :angle-from-down 38.52338511066795}" />
+<title>Index: 22
+{:index 22, :cycle-frac 5/6, :err-x 26.23629340306383, :err-y 67.06273648068594, :err-angle 13.288348385141456, :radius 135.56920357213536, :angle-from-down 38.52338511066795}</title>
+</g>
+<g>
+<circle cx="245.93" cy="488.73" fill-opacity="0.8" fill="#b8e014" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 89
+{:index 89, :cycle-frac 5/12, :err-x 19.18773057492888, :err-y 46.26394784322604, :err-angle 9.376942267863452, :radius 139.46948336428727, :angle-from-down 142.5660407320516}" />
+<title>Index: 89
+{:index 89, :cycle-frac 5/12, :err-x 19.18773057492888, :err-y 46.26394784322604, :err-angle 9.376942267863452, :radius 139.46948336428727, :angle-from-down 142.5660407320516}</title>
+</g>
+<g>
+<circle cx="250.59" cy="414.11" fill-opacity="0.8" fill="#f1ee35" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 78
+{:index 78, :cycle-frac 1/2, :err-x 34.97674863971157, :err-y 94.69361505809928, :err-angle 14.012752036392728, :radius 161.5130407941733, :angle-from-down 147.66679251414888}" />
+<title>Index: 78
+{:index 78, :cycle-frac 1/2, :err-x 34.97674863971157, :err-y 94.69361505809928, :err-angle 14.012752036392728, :radius 161.5130407941733, :angle-from-down 147.66679251414888}</title>
+</g>
+<g>
+<circle cx="253.11" cy="671.67" fill-opacity="0.8" fill="#fc93c1" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 44
+{:index 44, :cycle-frac 2/3, :err-x 17.909150553614992, :err-y 47.02400998191582, :err-angle 17.12591634213033, :radius 99.43094562236841, :angle-from-down 118.65790949910658}" />
+<title>Index: 44
+{:index 44, :cycle-frac 2/3, :err-x 17.909150553614992, :err-y 47.02400998191582, :err-angle 17.12591634213033, :radius 99.43094562236841, :angle-from-down 118.65790949910658}</title>
+</g>
+<g>
+<circle cx="255.13" cy="1231.63" fill-opacity="0.8" fill="#b141fb" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 58
+{:index 58, :cycle-frac 5/6, :err-x 20.464435314968004, :err-y 49.94722467534538, :err-angle 7.78208210881752, :radius 169.87904339022558, :angle-from-down 31.178062949289956}" />
+<title>Index: 58
+{:index 58, :cycle-frac 5/6, :err-x 20.464435314968004, :err-y 49.94722467534538, :err-angle 7.78208210881752, :radius 169.87904339022558, :angle-from-down 31.178062949289956}</title>
+</g>
+<g>
+<circle cx="259.00" cy="405.53" fill-opacity="0.8" fill="#f1ee35" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 42
+{:index 42, :cycle-frac 1/2, :err-x 25.980487987687585, :err-y 63.27787933690131, :err-angle 10.215734820748516, :radius 165.56302499766696, :angle-from-down 147.3674469068428}" />
+<title>Index: 42
+{:index 42, :cycle-frac 1/2, :err-x 25.980487987687585, :err-y 63.27787933690131, :err-angle 10.215734820748516, :radius 165.56302499766696, :angle-from-down 147.3674469068428}</title>
+</g>
+<g>
+<circle cx="259.28" cy="563.19" fill-opacity="0.8" fill="#b8e014" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 101
+{:index 101, :cycle-frac 5/12, :err-x 14.703800690585378, :err-y 29.94089455136949, :err-angle 8.731848348217612, :radius 123.39743597796604, :angle-from-down 133.58787359655184}" />
+<title>Index: 101
+{:index 101, :cycle-frac 5/12, :err-x 14.703800690585378, :err-y 29.94089455136949, :err-angle 8.731848348217612, :radius 123.39743597796604, :angle-from-down 133.58787359655184}</title>
+</g>
+<g>
+<circle cx="261.43" cy="371.68" fill-opacity="0.8" fill="#f1ee35" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 90
+{:index 90, :cycle-frac 1/2, :err-x 26.848191077287634, :err-y 62.161223016195486, :err-angle 9.763341855017647, :radius 175.93077576680693, :angle-from-down 149.18672714969475}" />
+<title>Index: 90
+{:index 90, :cycle-frac 1/2, :err-x 26.848191077287634, :err-y 62.161223016195486, :err-angle 9.763341855017647, :radius 175.93077576680693, :angle-from-down 149.18672714969475}</title>
+</g>
+<g>
+<circle cx="276.21" cy="743.38" fill-opacity="0.8" fill="#ed53f3" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 117
+{:index 117, :cycle-frac 3/4, :err-x 19.221721770764052, :err-y 47.81533408924179, :err-angle 23.297570934887077, :radius 97.94529215564442, :angle-from-down 103.56089929212052}" />
+<title>Index: 117
+{:index 117, :cycle-frac 3/4, :err-x 19.221721770764052, :err-y 47.81533408924179, :err-angle 23.297570934887077, :radius 97.94529215564442, :angle-from-down 103.56089929212052}</title>
+</g>
+<g>
+<circle cx="277.84" cy="858.95" fill-opacity="0.8" fill="#ed53f3" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 33
+{:index 33, :cycle-frac 3/4, :err-x 25.67148593923918, :err-y 65.36082881949447, :err-angle 31.909221434082095, :radius 97.2509346156268, :angle-from-down 80.00893840444604}" />
+<title>Index: 33
+{:index 33, :cycle-frac 3/4, :err-x 25.67148593923918, :err-y 65.36082881949447, :err-angle 31.909221434082095, :radius 97.2509346156268, :angle-from-down 80.00893840444604}</title>
+</g>
+<g>
+<circle cx="283.21" cy="536.43" fill-opacity="0.8" fill="#fc93c1" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 20
+{:index 20, :cycle-frac 2/3, :err-x 20.35634907088867, :err-y 46.66802151242009, :err-angle 11.129623930717662, :radius 135.73622655403557, :angle-from-down 134.0087171926975}" />
+<title>Index: 20
+{:index 20, :cycle-frac 2/3, :err-x 20.35634907088867, :err-y 46.66802151242009, :err-angle 11.129623930717662, :radius 135.73622655403557, :angle-from-down 134.0087171926975}</title>
+</g>
+<g>
+<circle cx="284.11" cy="414.79" fill-opacity="0.8" fill="#fcc981" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 91
+{:index 91, :cycle-frac 7/12, :err-x 29.46012562720169, :err-y 75.93932066485308, :err-angle 11.766108549397114, :radius 167.7861115300572, :angle-from-down 144.2885718290245}" />
+<title>Index: 91
+{:index 91, :cycle-frac 7/12, :err-x 29.46012562720169, :err-y 75.93932066485308, :err-angle 11.766108549397114, :radius 167.7861115300572, :angle-from-down 144.2885718290245}</title>
+</g>
+<g>
+<circle cx="284.27" cy="462.14" fill-opacity="0.8" fill="#b8e014" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 53
+{:index 53, :cycle-frac 5/12, :err-x 27.761332032016472, :err-y 70.07642606996215, :err-angle 12.42166951340139, :radius 154.8584343206707, :angle-from-down 140.74408491323754}" />
+<title>Index: 53
+{:index 53, :cycle-frac 5/12, :err-x 27.761332032016472, :err-y 70.07642606996215, :err-angle 12.42166951340139, :radius 154.8584343206707, :angle-from-down 140.74408491323754}</title>
+</g>
+<g>
+<circle cx="287.03" cy="350.30" fill-opacity="0.8" fill="#b8e014" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 29
+{:index 29, :cycle-frac 5/12, :err-x 24.460874362591618, :err-y 63.26538970156204, :err-angle 8.533560532716177, :radius 186.81924412820146, :angle-from-down 148.01983358402325}" />
+<title>Index: 29
+{:index 29, :cycle-frac 5/12, :err-x 24.460874362591618, :err-y 63.26538970156204, :err-angle 8.533560532716177, :radius 186.81924412820146, :angle-from-down 148.01983358402325}</title>
+</g>
+<g>
+<circle cx="287.89" cy="519.77" fill-opacity="0.8" fill="#fcc981" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 55
+{:index 55, :cycle-frac 7/12, :err-x 15.655582585359616, :err-y 40.51325576629277, :err-angle 8.312960482606051, :radius 140.91913698012323, :angle-from-down 135.23179640867477}" />
+<title>Index: 55
+{:index 55, :cycle-frac 7/12, :err-x 15.655582585359616, :err-y 40.51325576629277, :err-angle 8.312960482606051, :radius 140.91913698012323, :angle-from-down 135.23179640867477}</title>
+</g>
+<g>
+<circle cx="288.43" cy="1013.03" fill-opacity="0.8" fill="#ed53f3" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 93
+{:index 93, :cycle-frac 3/4, :err-x 24.085787792832267, :err-y 57.06585824971193, :err-angle 16.444328100996344, :radius 121.58768239083807, :angle-from-down 54.85812824253766}" />
+<title>Index: 93
+{:index 93, :cycle-frac 3/4, :err-x 24.085787792832267, :err-y 57.06585824971193, :err-angle 16.444328100996344, :radius 121.58768239083807, :angle-from-down 54.85812824253766}</title>
+</g>
+<g>
+<circle cx="290.16" cy="588.30" fill-opacity="0.8" fill="#fc93c1" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 92
+{:index 92, :cycle-frac 2/3, :err-x 22.549765881341447, :err-y 55.72985489976914, :err-angle 14.61497127085001, :radius 125.87683749367176, :angle-from-down 127.38137346910237}" />
+<title>Index: 92
+{:index 92, :cycle-frac 2/3, :err-x 22.549765881341447, :err-y 55.72985489976914, :err-angle 14.61497127085001, :radius 125.87683749367176, :angle-from-down 127.38137346910237}</title>
+</g>
+<g>
+<circle cx="290.21" cy="419.63" fill-opacity="0.8" fill="#f1ee35" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 6
+{:index 6, :cycle-frac 1/2, :err-x 20.208831246122887, :err-y 47.38131613583413, :err-angle 8.146746582413185, :radius 167.67805212085293, :angle-from-down 143.37214735256276}" />
+<title>Index: 6
+{:index 6, :cycle-frac 1/2, :err-x 20.208831246122887, :err-y 47.38131613583413, :err-angle 8.146746582413185, :radius 167.67805212085293, :angle-from-down 143.37214735256276}</title>
+</g>
+<g>
+<circle cx="291.11" cy="350.23" fill-opacity="0.8" fill="#fc93c1" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 68
+{:index 68, :cycle-frac 2/3, :err-x 24.276245564905334, :err-y 51.49496491070289, :err-angle 8.34993200354828, :radius 187.58690327170936, :angle-from-down 147.6590320599307}" />
+<title>Index: 68
+{:index 68, :cycle-frac 2/3, :err-x 24.276245564905334, :err-y 51.49496491070289, :err-angle 8.34993200354828, :radius 187.58690327170936, :angle-from-down 147.6590320599307}</title>
+</g>
+<g>
+<circle cx="291.13" cy="706.75" fill-opacity="0.8" fill="#fcc981" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 43
+{:index 43, :cycle-frac 7/12, :err-x 25.83623780863887, :err-y 62.114466778200814, :err-angle 25.21868869600388, :radius 106.48364375239511, :angle-from-down 109.5276997256144}" />
+<title>Index: 43
+{:index 43, :cycle-frac 7/12, :err-x 25.83623780863887, :err-y 62.114466778200814, :err-angle 25.21868869600388, :radius 106.48364375239511, :angle-from-down 109.5276997256144}</title>
+</g>
+<g>
+<circle cx="291.96" cy="1187.12" fill-opacity="0.8" fill="#b141fb" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 34
+{:index 34, :cycle-frac 5/6, :err-x 37.14785930471115, :err-y 94.32497919770445, :err-angle 15.28733793819152, :radius 164.405529357086, :angle-from-down 37.746799304636}" />
+<title>Index: 34
+{:index 34, :cycle-frac 5/6, :err-x 37.14785930471115, :err-y 94.32497919770445, :err-angle 15.28733793819152, :radius 164.405529357086, :angle-from-down 37.746799304636}</title>
+</g>
+<g>
+<circle cx="296.01" cy="586.51" fill-opacity="0.8" fill="#77c80d" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 76
+{:index 76, :cycle-frac 1/3, :err-x 21.506239115359424, :err-y 54.58999188596838, :err-angle 13.900783680762821, :radius 127.85590042576162, :angle-from-down 127.05319899479004}" />
+<title>Index: 76
+{:index 76, :cycle-frac 1/3, :err-x 21.506239115359424, :err-y 54.58999188596838, :err-angle 13.900783680762821, :radius 127.85590042576162, :angle-from-down 127.05319899479004}</title>
+</g>
+<g>
+<circle cx="296.67" cy="582.80" fill-opacity="0.8" fill="#fc93c1" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 32
+{:index 32, :cycle-frac 2/3, :err-x 23.67807850452509, :err-y 54.46492519581196, :err-angle 14.73065123770075, :radius 128.81248357900918, :angle-from-down 127.44597762041569}" />
+<title>Index: 32
+{:index 32, :cycle-frac 2/3, :err-x 23.67807850452509, :err-y 54.46492519581196, :err-angle 14.73065123770075, :radius 128.81248357900918, :angle-from-down 127.44597762041569}</title>
+</g>
+<g>
+<circle cx="300.08" cy="984.21" fill-opacity="0.8" fill="#ed53f3" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 45
+{:index 45, :cycle-frac 3/4, :err-x 19.460404378632926, :err-y 49.00212911380797, :err-angle 14.973739800015395, :radius 119.611510835308, :angle-from-down 59.86259836277202}" />
+<title>Index: 45
+{:index 45, :cycle-frac 3/4, :err-x 19.460404378632926, :err-y 49.00212911380797, :err-angle 14.973739800015395, :radius 119.611510835308, :angle-from-down 59.86259836277202}</title>
+</g>
+<g>
+<circle cx="300.64" cy="664.19" fill-opacity="0.8" fill="#f1ee35" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 66
+{:index 66, :cycle-frac 1/2, :err-x 18.562695409084405, :err-y 43.59897735095112, :err-angle 15.511625677497001, :radius 115.18066375083255, :angle-from-down 115.87317039909885}" />
+<title>Index: 66
+{:index 66, :cycle-frac 1/2, :err-x 18.562695409084405, :err-y 43.59897735095112, :err-angle 15.511625677497001, :radius 115.18066375083255, :angle-from-down 115.87317039909885}</title>
+</g>
+<g>
+<circle cx="300.76" cy="724.02" fill-opacity="0.8" fill="#fc93c1" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 80
+{:index 80, :cycle-frac 2/3, :err-x 23.614300037473186, :err-y 52.40998387289414, :err-angle 23.114935772918287, :radius 107.82934759007954, :angle-from-down 105.95477306791567}" />
+<title>Index: 80
+{:index 80, :cycle-frac 2/3, :err-x 23.614300037473186, :err-y 52.40998387289414, :err-angle 23.114935772918287, :radius 107.82934759007954, :angle-from-down 105.95477306791567}</title>
+</g>
+<g>
+<circle cx="305.79" cy="679.63" fill-opacity="0.8" fill="#ed53f3" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 69
+{:index 69, :cycle-frac 3/4, :err-x 27.29717919767742, :err-y 63.42791171143979, :err-angle 23.145209838832052, :radius 114.59230480440067, :angle-from-down 113.09077174749058}" />
+<title>Index: 69
+{:index 69, :cycle-frac 3/4, :err-x 27.29717919767742, :err-y 63.42791171143979, :err-angle 23.145209838832052, :radius 114.59230480440067, :angle-from-down 113.09077174749058}</title>
+</g>
+<g>
+<circle cx="310.03" cy="624.33" fill-opacity="0.8" fill="#fc93c1" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 56
+{:index 56, :cycle-frac 2/3, :err-x 20.85042427813072, :err-y 54.1890327509548, :err-angle 15.326893291260538, :radius 124.5710938497585, :angle-from-down 120.91746514526523}" />
+<title>Index: 56
+{:index 56, :cycle-frac 2/3, :err-x 20.85042427813072, :err-y 54.1890327509548, :err-angle 15.326893291260538, :radius 124.5710938497585, :angle-from-down 120.91746514526523}</title>
+</g>
+<g>
+<circle cx="312.40" cy="355.93" fill-opacity="0.8" fill="#fcc981" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 103
+{:index 103, :cycle-frac 7/12, :err-x 22.00134699756385, :err-y 56.19957905220722, :err-angle 7.729176307299521, :radius 189.99221273904814, :angle-from-down 145.4723893773403}" />
+<title>Index: 103
+{:index 103, :cycle-frac 7/12, :err-x 22.00134699756385, :err-y 56.19957905220722, :err-angle 7.729176307299521, :radius 189.99221273904814, :angle-from-down 145.4723893773403}</title>
+</g>
+<g>
+<circle cx="320.29" cy="1286.01" fill-opacity="0.8" fill="#2c24e9" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 72
+{:index 72, :cycle-frac 0, :err-x 51.2082138124906, :err-y 129.70871633687267, :err-angle 16.78405701550086, :radius 197.77614345768256, :angle-from-down 33.93468091632029}" />
+<title>Index: 72
+{:index 72, :cycle-frac 0, :err-x 51.2082138124906, :err-y 129.70871633687267, :err-angle 16.78405701550086, :radius 197.77614345768256, :angle-from-down 33.93468091632029}</title>
+</g>
+<g>
+<circle cx="320.70" cy="583.85" fill-opacity="0.8" fill="#f1ee35" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 18
+{:index 18, :cycle-frac 1/2, :err-x 31.873043042108772, :err-y 66.36292325855148, :err-angle 18.67121825179771, :radius 135.2732710678982, :angle-from-down 125.18998288537404}" />
+<title>Index: 18
+{:index 18, :cycle-frac 1/2, :err-x 31.873043042108772, :err-y 66.36292325855148, :err-angle 18.67121825179771, :radius 135.2732710678982, :angle-from-down 125.18998288537404}</title>
+</g>
+<g>
+<circle cx="326.58" cy="1545.78" fill-opacity="0.8" fill="#702af7" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 71
+{:index 71, :cycle-frac 11/12, :err-x 65.33889317833521, :err-y 176.27591651947827, :err-angle 14.26208257853254, :radius 277.49730766869015, :angle-from-down 23.93432010761601}" />
+<title>Index: 71
+{:index 71, :cycle-frac 11/12, :err-x 65.33889317833521, :err-y 176.27591651947827, :err-angle 14.26208257853254, :radius 277.49730766869015, :angle-from-down 23.93432010761601}</title>
+</g>
+<g>
+<circle cx="326.86" cy="757.82" fill-opacity="0.8" fill="#fc93c1" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 116
+{:index 116, :cycle-frac 2/3, :err-x 21.47314190837861, :err-y 53.331593666239996, :err-angle 23.74965299981143, :radius 114.10194475705816, :angle-from-down 99.06931449859698}" />
+<title>Index: 116
+{:index 116, :cycle-frac 2/3, :err-x 21.47314190837861, :err-y 53.331593666239996, :err-angle 23.74965299981143, :radius 114.10194475705816, :angle-from-down 99.06931449859698}</title>
+</g>
+<g>
+<circle cx="327.67" cy="765.18" fill-opacity="0.8" fill="#fcc981" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 7
+{:index 7, :cycle-frac 7/12, :err-x 31.273424373894766, :err-y 69.1155872967385, :err-angle 30.35811298622351, :radius 114.00505847617671, :angle-from-down 97.78948913109737}" />
+<title>Index: 7
+{:index 7, :cycle-frac 7/12, :err-x 31.273424373894766, :err-y 69.1155872967385, :err-angle 30.35811298622351, :radius 114.00505847617671, :angle-from-down 97.78948913109737}</title>
+</g>
+<g>
+<circle cx="339.58" cy="309.60" fill-opacity="0.8" fill="#f1ee35" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 30
+{:index 30, :cycle-frac 1/2, :err-x 30.27433113513407, :err-y 80.24374866708693, :err-angle 9.649410503612115, :radius 208.46441855372584, :angle-from-down 145.83802397171235}" />
+<title>Index: 30
+{:index 30, :cycle-frac 1/2, :err-x 30.27433113513407, :err-y 80.24374866708693, :err-angle 9.649410503612115, :radius 208.46441855372584, :angle-from-down 145.83802397171235}</title>
+</g>
+<g>
+<circle cx="365.93" cy="585.46" fill-opacity="0.8" fill="#77c80d" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 64
+{:index 64, :cycle-frac 1/3, :err-x 36.19389750029327, :err-y 97.62753113450133, :err-angle 21.812964425049536, :radius 147.99689434021943, :angle-from-down 121.532979840688}" />
+<title>Index: 64
+{:index 64, :cycle-frac 1/3, :err-x 36.19389750029327, :err-y 97.62753113450133, :err-angle 21.812964425049536, :radius 147.99689434021943, :angle-from-down 121.532979840688}</title>
+</g>
+<g>
+<circle cx="372.97" cy="1581.43" fill-opacity="0.8" fill="#b141fb" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 82
+{:index 82, :cycle-frac 5/6, :err-x 44.7378193376882, :err-y 122.1107274998776, :err-angle 9.406020514208269, :radius 295.3726926217009, :angle-from-down 25.802662968070354}" />
+<title>Index: 82
+{:index 82, :cycle-frac 5/6, :err-x 44.7378193376882, :err-y 122.1107274998776, :err-angle 9.406020514208269, :radius 295.3726926217009, :angle-from-down 25.802662968070354}</title>
+</g>
+<g>
+<circle cx="429.01" cy="1316.68" fill-opacity="0.8" fill="#458776" r="10.0" stroke-width="1.0" stroke="black" tooltip="Index: 2
+{:index 2, :cycle-frac 1/6, :err-x 52.162313764093206, :err-y 127.42670092948086, :err-angle 15.758060116517138, :radius 228.85970113120158, :angle-from-down 40.254994781380844}" />
+<title>Index: 2
+{:index 2, :cycle-frac 1/6, :err-x 52.162313764093206, :err-y 127.42670092948086, :err-angle 15.758060116517138, :radius 228.85970113120158, :angle-from-down 40.254994781380844}</title>
+</g>
+</g>
+<g>
+<text angle-from-down="0.6057206879140673" cycle-frac="0.083333336" dominant-baseline="central" err-x="3.7978635448211784" err-y="9.444302198494244" fill="#000" font-size="3.3333333333333335" index="37" radius="5.337098992857214" stroke="none" text-anchor="middle" text="39.8" x="8.82" y="822.73">39.8</text>
+<text angle-from-down="0.3944057011869151" cycle-frac="0" dominant-baseline="central" err-x="4.818126555444882" err-y="12.518816416175268" fill="#000" font-size="3.3333333333333335" index="36" radius="14.04036118085551" stroke="none" text-anchor="middle" text="20.2" x="15.65" y="847.60">20.2</text>
+<text angle-from-down="2.027339082563359" cycle-frac="0.16666667" dominant-baseline="central" err-x="5.607437853681876" err-y="14.23260397051587" fill="#000" font-size="3.3333333333333335" index="62" radius="6.212361729361601" stroke="none" text-anchor="middle" text="57.9" x="16.18" y="802.06">57.9</text>
+<text angle-from-down="1.1229093397365144" cycle-frac="0.083333336" dominant-baseline="central" err-x="5.275759697433957" err-y="13.008999343574633" fill="#000" font-size="3.3333333333333335" index="97" radius="6.317882797649385" stroke="none" text-anchor="middle" text="55.8" x="16.52" y="817.94">55.8</text>
+<text angle-from-down="0.5116120739780143" cycle-frac="0.16666667" dominant-baseline="central" err-x="6.186132567098471" err-y="15.293999390203103" fill="#000" font-size="3.3333333333333335" index="26" radius="16.048673283590656" stroke="none" text-anchor="middle" text="23.3" x="22.79" y="850.60">23.3</text>
+<text angle-from-down="1.9684527962839706" cycle-frac="0" dominant-baseline="central" err-x="5.661415329216891" err-y="14.746737062683126" fill="#000" font-size="3.3333333333333335" index="108" radius="8.555803779541208" stroke="none" text-anchor="middle" text="51.6" x="22.88" y="800.39">51.6</text>
+<text angle-from-down="1.1617489774871177" cycle-frac="0.16666667" dominant-baseline="central" err-x="7.415564995018423" err-y="18.043740824763336" fill="#000" font-size="3.3333333333333335" index="50" radius="9.024556885304078" stroke="none" text-anchor="middle" text="56.3" x="24.02" y="820.41">56.3</text>
+<text angle-from-down="0.5063256922069046" cycle-frac="0.083333336" dominant-baseline="central" err-x="5.247835566526257" err-y="12.062791717834013" fill="#000" font-size="3.3333333333333335" index="61" radius="19.243136071753256" stroke="none" text-anchor="middle" text="16.9" x="27.07" y="858.82">16.9</text>
+<text angle-from-down="0.8486931641219889" cycle-frac="0.16666667" dominant-baseline="central" err-x="7.118588859897217" err-y="17.672212435477384" fill="#000" font-size="3.3333333333333335" index="110" radius="12.630467902977534" stroke="none" text-anchor="middle" text="37.8" x="27.50" y="834.22">37.8</text>
+<text angle-from-down="1.177115638457566" cycle-frac="0.083333336" dominant-baseline="central" err-x="5.9089877439520935" err-y="12.600541756903704" fill="#000" font-size="3.3333333333333335" index="49" radius="10.63517444313659" stroke="none" text-anchor="middle" text="43.8" x="28.49" y="821.83">43.8</text>
+<text angle-from-down="0.5679657896752899" cycle-frac="0" dominant-baseline="central" err-x="5.783826899809841" err-y="15.022728858570504" fill="#000" font-size="3.3333333333333335" index="48" radius="19.423855409827357" stroke="none" text-anchor="middle" text="18.9" x="30.31" y="857.50">18.9</text>
+<text angle-from-down="1.026844762964421" cycle-frac="0.083333336" dominant-baseline="central" err-x="8.746330995593608" err-y="22.48280837888999" fill="#000" font-size="3.3333333333333335" index="1" radius="13.067677137741729" stroke="none" text-anchor="middle" text="47.4" x="32.44" y="829.62">47.4</text>
+<text angle-from-down="0.573650089256799" cycle-frac="0.083333336" dominant-baseline="central" err-x="5.981465618667075" err-y="15.730049914899343" fill="#000" font-size="3.3333333333333335" index="73" radius="21.185751952648307" stroke="none" text-anchor="middle" text="18.1" x="33.35" y="861.62">18.1</text>
+<text angle-from-down="0.8282584219395369" cycle-frac="0.083333336" dominant-baseline="central" err-x="7.578940441526206" err-y="18.73968706323359" fill="#000" font-size="3.3333333333333335" index="109" radius="16.401546626320734" stroke="none" text-anchor="middle" text="32.0" x="35.05" y="842.17">32.0</text>
+<text angle-from-down="0.47938817859000116" cycle-frac="0.9166667" dominant-baseline="central" err-x="6.660992286675177" err-y="17.878901592942462" fill="#000" font-size="3.3333333333333335" index="107" radius="26.49880402597408" stroke="none" text-anchor="middle" text="15.5" x="35.46" y="878.21">15.5</text>
+<text angle-from-down="0.8222181878605322" cycle-frac="0.083333336" dominant-baseline="central" err-x="9.15049377882244" err-y="23.743145640292532" fill="#000" font-size="3.3333333333333335" index="85" radius="17.143875237002604" stroke="none" text-anchor="middle" text="35.9" x="36.44" y="843.85">35.9</text>
+<text angle-from-down="0.7737659317909278" cycle-frac="0.25" dominant-baseline="central" err-x="10.370609117019555" err-y="24.67795095090562" fill="#000" font-size="3.3333333333333335" index="63" radius="19.939641288469872" stroke="none" text-anchor="middle" text="33.9" x="40.42" y="851.37">33.9</text>
+<text angle-from-down="0.3735494861467681" cycle-frac="0.9166667" dominant-baseline="central" err-x="12.350684276322477" err-y="35.64313480509249" fill="#000" font-size="3.3333333333333335" index="35" radius="46.36970675467203" stroke="none" text-anchor="middle" text="15.8" x="49.09" y="935.24">15.8</text>
+<text angle-from-down="0.6284887751871239" cycle-frac="0" dominant-baseline="central" err-x="10.257104144351835" err-y="22.137323510340874" fill="#000" font-size="3.3333333333333335" index="24" radius="28.799856158929057" stroke="none" text-anchor="middle" text="22.6" x="49.12" y="877.58">22.6</text>
+<text angle-from-down="0.751038386444665" cycle-frac="0.16666667" dominant-baseline="central" err-x="9.334672552843262" err-y="22.565659046405813" fill="#000" font-size="3.3333333333333335" index="98" radius="27.97887726573958" stroke="none" text-anchor="middle" text="23.1" x="55.39" y="869.33">23.1</text>
+<text angle-from-down="0.6448049238142834" cycle-frac="0" dominant-baseline="central" err-x="8.367515711840214" err-y="21.085757424042953" fill="#000" font-size="3.3333333333333335" index="60" radius="33.692297278344455" stroke="none" text-anchor="middle" text="16.6" x="58.75" y="888.11">16.6</text>
+<text angle-from-down="1.4240803005809528" cycle-frac="0.16666667" dominant-baseline="central" err-x="8.831317296463322" err-y="22.437834930073244" fill="#000" font-size="3.3333333333333335" index="86" radius="22.1539620814399" stroke="none" text-anchor="middle" text="43.8" x="63.58" y="819.40">43.8</text>
+<text angle-from-down="0.5012992384298911" cycle-frac="0" dominant-baseline="central" err-x="12.984442896066495" err-y="33.19259196387512" fill="#000" font-size="3.3333333333333335" index="0" radius="50.283039185070635" stroke="none" text-anchor="middle" text="16.1" x="70.10" y="937.92">16.1</text>
+<text angle-from-down="0.9089818743917336" cycle-frac="0.16666667" dominant-baseline="central" err-x="16.342084714633422" err-y="41.418470649260215" fill="#000" font-size="3.3333333333333335" index="38" radius="33.33488540632532" stroke="none" text-anchor="middle" text="35.4" x="76.29" y="869.43">35.4</text>
+<text angle-from-down="1.792010623748011" cycle-frac="0.25" dominant-baseline="central" err-x="11.908192284419151" err-y="30.31987840368216" fill="#000" font-size="3.3333333333333335" index="3" radius="28.06652315115488" stroke="none" text-anchor="middle" text="43.9" x="79.44" y="792.14">43.9</text>
+<text angle-from-down="0.5129867033209539" cycle-frac="0.9166667" dominant-baseline="central" err-x="13.331939760941756" err-y="32.70439994662033" fill="#000" font-size="3.3333333333333335" index="59" radius="59.62015668604422" stroke="none" text-anchor="middle" text="14.0" x="84.88" y="960.69">14.0</text>
+<text angle-from-down="0.4261170625986297" cycle-frac="0.9166667" dominant-baseline="central" err-x="17.030029018396927" err-y="47.0054332761379" fill="#000" font-size="3.3333333333333335" index="11" radius="79.03724492676383" stroke="none" text-anchor="middle" text="13.1" x="94.77" y="1018.78">13.1</text>
+<text angle-from-down="0.7065373110103519" cycle-frac="0.16666667" dominant-baseline="central" err-x="11.307770495506922" err-y="29.017174830922585" fill="#000" font-size="3.3333333333333335" index="74" radius="56.19413034769988" stroke="none" text-anchor="middle" text="14.1" x="105.83" y="933.99">14.1</text>
+<text angle-from-down="0.6951534819144627" cycle-frac="0" dominant-baseline="central" err-x="24.36576106619673" err-y="58.83313593529241" fill="#000" font-size="3.3333333333333335" index="96" radius="61.38121134194362" stroke="none" text-anchor="middle" text="26.0" x="114.05" y="946.74">26.0</text>
+<text angle-from-down="0.6830020537222998" cycle-frac="0" dominant-baseline="central" err-x="14.006238440619878" err-y="35.66974730419728" fill="#000" font-size="3.3333333333333335" index="84" radius="62.91957080640688" stroke="none" text-anchor="middle" text="15.3" x="115.20" y="951.58">15.3</text>
+<text angle-from-down="0.6657250647171782" cycle-frac="0.083333336" dominant-baseline="central" err-x="14.2671183729946" err-y="38.63604953897037" fill="#000" font-size="3.3333333333333335" index="25" radius="65.77180948322703" stroke="none" text-anchor="middle" text="14.8" x="117.84" y="960.06">14.8</text>
+<text angle-from-down="0.7912859561504307" cycle-frac="0.083333336" dominant-baseline="central" err-x="27.472266094741073" err-y="64.99116456549362" fill="#000" font-size="3.3333333333333335" index="13" radius="57.33651028783934" stroke="none" text-anchor="middle" text="32.1" x="118.30" y="926.92">32.1</text>
+<text angle-from-down="1.251072642353593" cycle-frac="0.25" dominant-baseline="central" err-x="20.59223580665897" err-y="56.49070504597095" fill="#000" font-size="3.3333333333333335" index="99" radius="45.07822505065541" stroke="none" text-anchor="middle" text="44.3" x="124.14" y="851.10">44.3</text>
+<text angle-from-down="0.5033225999951669" cycle-frac="0.9166667" dominant-baseline="central" err-x="19.588940452776946" err-y="46.313115309455014" fill="#000" font-size="3.3333333333333335" index="83" radius="89.49926882164424" stroke="none" text-anchor="middle" text="13.7" x="125.23" y="1037.43">13.7</text>
+<text angle-from-down="0.7839443860243791" cycle-frac="0.8333333" dominant-baseline="central" err-x="12.745566696665175" err-y="32.95944880117076" fill="#000" font-size="3.3333333333333335" index="106" radius="61.536511753464346" stroke="none" text-anchor="middle" text="15.3" x="126.04" y="936.41">15.3</text>
+<text angle-from-down="0.7117936571431347" cycle-frac="0.8333333" dominant-baseline="central" err-x="14.550608331334024" err-y="32.100432578141024" fill="#000" font-size="3.3333333333333335" index="70" radius="68.6009388190486" stroke="none" text-anchor="middle" text="14.6" x="129.99" y="960.69">14.6</text>
+<text angle-from-down="0.7778484048894749" cycle-frac="0.16666667" dominant-baseline="central" err-x="19.843211487309503" err-y="48.85878221172518" fill="#000" font-size="3.3333333333333335" index="14" radius="64.93283850454856" stroke="none" text-anchor="middle" text="21.7" x="132.19" y="944.20">21.7</text>
+<text angle-from-down="0.46258544598272144" cycle-frac="0.9166667" dominant-baseline="central" err-x="15.768602396651174" err-y="39.409547469461764" fill="#000" font-size="3.3333333333333335" index="23" radius="109.11147264633568" stroke="none" text-anchor="middle" text="9.00" x="141.25" y="1093.26">9.00</text>
+<text angle-from-down="1.0308714359989826" cycle-frac="0.25" dominant-baseline="central" err-x="27.324124504196337" err-y="75.30519014533019" fill="#000" font-size="3.3333333333333335" index="39" radius="59.7481358040218" stroke="none" text-anchor="middle" text="37.3" x="148.67" y="899.10">37.3</text>
+<text angle-from-down="0.47495498818476456" cycle-frac="0.8333333" dominant-baseline="central" err-x="18.10631223928748" err-y="45.141684765383815" fill="#000" font-size="3.3333333333333335" index="10" radius="112.07567599386934" stroke="none" text-anchor="middle" text="10.1" x="148.68" y="1099.14">10.1</text>
+<text angle-from-down="2.6776516559092136" cycle-frac="0.41666666" dominant-baseline="central" err-x="20.171849816129264" err-y="46.18220192189145" fill="#000" font-size="3.3333333333333335" index="41" radius="124.95268210051057" stroke="none" text-anchor="middle" text="10.0" x="162.20" y="485.84">10.0</text>
+<text angle-from-down="0.818499680908165" cycle-frac="0.25" dominant-baseline="central" err-x="18.51474369512089" err-y="47.53022206451371" fill="#000" font-size="3.3333333333333335" index="51" radius="77.21797016486666" stroke="none" text-anchor="middle" text="17.9" x="163.55" y="963.07">17.9</text>
+<text angle-from-down="1.9216615672040955" cycle-frac="0.33333334" dominant-baseline="central" err-x="14.752465642272561" err-y="36.958307260785006" fill="#000" font-size="3.3333333333333335" index="4" radius="60.47592134759122" stroke="none" text-anchor="middle" text="25.6" x="164.75" y="749.70">25.6</text>
+<text angle-from-down="0.4957764076269784" cycle-frac="0.9166667" dominant-baseline="central" err-x="18.136201063346235" err-y="42.98441128454994" fill="#000" font-size="3.3333333333333335" index="47" radius="119.73464598357943" stroke="none" text-anchor="middle" text="9.53" x="165.24" y="1115.52">9.53</text>
+<text angle-from-down="0.5170062650969169" cycle-frac="0.8333333" dominant-baseline="central" err-x="19.421337204470852" err-y="52.86792628604761" fill="#000" font-size="3.3333333333333335" index="118" radius="115.47651139428132" stroke="none" text-anchor="middle" text="10.7" x="165.58" y="1101.21">10.7</text>
+<text angle-from-down="0.8849060455539421" cycle-frac="0.75" dominant-baseline="central" err-x="17.53671172447973" err-y="40.485486619778044" fill="#000" font-size="3.3333333333333335" index="57" radius="74.05560719053462" stroke="none" text-anchor="middle" text="18.3" x="166.25" y="946.07">18.3</text>
+<text angle-from-down="2.0479589796900446" cycle-frac="0.5" dominant-baseline="central" err-x="10.952274460046418" err-y="25.756148528147246" fill="#000" font-size="3.3333333333333335" index="102" radius="66.12002851909007" stroke="none" text-anchor="middle" text="15.6" x="170.39" y="721.91">15.6</text>
+<text angle-from-down="0.47007599494797003" cycle-frac="0.9166667" dominant-baseline="central" err-x="22.809718810805677" err-y="59.2597597812126" fill="#000" font-size="3.3333333333333335" index="119" radius="133.37464177580497" stroke="none" text-anchor="middle" text="10.7" x="175.25" y="1154.95">10.7</text>
+<text angle-from-down="2.173467322985235" cycle-frac="0.5833333" dominant-baseline="central" err-x="14.771941424758971" err-y="33.38724830073559" fill="#000" font-size="3.3333333333333335" index="115" radius="73.60943211071373" stroke="none" text-anchor="middle" text="16.6" x="175.92" y="688.96">16.6</text>
+<text angle-from-down="1.7095383540054248" cycle-frac="0.33333334" dominant-baseline="central" err-x="15.364030844316005" err-y="36.69941583482377" fill="#000" font-size="3.3333333333333335" index="100" radius="61.64281804312324" stroke="none" text-anchor="middle" text="29.7" x="177.10" y="785.27">29.7</text>
+<text angle-from-down="1.8697784689634427" cycle-frac="0.75" dominant-baseline="central" err-x="12.61180265029314" err-y="31.562367728989148" fill="#000" font-size="3.3333333333333335" index="81" radius="64.02911665535534" stroke="none" text-anchor="middle" text="22.2" x="177.50" y="755.29">22.2</text>
+<text angle-from-down="0.6534850212134291" cycle-frac="0" dominant-baseline="central" err-x="27.775279688072587" err-y="68.05625989058136" fill="#000" font-size="3.3333333333333335" index="12" radius="103.49379505566444" stroke="none" text-anchor="middle" text="17.9" x="182.53" y="1048.37">17.9</text>
+<text angle-from-down="0.7199221278439728" cycle-frac="0.25" dominant-baseline="central" err-x="19.532765940338418" err-y="45.19983282424088" fill="#000" font-size="3.3333333333333335" index="75" radius="96.02659953186273" stroke="none" text-anchor="middle" text="14.2" x="183.67" y="1019.44">14.2</text>
+<text angle-from-down="0.46925807310705925" cycle-frac="0.9166667" dominant-baseline="central" err-x="27.46584677456093" err-y="70.03809253618783" fill="#000" font-size="3.3333333333333335" index="95" radius="140.21131143865145" stroke="none" text-anchor="middle" text="12.2" x="183.94" y="1172.78">12.2</text>
+<text angle-from-down="2.3394142094114274" cycle-frac="0.41666666" dominant-baseline="central" err-x="12.489355110007114" err-y="31.12821130550199" fill="#000" font-size="3.3333333333333335" index="77" radius="90.00523755728956" stroke="none" text-anchor="middle" text="10.4" x="187.70" y="628.50">10.4</text>
+<text angle-from-down="1.2009130603575333" cycle-frac="0.25" dominant-baseline="central" err-x="20.80060643870897" err-y="54.165022835539986" fill="#000" font-size="3.3333333333333335" index="87" radius="70.9893788012217" stroke="none" text-anchor="middle" text="29.9" x="192.01" y="884.45">29.9</text>
+<text angle-from-down="1.8959877698933343" cycle-frac="0.33333334" dominant-baseline="central" err-x="17.625106631381666" err-y="46.85759476271692" fill="#000" font-size="3.3333333333333335" index="52" radius="70.43321521696741" stroke="none" text-anchor="middle" text="27.6" x="193.61" y="744.72">27.6</text>
+<text angle-from-down="1.2170678784184967" cycle-frac="0.33333334" dominant-baseline="central" err-x="20.792261401656855" err-y="53.1533699659771" fill="#000" font-size="3.3333333333333335" index="40" radius="71.85546113225881" stroke="none" text-anchor="middle" text="29.8" x="195.54" y="882.21">29.8</text>
+<text angle-from-down="2.1359434992769017" cycle-frac="0.33333334" dominant-baseline="central" err-x="20.978321782298174" err-y="47.233211017689" fill="#000" font-size="3.3333333333333335" index="28" radius="80.14312554006051" stroke="none" text-anchor="middle" text="21.8" x="196.34" y="685.49">21.8</text>
+<text angle-from-down="0.6951637285491566" cycle-frac="0.8333333" dominant-baseline="central" err-x="14.624403836153773" err-y="38.666857875145794" fill="#000" font-size="3.3333333333333335" index="46" radius="105.83604784093242" stroke="none" text-anchor="middle" text="9.74" x="196.65" y="1045.78">9.74</text>
+<text angle-from-down="1.100674590273621" cycle-frac="0.25" dominant-baseline="central" err-x="27.4393061363768" err-y="70.47475250209047" fill="#000" font-size="3.3333333333333335" index="15" radius="76.26290505115213" stroke="none" text-anchor="middle" text="32.2" x="197.23" y="910.22">32.2</text>
+<text angle-from-down="0.589434660024652" cycle-frac="0.8333333" dominant-baseline="central" err-x="18.987163248704046" err-y="43.748368901402365" fill="#000" font-size="3.3333333333333335" index="94" radius="123.21421524218343" stroke="none" text-anchor="middle" text="10.1" x="198.70" y="1107.12">10.1</text>
+<text angle-from-down="2.163211748418763" cycle-frac="0.6666667" dominant-baseline="central" err-x="19.149831891757717" err-y="49.90066961300923" fill="#000" font-size="3.3333333333333335" index="104" radius="83.11098212621775" stroke="none" text-anchor="middle" text="19.7" x="200.02" y="675.38">19.7</text>
+<text angle-from-down="2.6622244085170186" cycle-frac="0.41666666" dominant-baseline="central" err-x="28.395062636148225" err-y="67.12767710175285" fill="#000" font-size="3.3333333333333335" index="17" radius="152.5378162139181" stroke="none" text-anchor="middle" text="11.6" x="204.09" y="417.37">11.6</text>
+<text angle-from-down="0.8447828985006497" cycle-frac="0.75" dominant-baseline="central" err-x="20.101171309172475" err-y="46.1149567542654" fill="#000" font-size="3.3333333333333335" index="9" radius="94.31594910469137" stroke="none" text-anchor="middle" text="16.1" x="204.61" y="991.64">16.1</text>
+<text angle-from-down="2.3742710227584385" cycle-frac="0.41666666" dominant-baseline="central" err-x="18.67167326296898" err-y="46.03135061707161" fill="#000" font-size="3.3333333333333335" index="5" radius="102.22298326450029" stroke="none" text-anchor="middle" text="13.3" x="205.86" y="596.56">13.3</text>
+<text angle-from-down="1.0739763092307262" cycle-frac="0.75" dominant-baseline="central" err-x="22.161566096267084" err-y="52.35378734714537" fill="#000" font-size="3.3333333333333335" index="21" radius="81.44737203147889" stroke="none" text-anchor="middle" text="24.2" x="207.71" y="922.62">24.2</text>
+<text angle-from-down="2.3199040913741062" cycle-frac="0.5833333" dominant-baseline="central" err-x="16.027822978356184" err-y="36.88866193793082" fill="#000" font-size="3.3333333333333335" index="67" radius="101.00818154189287" stroke="none" text-anchor="middle" text="11.9" x="214.58" y="610.46">11.9</text>
+<text angle-from-down="1.0341367463463071" cycle-frac="0.25" dominant-baseline="central" err-x="22.77907721690029" err-y="53.91143391128023" fill="#000" font-size="3.3333333333333335" index="27" radius="86.28056116233984" stroke="none" text-anchor="middle" text="22.8" x="215.11" y="937.97">22.8</text>
+<text angle-from-down="2.4277044438552835" cycle-frac="0.33333334" dominant-baseline="central" err-x="14.38096414172807" err-y="32.7053496728806" fill="#000" font-size="3.3333333333333335" index="16" radius="114.93235075649108" stroke="none" text-anchor="middle" text="8.79" x="218.31" y="558.00">8.79</text>
+<text angle-from-down="2.0225825915850466" cycle-frac="0.5833333" dominant-baseline="central" err-x="23.380093806727253" err-y="57.057858462958364" fill="#000" font-size="3.3333333333333335" index="31" radius="84.18807776795794" stroke="none" text-anchor="middle" text="25.9" x="219.72" y="703.38">25.9</text>
+<text angle-from-down="0.7399929754743576" cycle-frac="0.75" dominant-baseline="central" err-x="15.593808219931466" err-y="38.86469112776266" fill="#000" font-size="3.3333333333333335" index="105" radius="114.72677624906056" stroke="none" text-anchor="middle" text="9.81" x="224.41" y="1055.78">9.81</text>
+<text angle-from-down="2.0335262012549276" cycle-frac="0.5" dominant-baseline="central" err-x="19.5834277470965" err-y="48.94797114109875" fill="#000" font-size="3.3333333333333335" index="54" radius="87.33449984599628" stroke="none" text-anchor="middle" text="21.4" x="226.71" y="696.91">21.4</text>
+<text angle-from-down="0.8179911992800661" cycle-frac="0.25" dominant-baseline="central" err-x="22.526087541421337" err-y="51.9384758715132" fill="#000" font-size="3.3333333333333335" index="111" radius="107.33049995117624" stroke="none" text-anchor="middle" text="15.6" x="227.22" y="1022.87">15.6</text>
+<text angle-from-down="2.13241667922498" cycle-frac="0.5833333" dominant-baseline="central" err-x="20.298080259250785" err-y="45.93548721446687" fill="#000" font-size="3.3333333333333335" index="79" radius="93.09435266249402" stroke="none" text-anchor="middle" text="18.5" x="228.58" y="666.18">18.5</text>
+<text angle-from-down="1.3619785059696619" cycle-frac="0.33333334" dominant-baseline="central" err-x="22.101795072550914" err-y="54.54373229573203" fill="#000" font-size="3.3333333333333335" index="88" radius="80.70913582058058" stroke="none" text-anchor="middle" text="31.5" x="229.05" y="858.54">31.5</text>
+<text angle-from-down="1.4939731408146792" cycle-frac="0.5" dominant-baseline="central" err-x="20.779630031413113" err-y="41.730208843084284" fill="#000" font-size="3.3333333333333335" index="114" radius="79.35755611395734" stroke="none" text-anchor="middle" text="27.5" x="229.53" y="827.67">27.5</text>
+<text angle-from-down="2.3503244896511806" cycle-frac="0.41666666" dominant-baseline="central" err-x="15.384343924547002" err-y="38.9560717743606" fill="#000" font-size="3.3333333333333335" index="65" radius="113.1935498087877" stroke="none" text-anchor="middle" text="10.2" x="233.55" y="579.18">10.2</text>
+<text angle-from-down="1.5396507315091081" cycle-frac="0.33333334" dominant-baseline="central" err-x="30.793669549164008" err-y="71.9497358747129" fill="#000" font-size="3.3333333333333335" index="112" radius="82.43233608051467" stroke="none" text-anchor="middle" text="41.1" x="239.02" y="817.45">41.1</text>
+<text angle-from-down="2.0055891244645325" cycle-frac="0.41666666" dominant-baseline="central" err-x="21.50265401812466" err-y="53.9962989739278" fill="#000" font-size="3.3333333333333335" index="113" radius="91.15944449211551" stroke="none" text-anchor="middle" text="23.0" x="239.84" y="698.61">23.0</text>
+<text angle-from-down="2.342763578123188" cycle-frac="0.6666667" dominant-baseline="central" err-x="17.634605857784962" err-y="43.69490173351927" fill="#000" font-size="3.3333333333333335" index="8" radius="116.7216252858837" stroke="none" text-anchor="middle" text="11.3" x="242.62" y="573.81">11.3</text>
+<text angle-from-down="2.372668689936397" cycle-frac="0.5833333" dominant-baseline="central" err-x="16.896300182155766" err-y="37.905432511544376" fill="#000" font-size="3.3333333333333335" index="19" radius="120.44788549906382" stroke="none" text-anchor="middle" text="10.2" x="242.97" y="558.89">10.2</text>
+<text angle-from-down="0.6723599091949158" cycle-frac="0.8333333" dominant-baseline="central" err-x="26.23629340306383" err-y="67.06273648068594" fill="#000" font-size="3.3333333333333335" index="22" radius="135.56920357213536" stroke="none" text-anchor="middle" text="13.3" x="244.95" y="1117.68">13.3</text>
+<text angle-from-down="2.488246812306647" cycle-frac="0.41666666" dominant-baseline="central" err-x="19.18773057492888" err-y="46.26394784322604" fill="#000" font-size="3.3333333333333335" index="89" radius="139.46948336428727" stroke="none" text-anchor="middle" text="9.38" x="245.93" y="488.73">9.38</text>
+<text angle-from-down="2.5772717252312134" cycle-frac="0.5" dominant-baseline="central" err-x="34.97674863971157" err-y="94.69361505809928" fill="#000" font-size="3.3333333333333335" index="78" radius="161.5130407941733" stroke="none" text-anchor="middle" text="14.0" x="250.59" y="414.11">14.0</text>
+<text angle-from-down="2.0709712042928654" cycle-frac="0.6666667" dominant-baseline="central" err-x="17.909150553614992" err-y="47.02400998191582" fill="#000" font-size="3.3333333333333335" index="44" radius="99.43094562236841" stroke="none" text-anchor="middle" text="17.1" x="253.11" y="671.67">17.1</text>
+<text angle-from-down="0.5441598528591636" cycle-frac="0.8333333" dominant-baseline="central" err-x="20.464435314968004" err-y="49.94722467534538" fill="#000" font-size="3.3333333333333335" index="58" radius="169.87904339022558" stroke="none" text-anchor="middle" text="7.78" x="255.13" y="1231.63">7.78</text>
+<text angle-from-down="2.5720471587823397" cycle-frac="0.5" dominant-baseline="central" err-x="25.980487987687585" err-y="63.27787933690131" fill="#000" font-size="3.3333333333333335" index="42" radius="165.56302499766696" stroke="none" text-anchor="middle" text="10.2" x="259.00" y="405.53">10.2</text>
+<text angle-from-down="2.331548234997829" cycle-frac="0.41666666" dominant-baseline="central" err-x="14.703800690585378" err-y="29.94089455136949" fill="#000" font-size="3.3333333333333335" index="101" radius="123.39743597796604" stroke="none" text-anchor="middle" text="8.73" x="259.28" y="563.19">8.73</text>
+<text angle-from-down="2.603799589036589" cycle-frac="0.5" dominant-baseline="central" err-x="26.848191077287634" err-y="62.161223016195486" fill="#000" font-size="3.3333333333333335" index="90" radius="175.93077576680693" stroke="none" text-anchor="middle" text="9.76" x="261.43" y="371.68">9.76</text>
+<text angle-from-down="1.807478668973768" cycle-frac="0.75" dominant-baseline="central" err-x="19.221721770764052" err-y="47.81533408924179" fill="#000" font-size="3.3333333333333335" index="117" radius="97.94529215564442" stroke="none" text-anchor="middle" text="23.3" x="276.21" y="743.38">23.3</text>
+<text angle-from-down="1.3964194061829218" cycle-frac="0.75" dominant-baseline="central" err-x="25.67148593923918" err-y="65.36082881949447" fill="#000" font-size="3.3333333333333335" index="33" radius="97.2509346156268" stroke="none" text-anchor="middle" text="31.9" x="277.84" y="858.95">31.9</text>
+<text angle-from-down="2.3388933413865036" cycle-frac="0.6666667" dominant-baseline="central" err-x="20.35634907088867" err-y="46.66802151242009" fill="#000" font-size="3.3333333333333335" index="20" radius="135.73622655403557" stroke="none" text-anchor="middle" text="11.1" x="283.21" y="536.43">11.1</text>
+<text angle-from-down="2.5183106514168143" cycle-frac="0.5833333" dominant-baseline="central" err-x="29.46012562720169" err-y="75.93932066485308" fill="#000" font-size="3.3333333333333335" index="91" radius="167.7861115300572" stroke="none" text-anchor="middle" text="11.8" x="284.11" y="414.79">11.8</text>
+<text angle-from-down="2.4564476844424727" cycle-frac="0.41666666" dominant-baseline="central" err-x="27.761332032016472" err-y="70.07642606996215" fill="#000" font-size="3.3333333333333335" index="53" radius="154.8584343206707" stroke="none" text-anchor="middle" text="12.4" x="284.27" y="462.14">12.4</text>
+<text angle-from-down="2.5834334542952844" cycle-frac="0.41666666" dominant-baseline="central" err-x="24.460874362591618" err-y="63.26538970156204" fill="#000" font-size="3.3333333333333335" index="29" radius="186.81924412820146" stroke="none" text-anchor="middle" text="8.53" x="287.03" y="350.30">8.53</text>
+<text angle-from-down="2.360240100718018" cycle-frac="0.5833333" dominant-baseline="central" err-x="15.655582585359616" err-y="40.51325576629277" fill="#000" font-size="3.3333333333333335" index="55" radius="140.91913698012323" stroke="none" text-anchor="middle" text="8.31" x="287.89" y="519.77">8.31</text>
+<text angle-from-down="0.9574549593135726" cycle-frac="0.75" dominant-baseline="central" err-x="24.085787792832267" err-y="57.06585824971193" fill="#000" font-size="3.3333333333333335" index="93" radius="121.58768239083807" stroke="none" text-anchor="middle" text="16.4" x="288.43" y="1013.03">16.4</text>
+<text angle-from-down="2.223224372748388" cycle-frac="0.6666667" dominant-baseline="central" err-x="22.549765881341447" err-y="55.72985489976914" fill="#000" font-size="3.3333333333333335" index="92" radius="125.87683749367176" stroke="none" text-anchor="middle" text="14.6" x="290.16" y="588.30">14.6</text>
+<text angle-from-down="2.5023160269566915" cycle-frac="0.5" dominant-baseline="central" err-x="20.208831246122887" err-y="47.38131613583413" fill="#000" font-size="3.3333333333333335" index="6" radius="167.67805212085293" stroke="none" text-anchor="middle" text="8.15" x="290.21" y="419.63">8.15</text>
+<text angle-from-down="2.5771362797536557" cycle-frac="0.6666667" dominant-baseline="central" err-x="24.276245564905334" err-y="51.49496491070289" fill="#000" font-size="3.3333333333333335" index="68" radius="187.58690327170936" stroke="none" text-anchor="middle" text="8.35" x="291.11" y="350.23">8.35</text>
+<text angle-from-down="1.911618982347661" cycle-frac="0.5833333" dominant-baseline="central" err-x="25.83623780863887" err-y="62.114466778200814" fill="#000" font-size="3.3333333333333335" index="43" radius="106.48364375239511" stroke="none" text-anchor="middle" text="25.2" x="291.13" y="706.75">25.2</text>
+<text angle-from-down="0.6588059299554042" cycle-frac="0.8333333" dominant-baseline="central" err-x="37.14785930471115" err-y="94.32497919770445" fill="#000" font-size="3.3333333333333335" index="34" radius="164.405529357086" stroke="none" text-anchor="middle" text="15.3" x="291.96" y="1187.12">15.3</text>
+<text angle-from-down="2.217496647650636" cycle-frac="0.33333334" dominant-baseline="central" err-x="21.506239115359424" err-y="54.58999188596838" fill="#000" font-size="3.3333333333333335" index="76" radius="127.85590042576162" stroke="none" text-anchor="middle" text="13.9" x="296.01" y="586.51">13.9</text>
+<text angle-from-down="2.224351927899262" cycle-frac="0.6666667" dominant-baseline="central" err-x="23.67807850452509" err-y="54.46492519581196" fill="#000" font-size="3.3333333333333335" index="32" radius="128.81248357900918" stroke="none" text-anchor="middle" text="14.7" x="296.67" y="582.80">14.7</text>
+<text angle-from-down="1.0447994402293386" cycle-frac="0.75" dominant-baseline="central" err-x="19.460404378632926" err-y="49.00212911380797" fill="#000" font-size="3.3333333333333335" index="45" radius="119.611510835308" stroke="none" text-anchor="middle" text="15.0" x="300.08" y="984.21">15.0</text>
+<text angle-from-down="2.022368338188707" cycle-frac="0.5" dominant-baseline="central" err-x="18.562695409084405" err-y="43.59897735095112" fill="#000" font-size="3.3333333333333335" index="66" radius="115.18066375083255" stroke="none" text-anchor="middle" text="15.5" x="300.64" y="664.19">15.5</text>
+<text angle-from-down="1.8492596482385417" cycle-frac="0.6666667" dominant-baseline="central" err-x="23.614300037473186" err-y="52.40998387289414" fill="#000" font-size="3.3333333333333335" index="80" radius="107.82934759007954" stroke="none" text-anchor="middle" text="23.1" x="300.76" y="724.02">23.1</text>
+<text angle-from-down="1.9738063206150918" cycle-frac="0.75" dominant-baseline="central" err-x="27.29717919767742" err-y="63.42791171143979" fill="#000" font-size="3.3333333333333335" index="69" radius="114.59230480440067" stroke="none" text-anchor="middle" text="23.1" x="305.79" y="679.63">23.1</text>
+<text angle-from-down="2.1104078899503618" cycle-frac="0.6666667" dominant-baseline="central" err-x="20.85042427813072" err-y="54.1890327509548" fill="#000" font-size="3.3333333333333335" index="56" radius="124.5710938497585" stroke="none" text-anchor="middle" text="15.3" x="310.03" y="624.33">15.3</text>
+<text angle-from-down="2.538972165377812" cycle-frac="0.5833333" dominant-baseline="central" err-x="22.00134699756385" err-y="56.19957905220722" fill="#000" font-size="3.3333333333333335" index="103" radius="189.99221273904814" stroke="none" text-anchor="middle" text="7.73" x="312.40" y="355.93">7.73</text>
+<text angle-from-down="0.5922719126034753" cycle-frac="0" dominant-baseline="central" err-x="51.2082138124906" err-y="129.70871633687267" fill="#000" font-size="3.3333333333333335" index="72" radius="197.77614345768256" stroke="none" text-anchor="middle" text="16.8" x="320.29" y="1286.01">16.8</text>
+<text angle-from-down="2.184977391865128" cycle-frac="0.5" dominant-baseline="central" err-x="31.873043042108772" err-y="66.36292325855148" fill="#000" font-size="3.3333333333333335" index="18" radius="135.2732710678982" stroke="none" text-anchor="middle" text="18.7" x="320.70" y="583.85">18.7</text>
+<text angle-from-down="0.4177326901041829" cycle-frac="0.9166667" dominant-baseline="central" err-x="65.33889317833521" err-y="176.27591651947827" fill="#000" font-size="3.3333333333333335" index="71" radius="277.49730766869015" stroke="none" text-anchor="middle" text="14.3" x="326.58" y="1545.78">14.3</text>
+<text angle-from-down="1.7290857256942724" cycle-frac="0.6666667" dominant-baseline="central" err-x="21.47314190837861" err-y="53.331593666239996" fill="#000" font-size="3.3333333333333335" index="116" radius="114.10194475705816" stroke="none" text-anchor="middle" text="23.7" x="326.86" y="757.82">23.7</text>
+<text angle-from-down="1.7067485591808578" cycle-frac="0.5833333" dominant-baseline="central" err-x="31.273424373894766" err-y="69.1155872967385" fill="#000" font-size="3.3333333333333335" index="7" radius="114.00505847617671" stroke="none" text-anchor="middle" text="30.4" x="327.67" y="765.18">30.4</text>
+<text angle-from-down="2.545353692908798" cycle-frac="0.5" dominant-baseline="central" err-x="30.27433113513407" err-y="80.24374866708693" fill="#000" font-size="3.3333333333333335" index="30" radius="208.46441855372584" stroke="none" text-anchor="middle" text="9.65" x="339.58" y="309.60">9.65</text>
+<text angle-from-down="2.121150647979899" cycle-frac="0.33333334" dominant-baseline="central" err-x="36.19389750029327" err-y="97.62753113450133" fill="#000" font-size="3.3333333333333335" index="64" radius="147.99689434021943" stroke="none" text-anchor="middle" text="21.8" x="365.93" y="585.46">21.8</text>
+<text angle-from-down="0.4503414245752402" cycle-frac="0.8333333" dominant-baseline="central" err-x="44.7378193376882" err-y="122.1107274998776" fill="#000" font-size="3.3333333333333335" index="82" radius="295.3726926217009" stroke="none" text-anchor="middle" text="9.41" x="372.97" y="1581.43">9.41</text>
+<text angle-from-down="0.7025821993082306" cycle-frac="0.16666667" dominant-baseline="central" err-x="52.162313764093206" err-y="127.42670092948086" fill="#000" font-size="3.3333333333333335" index="2" radius="228.85970113120158" stroke="none" text-anchor="middle" text="15.8" x="429.01" y="1316.68">15.8</text>
+</g>
+<polyline fill="none" points="0.00,810.00 810.00,900.91" stroke-dasharray="50.0 50.0" stroke-width="3.6" stroke="red" />
+<polyline fill="none" points="0.00,810.00 0.00,810.00" stroke-dasharray="50.0 50.0" stroke-width="3.6" stroke="red" />
+<polyline fill="none" points="0.00,810.00 772.02,1620.00" stroke-dasharray="7.0 7.0" stroke-width="3.6" stroke="black" />
+<polyline fill="none" points="0.00,810.00 0.00,810.00" stroke-dasharray="7.0 7.0" stroke-width="3.6" stroke="black" />
+<polyline fill="none" points="0.00,810.00 810.00,239.76" stroke-dasharray="7.0 7.0" stroke-width="3.6" stroke="black" />
+<polyline fill="none" points="0.00,810.00 0.00,810.00" stroke-dasharray="7.0 7.0" stroke-width="3.6" stroke="black" />
+</g>
+</g>
+</svg>
